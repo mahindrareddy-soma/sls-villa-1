@@ -1697,6 +1697,8 @@ metadata['upperOpeningNineInchPins']=dict(
 metadata['notes'].insert(0,'20 November 2026: owner confirmed final 228.6 mm pins. Both upper rear entry doors move 76.2 mm east and adjacent dressing cupboards/consoles shorten. Both north sit-out fixed windows narrow 76.2 mm for 228.6 mm to P10. First-floor Bedroom 1 bathroom door moves 178.6 mm south for 228.6 mm to the north wall end. South and west rear windows retain the revised 228.6 mm pins.')
 from scripts.south_bathroom_pipe_shaft import apply as apply_south_bathroom_pipe_shaft
 apply_south_bathroom_pipe_shaft(metadata)
+from scripts.ground_floor_refinements import apply as apply_ground_floor_refinements
+apply_ground_floor_refinements(metadata)
 
 # Keep the wall-material export current after late architectural wall changes.
 import csv

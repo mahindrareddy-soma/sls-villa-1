@@ -1,0 +1,66 @@
+{
+ "date": "2026-11-20",
+ "modelObjects": 7351,
+ "originalObjects": 7134,
+ "addedObjects": 217,
+ "addedByKind": {
+  "stair-guard": 100,
+  "furniture": 45,
+  "bath-plumbing-concealed": 1,
+  "bath-plumbing-buried": 3,
+  "bath-plumbing-exposed": 1,
+  "exterior-deck": 1,
+  "electrical": 66
+ },
+ "changedOriginalObjects": [
+  "Living coffee table",
+  "Living coffee table leg",
+  "Living coffee table leg"
+ ],
+ "changedOriginalDelta": "+0.200 m local z (north) only; all other 7131 original objects identical within 1e-9 m",
+ "dimensionsChanged": "none (rooms, walls, openings, columns, slabs, stair members retained)",
+ "exactClashCheck": {
+  "method": "convex-hull intersection volume (manifold3d) of each added object against all GF/first/site objects, threshold 0.2 cm3",
+  "unexpected": 0,
+  "expectedContacts": [
+   "new furniture bases sit at +0.600 within the 24 mm floor finish, same as existing furniture",
+   "kitchen sink bowl and trap cut into the existing east counter/worktop",
+   "kitchen and utility waste drops pass through plinth/utility slab (sleeves to detail)",
+   "utility waste branch meets the existing south greywater drop below grade (invert to verify)"
+  ]
+ },
+ "clearancesMM": {
+  "sinkToHob": 755,
+  "stairBalusterClearMax": 94,
+  "stairGuardHeightAbovePitch": 900,
+  "landingGuardHeight": 1000,
+  "gapBetweenFlightGuardRails": 33,
+  "livingCoffeeTableToSouthSofa": 412,
+  "livingCoffeeTableToTVConsole": 1115,
+  "guestBedsideToBed": 90,
+  "guestWestShelfToCupboard": 35,
+  "drawingSofaToSideTable": 270,
+  "armchairToEntranceRoute": 25,
+  "entryShoeBenchToMainDoorFrame": 24,
+  "underStairCabinetAToStringer": 92,
+  "underStairCabinetBToStringer": 155,
+  "dryingRackToChajja04": "rack moved south of chajja (z<=-0.82)",
+  "fanBladeToPoojaScreen": 180,
+  "tapTopBelowKitchenSillGranite": 15
+ },
+ "routesKept": [
+  "main entrance to utility route x 2.175-2.925 (750 mm)",
+  "guest door route under higher part of upper flight (x < 5.30)",
+  "utility door D2 and backyard steps",
+  "pooja paired door swing",
+  "R57 main-door-to-lift path"
+ ],
+ "pending": [
+  "guard fixings/loads",
+  "kitchen sink supply and outfall",
+  "utility supply, washer standpipe invert",
+  "electrical circuits, loads, switch sides",
+  "window casement operation above sink if inward-opening"
+ ],
+ "viewer": "Electrical checkbox added; electrical materials ignore floor cutaway clipping so ceiling fans/lights show in Ground view."
+}

@@ -1,6 +1,6 @@
 {
-  "sourceSHA256": "b5ccc630e84adb33504a396425e1490414f9bd12316fe81a81f6d1e3574c586a",
-  "pdf": "/Users/mahindrasoma/Documents/ChatGPT/Villa 3D Model/output/pdf/Villa-Complete-Architectural-Drawing-Set.pdf",
+  "sourceSHA256": "e9315bbc0279580f362c7ce8ae8cb067821bf4e7598368dc60397136872ac79f",
+  "pdf": "/sessions/rcw-017kausvhhedpftur9tezcnh/mnt/Villa 3D Model/output/pdf/Villa-Complete-Architectural-Drawing-Set.pdf",
   "pageCount": 25,
   "paper": "A1 portrait",
   "reference": "/Users/mahindrasoma/Downloads/TYPE-2(26-08-2024).pdf",
@@ -19,7 +19,7 @@
       "counts": {
         "wallPieces": 67,
         "openings": 19,
-        "furnitureParts": 106
+        "furnitureParts": 146
       }
     },
     {
@@ -115,42 +115,42 @@
       "code": "A401",
       "title": "North elevation",
       "scale": "1:40",
-      "projectedFaces": 20326,
+      "projectedFaces": 20328,
       "cutFaces": 0
     },
     {
       "code": "A402",
       "title": "East elevation",
       "scale": "1:50",
-      "projectedFaces": 16356,
+      "projectedFaces": 16358,
       "cutFaces": 0
     },
     {
       "code": "A403",
       "title": "South elevation",
       "scale": "1:40",
-      "projectedFaces": 20326,
+      "projectedFaces": 20328,
       "cutFaces": 0
     },
     {
       "code": "A404",
       "title": "West elevation",
       "scale": "1:50",
-      "projectedFaces": 16356,
+      "projectedFaces": 16358,
       "cutFaces": 0
     },
     {
       "code": "A501",
       "title": "Longitudinal section A-A",
       "scale": "1:50",
-      "projectedFaces": 6878,
+      "projectedFaces": 6887,
       "cutFaces": 25
     },
     {
       "code": "A502",
       "title": "Transverse section B-B",
       "scale": "1:40",
-      "projectedFaces": 11558,
+      "projectedFaces": 11590,
       "cutFaces": 18
     },
     {
