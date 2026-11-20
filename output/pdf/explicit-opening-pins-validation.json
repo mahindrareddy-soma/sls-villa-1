@@ -1,0 +1,32 @@
+{
+  "sourceSHA256": "b5ccc630e84adb33504a396425e1490414f9bd12316fe81a81f6d1e3574c586a",
+  "geometryUnchanged": true,
+  "pillarSizesDimensioned": false,
+  "visualReview": "All pages rendered and reviewed; setting-out sheets include individual pin labels.",
+  "pdfs": [
+    {
+      "file": "Villa-Complete-Architectural-Drawing-Set.pdf",
+      "pages": 25,
+      "pinCounts": [
+        28,
+        31,
+        23,
+        4
+      ],
+      "allPinValuesVerified": true,
+      "textWithinSheet": true
+    },
+    {
+      "file": "Villa-Walls-and-Opening-Setting-Out.pdf",
+      "pages": 4,
+      "pinCounts": [
+        23,
+        29,
+        23,
+        4
+      ],
+      "allPinValuesVerified": true,
+      "textWithinSheet": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "status": "superseded historical proposal; implemented windows capped at 6 ft; see current model stairWindowRevision43",
+  "beamTops": [
+    3.87,
+    5.445,
+    8.595,
+    10.17
+  ],
+  "beamDepth": 0.3,
+  "windowZInterval": [
+    4.2364,
+    5.4556
+  ],
+  "windows": [
+    {
+      "id": "W1",
+      "sill": 3.97,
+      "head": 5.045,
+      "width": 1.2192,
+      "height": 1.075
+    },
+    {
+      "id": "W2",
+      "sill": 5.545,
+      "head": 8.195,
+      "width": 1.2192,
+      "height": 2.65
+    },
+    {
+      "id": "W3",
+      "sill": 8.695,
+      "head": 9.77,
+      "width": 1.2192,
+      "height": 1.075
+    },
+    {
+      "id": "W4",
+      "sill": 10.27,
+      "head": 13.77,
+      "width": 1.2192,
+      "height": 3.5
+    }
+  ],
+  "marginAboveBeam": 0.1,
+  "marginBelowBeam": 0.1,
+  "clarification": "Final beam is terrace level. No slab strip or beam across the second-floor level at +7.020 m in this west stair bay."
+}

@@ -1,0 +1,10 @@
+{
+  "P06PlateFitsRetainedPillarFace": true,
+  "allP06AnchorShanksInsideConcreteWidth": true,
+  "completeBeamEndFitsPlate": true,
+  "returnMitreMatches": true,
+  "walkingGeometryRisersStairLengthUnchanged": true,
+  "C1CPStringersColumnsAndLiftUnchanged": true,
+  "idempotent": true,
+  "villaObjects": 6925
+}

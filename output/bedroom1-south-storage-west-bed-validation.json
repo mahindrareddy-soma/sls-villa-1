@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "totalObjects": 7088,
+  "unaffectedObjectsExactlyRetained": 7051,
+  "otherFloorsWallsWindowsColumnsRCCStairsLiftUnchanged": true,
+  "cupboardBedClearGapMM": 457.2,
+  "bedPlanMM": [
+    2000,
+    1800
+  ],
+  "cupboardLengthMM": 2260.6,
+  "cupboardDepthMM": 609.6,
+  "headboardHeightMM": 850,
+  "headboardClearBelowWindowFrameMM": 27.5,
+  "studyChairFacing": [
+    "north",
+    "east"
+  ],
+  "northeastColumnNotchClear": true,
+  "primaryFurnitureFootprintsDisjoint": true,
+  "idempotent": true,
+  "glbNodeCount": 7088,
+  "vastu": "Existing head-west approval preserved; no new directional exception"
+}

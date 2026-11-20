@@ -1,0 +1,579 @@
+"""Villa 002 reconstructed from visible Autodesk drawings, on Villa 001's plot.
+All geometric coordinates are metres; +Y is up, +Z is the entrance / north side.
+"""
+import math, json, struct, base64
+from pathlib import Path
+ROOT=Path(__file__).resolve().parent
+OUT=ROOT/'output'; OUT.mkdir(exist_ok=True)
+W,D=7.825,11.137
+s=-.217/W
+rx=13.142/math.sqrt(1+s*s); rz=s*rx
+rear_z=4.763+s*3.392
+left_front=23.286
+r,R=16.116,21.075
+d=math.hypot(rx,rz-left_front); a=(r*r-R*R+d*d)/(2*d); h=math.sqrt(r*r-a*a)
+fx=a*rx/d-h*(rz-left_front)/d
+fz=left_front+a*(rz-left_front)/d+h*rx/d
+PX,PZ=3.390,rear_z
+plot=[[0,0],[rx,rz],[fx,fz],[0,left_front]]
+materials={
+ 'oak':[.72,.55,.34,1], 'pillar':[.50,.30,.13,1], 'wall':[.88,.86,.81,1], 'slab':[.69,.69,.65,1], 'trim':[.16,.19,.20,1],
+ 'glass':[.37,.64,.69,.28], 'floor':[.77,.73,.65,1], 'wood':[.39,.24,.14,1],
+ 'lawn':[.30,.43,.29,1], 'paving':[.61,.61,.56,1], 'road':[.23,.26,.27,1],
+ 'white':[.91,.91,.86,1], 'fabric':[.41,.48,.47,1], 'bed':[.84,.83,.76,1],
+ 'water':[.30,.56,.60,1], 'reserve':[.54,.69,.71,.10], 'line':[.91,.69,.30,1]}
+objects=[]; rooms=[]
+def box(name,x,y,z,w,ht,dep,mat='wall',floor=-1,kind='structure',rot=0):
+ if min(w,ht,dep)<=0: return
+ objects.append(dict(name=name,p=[x,y,z],s=[w,ht,dep],mat=mat,floor=floor,kind=kind,rot=rot))
+def local(name,x,y,z,w,ht,dep,mat='wall',floor=0,kind='structure'):
+ box(name,PX+x,y,PZ+z,w,ht,dep,mat,floor,kind)
+def prism(name,poly,y,h,mat,floor=-1,kind='site'):
+ objects.append(dict(name=name,poly=poly,y=y,h=h,mat=mat,floor=floor,kind=kind))
+def seg(name,a,b,y,h,t,mat='wall',floor=-1,kind='structure'):
+ dx,dz=b[0]-a[0],b[1]-a[1]
+ box(name,(a[0]+b[0])/2,y+h/2,(a[1]+b[1])/2,math.hypot(dx,dz),h,t,mat,floor,kind,-math.atan2(dz,dx))
+def room(name,x,z,w,dep,f):
+ rooms.append(dict(name=name,x=PX+x+w/2,z=PZ+z+dep/2,floor=f,dimensions=f'{w:.3f} × {dep:.3f} m'))
+ local(name+' flooring',x+w/2,.6+f*3.15+.012,z+dep/2,w,.024,dep,'floor',f,'floor')
+# Site uses all four measured edge lengths and the rear slope implied by the setbacks.
+prism('Villa 001 plot • 16.116 / 13.142 / 23.286 / 21.075 m',plot,-.20,.20,'lawn')
+prism('North road',[[0,left_front],[fx,fz],[fx+1,fz+5],[-1,left_front+5]],-.16,.12,'road')
+for i in range(3): seg('Plot boundary',plot[i],plot[i+1],0,.6,.15,'paving')
+A=plot[3]; B=plot[2]
+def front_at(x): return left_front+(fz-left_front)*x/fx
+for xa,xb in [(0,1),(6.7,fx)]: seg('Front compound wall',(xa,front_at(xa)),(xb,front_at(xb)),0,.6,.15,'paving')
+for x in [1,6.7]: box('Entrance gate pier',x,.65,front_at(x),.28,1.3,.28,'trim')
+seg('Entrance sliding gate',(1,front_at(1)),(6.7,front_at(6.7)),0,1.05,.045,'trim')
+for k in range(34):
+ x=1.05+k*.167; box('Gate vertical',x,.53,front_at(x)-.025,.025,1,.035,'paving')
+prism('Driveway and portico approach',[[1,front_at(1)],[6.65,front_at(6.65)],[PX+3.425,PZ+D],[1,PZ+D]],.005,.035,'paving')
+# ground plinth / storey slabs, with the stairwell kept open above ground
+local('Ground plinth • +0.600 m',W/2,.30,D/2,W,.60,D,'slab',0,'slab')
+for f in [1,2,3]:
+ y=.6+f*3.15
+ for x,z,w,dp in [(0,0,W,3.745),(0,3.745,3.425,2.35),(6.675,3.745,1.15,2.35),(0,6.095,W,D-6.095)]:
+  local('Level slab with stair opening',x+w/2,y-.10,z+dp/2,w,.20,dp,'slab',f,'slab')
+ if f<3:
+  local('Front balcony slab • 5.546 × 0.915 m',2.773,y-.10,D+.4575,5.546,.20,.915,'slab',f,'slab')
+# Wall with rectangular holes. Opening tuple: distance along wall, width, sill, height, label.
+EXTERIOR_WALL_THICKNESS=.2032  # 8 inches, inside faces fixed
+STAIR_BACK_WALL_THICKNESS=.1016  # 4 inches, ground west bay only
+STAIR_BACK_Z=(3.810,5.882)  # P06 north face to P07 south face
+EXTERIOR_WALL_NAMES={'Rear wall','Left side wall','Lift entrance wall','Right side wall','Entrance wall','Front glazed facade','West stair-back wall P06–P07','West exterior south of stair bay','West exterior north of stair bay'}
+def wall(name,axis,fixed,start,end,y,height,openings,f,th=.15):
+ if name=='Right side wall' and f==0:
+  for title,a,b in [('West exterior south of stair bay',start,STAIR_BACK_Z[0]),('West stair-back wall P06–P07',*STAIR_BACK_Z),('West exterior north of stair bay',STAIR_BACK_Z[1],end)]:
+   bay_openings=[o for o in openings if o[0]>=a-1e-8 and o[0]+o[1]<=b+1e-8]
+   wall(title,axis,fixed,a,b,y,height,bay_openings,f)
+  return
+ if name in EXTERIOR_WALL_NAMES:
+  th=STAIR_BACK_WALL_THICKNESS if name=='West stair-back wall P06–P07' else EXTERIOR_WALL_THICKNESS
+  # Original exterior masonry is 150 mm; preserve its room-side face.
+  sign=-1 if name in ['Rear wall','Left side wall','Lift entrance wall'] else 1
+  fixed+=sign*(th-.15)/2
+  # Close exterior corners without moving inside corners or opening intervals.
+  extra=EXTERIOR_WALL_THICKNESS-.15
+  if axis=='x':
+   if start==0:start-=extra
+   if end==W:end+=extra
+  elif end==D:end+=extra
+ edges=sorted(set([start,end]+[max(start,min(end,v)) for o in openings for v in [o[0],o[0]+o[1]]]))
+ for a,b in zip(edges,edges[1:]):
+  mid=(a+b)/2; holes=sorted([(o[2],min(height,o[2]+o[3])) for o in openings if o[0]<=mid<=o[0]+o[1]])
+  levels=[]; last=0
+  for lo,hi in holes:
+   if lo>last:levels.append((last,lo))
+   last=max(last,hi)
+  if last<height:levels.append((last,height))
+  for lo,hi in levels:
+   if axis=='x':local(name,mid,y+(lo+hi)/2,fixed,b-a,hi-lo,th,'wall',f)
+   else:local(name,fixed,y+(lo+hi)/2,mid,th,hi-lo,b-a,'wall',f)
+ for p,w,si,ht,label in openings:
+  door=label in ['MD','D1','D2','Living garden door']; material='wood' if door else 'glass'
+  cx,cz=(p+w/2,fixed) if axis=='x' else (fixed,p+w/2)
+  local(label+' • '+f'{w:.3f} × {ht:.3f} m',cx,y+si+ht/2,cz,w if axis=='x' else .04,ht,.04 if axis=='x' else w,material,f,'opening')
+  # frames and central mullion
+  for off in [-w/2,w/2]+([] if door else [0]):
+   local(label+' frame',cx+off if axis=='x' else cx,y+si+ht/2,cz if axis=='x' else cz+off,.04 if axis=='x' else .09,ht,.09 if axis=='x' else .04,'trim',f,'opening')
+  for off in [0,ht]:
+   local(label+' frame',cx,y+si+off,cz,w if axis=='x' else .09,.045,.09 if axis=='x' else w,'trim',f,'opening')
+def partition(name,axis,fixed,start,end,f,doors=[],th=.10):wall(name,axis,fixed,start,end,.6+f*3.15,2.95,doors,f,th)
+# Drawing window centered in clear masonry between P08 and pooja south screen.
+drawing_window_width=1.2192
+drawing_window_height=1.524
+drawing_window_sill=.6096
+pooja_outer_rear=D-.230-1.2192-.100
+drawing_window_near_pooja=(7.622+.225+pooja_outer_rear+drawing_window_width)/2
+drawing_window_start=drawing_window_near_pooja-drawing_window_width
+# Rear, side walls and windows traced from Villa 002 plans; scheduled opening sizes.
+for f in range(3):
+ y=.6+f*3.15
+ wall('Rear wall','x',.075,0,W,y,2.95,([(2.175,.75,0,2.1,'D2'),(.8558,1.2192,1.2,.9144,'Kitchen south window')] if f==0 else [])+([(3.650,.815,.9,1.5,'Guest south window')] if f==0 else [(4.725,1.2,.9,1.2,'W2')]),f)
+ left=[(2.33,1.2,1.1,1,'KW'),(drawing_window_start,drawing_window_width,drawing_window_sill,drawing_window_height,'Drawing window')] if f==0 else [(.65,.6,1.5,.9,'V1'),(4.45,1.5,.9,1.2,'W1')]
+ if f==0:
+  wall('Left side wall','z',.075,.15,4.3348,y,2.95,[left[0]],f)
+  wall('Lift entrance wall','z',.075,4.3348,5.8588,y,2.95,[(4.6468,.9,0,2.1,'D1')],f)
+  # Replace the generic wood door with the lift landing door below.
+  objects[:]=[o for o in objects if not (o['floor']==0 and o['kind']=='opening' and o['name'].startswith('D1') and abs(o['p'][0]-(PX+.15-EXTERIOR_WALL_THICKNESS/2))<1e-8 and 4.3348<o['p'][2]-PZ<5.8588)]
+  wall('Left side wall','z',.075,7.397,D,y,2.95,[left[1],(9.8974,.8,2.45,.35,'Pooja east vent')],f)
+  # Vent is an open louvred opening, not a glazed window.
+  objects[:]=[o for o in objects if not (o['name'].startswith('Pooja east vent •') and o['mat']=='glass')]
+  for vy in [3.10,3.18,3.26,3.34]:local('Pooja east vent louvre',.075,vy,10.2974,.12,.018,.76,'trim',0,'opening')
+ elif f==1:
+  wall('Left side wall','z',.075,.15,D,y,2.95,[(.65,.6,1.5,.9,'V1'),(4.6468,.9,0,2.1,'D1'),(5.877,1.5,.9,1.2,'Lounge 1 east window')],f)
+  objects[:]=[o for o in objects if not (o['floor']==1 and o['kind']=='opening' and o['name'].startswith('D1') and abs(o['p'][0]-(PX+.15-EXTERIOR_WALL_THICKNESS/2))<1e-8)]
+  for z in [4.8718,5.3218]:local('Lounge 1 lift landing door',.075,y+1.05,z,.04,2.1,.446,'trim',f,'opening')
+  for z in [4.6218,5.5718]:local('Lounge 1 lift jamb',.075,y+1.05,z,.15,2.1,.05,'trim',f,'opening')
+  local('Lounge 1 lift header',.075,y+2.125,5.0968,.15,.05,1.,'trim',f,'opening')
+  local('Lounge 1 lift call panel',.163,y+1.15,5.65,.025,.20,.085,'trim',f,'opening')
+ else:wall('Left side wall','z',.075,.15,D,y,2.95,left,f)
+ right=[(2.548,.762,0,2.1,'D1'),(1.4812,.9144,.9,1.5,'Guest west window'),(6.25,.94,0,2.1,'Living garden door'),(7.50,2.8774,1.0,1.5,'Living west window')]
+ if f: right=[(1.1,1.5,.9,1.2,'W1'),(4.25,1.2,.9,1.2,'W2')]+ ([(6.4,.6,1.5,.9,'V1')] if f==1 else []) +[(7.8,1.8,.9,1.2,'W3'),(9.8,1.0,.9,1.2,'W3 partial bay')]
+ wall('Right side wall','z',W-.075,.15,D,y,2.95,right,f)
+ if f==0: wall('Entrance wall','x',D-.075,0,W,y,2.95,[(2.25,1.075,0,2.1,'MD')],f)
+ else:
+  wall('Front glazed facade','x',D-.075,0,W,y,2.95,[(.52,6.650 if f==1 else 6.678,0,2.75 if f==1 else 2.95,'FW1' if f==1 else 'FW2')],f)
+  # dark architectural surround and 900 mm glass guard to balcony
+  fw=6.650 if f==1 else 6.678; x=.52
+  local('Front elevation dark frame',x+fw/2,y+3.02,D+.11,fw+.35,.26,.32,'trim',f,'facade')
+  for xx in [x-.13,x+fw+.13]: local('Front elevation dark frame',xx,y+1.48,D+.11,.26,2.96,.32,'trim',f,'facade')
+  local('Balcony glass guard • 900 mm',2.773,y+.45,D+.915,5.546,.9,.035,'glass',f,'railing')
+  local('Balcony handrail',2.773,y+.91,D+.915,5.546,.04,.045,'trim',f,'railing')
+  for xx in [0,5.546]:local('Balcony side guard',xx,y+.45,D+.4575,.035,.9,.915,'glass',f,'railing')
+partition('Living south stair partition','x',6.047,3.525,7.675,0)
+# Revised ground floor: open kitchen / dining, rear-right guest bedroom.
+# Bedroom-side wall face x=3.650 is flush with P05's bedroom-side edge.
+# Door remains on the front wall beside the stairs, immediately beyond the pillar.
+partition('Kitchen / guest bedroom separation','z',3.600,.15,3.645,0)
+partition('Guest bedroom front wall','x',3.695,3.550,7.675,0,[(3.650,.9,0,2.1,'D1')])
+for name,x,z,w,dp in [('Kitchen',.15,.15,3.400,3.495),('Dining',.15,3.746,3.275,3.666),('Drawing',.15,7.462,3.275,3.525),('Guest bedroom',3.650,.15,4.025,3.495),('Living room',3.525,6.097,4.150,4.890)]:room(name,x,z,w,dp,0)
+# North-east pooja room: 4 ft clear internally; inset front lining clears the pillar.
+pooja_size=1.2192
+pooja_front=D-.230
+pooja_rear=pooja_front-pooja_size
+pooja_east=.15
+pooja_west=pooja_east+pooja_size
+# Open light-oak south screen: 30 mm slats with approximately 68 mm gaps.
+for x in [pooja_east+.025,pooja_west+.075]:local('Pooja south screen end post',x,2.075,pooja_rear-.05,.05,2.95,.10,'oak',0,'partition')
+for y in [.625,3.525]:local('Pooja south screen rail',(.15+pooja_west+.1)/2,y,pooja_rear-.05,pooja_west+.1-.15,.05,.10,'oak',0,'partition')
+for i in range(12):local('Pooja south visibility slat',.24+i*(pooja_west-.30)/11,2.075,pooja_rear-.05,.03,2.85,.06,'oak',0,'partition')
+# Preserve the existing west-side pooja entry; replace its wall with two leaves.
+for z in [pooja_rear+.02,pooja_front-.02]:local('Pooja west double-door jamb',pooja_west+.05,2.075,z,.10,2.95,.04,'oak',0,'partition')
+local('Pooja west double-door head',pooja_west+.05,3.525,(pooja_rear+pooja_front)/2,.10,.05,pooja_size,'oak',0,'partition')
+pooja_leaf=(pooja_size-.08-.006)/2
+for hinge,direction in [(pooja_rear+.04,1),(pooja_front-.04,-1)]:
+ a=(PX+pooja_west+.05,PZ+hinge)
+ b=(a[0]+pooja_leaf*math.sin(math.radians(70)),a[1]+direction*pooja_leaf*math.cos(math.radians(70)))
+ seg('Pooja west hinged door leaf • open 70 degrees',a,b,.62,2.86,.035,'oak',0,'partition')
+ for y in [.74,1.15,2.85,3.35]:seg('Pooja double-door inlay',a,b,y,.014,.041,'line',0,'partition')
+ local('Pooja double-door handle',b[0]-PX,1.65,b[1]-PZ,.035,.22,.035,'trim',0,'partition')
+partition('Pooja front lining','x',pooja_front+.04,pooja_east,pooja_west+.1,0,th=.08)
+room('Pooja room (4 × 4 ft)',pooja_east,pooja_rear,pooja_size,pooja_size,0)
+# Compact floating pooja cabinet attached to east wall, directly below vent.
+local('Pooja east cabinet',.325,1.125,10.2974,.35,.65,.90,'oak',0,'furniture')
+local('Pooja cabinet stone top',.33,1.465,10.2974,.36,.03,.92,'white',0,'furniture')
+for z in [10.0699,10.5249]:local('Pooja cabinet shutter',.505,1.125,z,.02,.61,.435,'oak',0,'furniture')
+for z in [10.2524,10.3424]:local('Pooja cabinet brass-tone pull',.523,1.16,z,.018,.10,.014,'line',0,'furniture')
+# Drawing / dining slatted screen: 1220 mm clear from P08 west face.
+for x in [1.475,3.335]:local('Drawing dining screen end post',x,1.8,7.622,.05,2.4,.08,'oak',0,'partition')
+for y in [.625,2.975]:local('Drawing dining screen rail',2.405,y,7.622,1.91,.05,.08,'oak',0,'partition')
+for i in range(16):local('Drawing dining oak slat',1.56+i*(3.25-1.56)/15,1.8,7.622,.035,2.3,.06,'oak',0,'partition')
+# Slim horizontal accents give the open divider a restrained framed rhythm.
+for y in [1.30,2.30]:local('Drawing dining screen accent',2.405,y,7.622,1.81,.018,.035,'line',0,'partition')
+# external utility - ground only
+local('Utility slab',1.8,.56,-.6625,3.6,.08,1.325,'floor',0,'slab');room('Utility',0,-1.325,3.6,1.325,0)
+# First and second floor partitions
+for f in [1,2]:
+ partition('Rear bedroom entrance','x',3.695,.15,7.675,f,[(2.3,.9,0,2.1,'D1')])
+ partition('Rear bathroom front','x',1.925,.15,3.0,f,[(1.25,.75,0,2.1,'D2')])
+ partition('Rear bathroom side','z',3.0,.15,1.975,f)
+ room('Master bedroom' if f==1 else 'Bedroom 2',3.05,.15,4.625,3.495,f)
+ room('Rear toilet',.15,.15,2.8,1.725,f);room('Walk-in wardrobe',.15,1.975,2.125,1.67,f)
+ room('Lounge '+str(f),.15,3.745,3.275,3.775 if f==1 else 3.765,f)
+ if f==2:partition('Lounge / sit-out','x',7.562,.15,3.475,f,[(2.45,.9,0,2.1,'D1')])
+ partition('Sit-out room separation','z',3.475,7.562,10.987,f,[] if f==1 else [(8.45,1.8,0,2.1,'SD1')])
+ room('Sit-out',.15,7.662,3.325 if f==1 else 3.225,3.225 if f==1 else 3.325,f)
+ if f==1:
+  partition('Bedroom 1 entrance','x',7.512,3.525,7.675,f,[(3.65,.9,0,2.1,'D1')])
+  partition('Bedroom 1 toilet','z',4.825,6.047,7.462,f,[(6.15,.75,0,2.1,'D2')])
+  partition('Toilet rear wall','x',5.997,4.825,7.675,f)
+  room('Bedroom 1',3.525,7.562,4.15,3.425,f);room('Bedroom 1 toilet',4.875,6.047,2.8,1.415,f)
+ else:
+  partition('Home theatre rear','x',6.047,3.475,7.675,f)
+  partition('Home theatre entrance','z',3.475,6.097,7.562,f,[(6.55,.9,0,2.1,'D1')])
+  room('Home theatre',3.525,6.097,4.15,4.89,f)
+# Q01 quotation geometry. Finished surfaces use GF FFL +0.600 m.
+# Upper stair shapes are retained; upper storeys shift +120 mm in revision 19 below.
+for f in [1,2]:
+ y=.6+f*3.15
+ for n in range(9):
+  local('Stair lower flight',3.425+(n+.5)*.28,y+(n+1)*.175/2,4.245,.28,(n+1)*.175,1,'paving',f,'stairs')
+ local('Stair half landing',6.25,y+1.575-.10,4.87,.85,.20,2.25,'paving',f,'stairs')
+ for n in range(9):
+  local('Stair return flight',5.805-(n+.5)*.28,y+1.575+(n+1)*.175-.09,5.495,.28,.18,1,'paving',f,'stairs')
+ local('Stair centre handrail',4.80,y+2.2,4.92,2.7,.04,.04,'trim',f,'railing')
+materials.update(qsteel=[.18,.26,.32,1],qanchor=[.55,.27,.72,.65],qwarn=[.95,.29,.07,.45])
+q01_surfaces=[]
+def qsurface(mark,rise,x,z,w,d):
+ top=.6+rise*.1635
+ local('Q01 '+mark+' | rise '+str(rise)+' | conceptual finish',x+w/2,top-.023,z+d/2,w,.046,d,'oak',0,'q01')
+ q01_surfaces.append(dict(mark=mark,rise=rise,finishedLevel=round(top-.6,4),x=[x,x+w],z=[z,z+d]))
+for n in range(6): qsurface('Lower tread '+str(n+1),n+1,4.7806+n*.28,3.745,.28,1)
+qsurface('L1 landing 914.4 x 1000 mm',7,6.4606,3.745,.9144,1)
+qsurface('Connector tread',8,6.4606,4.745,.9144,.28)
+qsurface('L2 landing 914.4 x 1000 mm',9,6.4606,5.025,.9144,1)
+for n in range(10): qsurface('Upper tread '+str(n+1),10+n,6.4606-(n+1)*.28,5.025,.28,1)
+qsurface('Arrival connection 235.6 mm | engineering required',20,3.425,5.025,.2356,1)
+# Sloped steel envelopes use explicit quaternions shared by viewer and GLB export.
+def qmember(name,a,b,w=.15,h=.25):
+ dx,dy,dz=[b[i]-a[i] for i in range(3)];length=math.sqrt(dx*dx+dy*dy+dz*dz)
+ local('Q01 '+name+' | conceptual steel pending survey / engineer', (a[0]+b[0])/2,.6+(a[1]+b[1])/2,(a[2]+b[2])/2,length,h,w,'qsteel',0,'q01')
+ # Quaternion rotating the local X axis to the member direction.
+ u=[dx/length,dy/length,dz/length];qw=math.sqrt((1+u[0])/2)
+ objects[-1]['quat']=[0,-u[2]/(2*qw),u[1]/(2*qw),qw] if qw>1e-8 else [0,1,0,0]
+qmember('N1 shallow floating nose allowance',(4.9206,.08,4.245),(5.6206,.43,4.245),.15,.07)
+qmember('S1 RHS 250 x 150 x 8 pricing envelope',(5.6206,.43,4.245),(6.9178,.93,4.245))
+qmember('S3 rising turn spine',(6.9178,.93,4.245),(6.9178,1.25,5.525))
+qmember('S2 RHS 250 x 150 x 8 pricing envelope',(3.6606,3.05,5.525),(6.9178,1.25,5.525))
+for name,x,z,top in [('C1',5.7606,4.245,.43),('C2',6.9178,5.525,1.25)]:
+ bottom=-.1524
+ local('Q01 '+name+' MS post SHS 150 x 150 x 8 | conceptual / base unverified',x,.6+(top+bottom)/2,z,.15,top-bottom,.15,'qsteel',0,'q01')
+for name,x,z,level in [('A1 guest-side RC anchoring — not masonry',6.9178,3.745,1.0245),('A2 first-floor RC anchoring / arrival',3.425,5.525,3.15)]:
+ local('Q01 '+name+' | conceptual zone, anchors not designed',x,.6+level,z,.3,.3,.3,'qanchor',0,'q01')
+for z,level in [(3.745,1.1445),(5.025,1.4715)]:
+ for x in [6.4981,7.3375]:local('Q01 landing frame RHS 150 x 75 x 6 | conceptual',x,.6+level-.121,z+.5,.075,.15,1,'qsteel',0,'q01')
+ for zz in [z+.0375,z+.9625]:local('Q01 landing tie | conceptual',6.9178,.6+level-.121,zz,.7644,.15,.075,'qsteel',0,'q01')
+# Complete the conceptual arrival onto the existing first-floor slab footprint.
+qmember('A2 arrival transfer support',(3.425,3.05,5.525),(3.6606,3.05,5.525))
+local('Q01 first-floor receiving surface | +3270 mm above GF / conceptual',2.925,3.86,5.525,1,.02,1,'oak',0,'q01')
+# Pillar symbols traced from Villa 002 architectural floor plans.
+# Cross-sections approximate drawn symbol proportions; not a structural schedule.
+pillar_layout=[
+ ('P01',.115,.225,.23,.45),('P02',4.690,.115,.45,.23),('P03',7.710,.225,.23,.45),
+ ('P04',.115,3.805,.23,.45),('P05',3.425,3.695,.45,.23),('P06',7.710,3.585,.23,.45),
+ ('P07',7.600,5.997,.45,.23),('P08',.115,7.622,.23,.45),('P09',3.475,7.512,.23,.45),
+ ('P10',.520,11.022,.45,.23),('P11',3.585,11.022,.45,.23),('P12',7.600,11.022,.45,.23)]
+for f in range(3):
+ for ident,x,z,w,dp in pillar_layout:
+  local(ident+' • traced pillar location',x,.6+f*3.15+1.575,z,w,3.15,dp,'pillar',f,'pillar')
+  local(ident+' • cutaway pillar marker',x,.6+f*3.15+1.215,z,w,.01,dp,'pillar',f,'pillar-cap')
+# Ground portico symbol outside the main footprint; no implied upper-floor column.
+local('P13 • ground portico pillar',-2.980,1.875,11.437,.23,3.75,.45,'pillar',0,'pillar')
+# Terrace markers show projected positions, not invented column extensions.
+for ident,x,z,w,dp in pillar_layout:
+ local(ident+' • terrace projection marker',x,10.06,z,w,.02,dp,'pillar',3,'pillar-marker')
+# Terrace parapet, open stairwell guard. No invented rooftop room.
+for a,b in [((0,0),(W,0)),((0,0),(0,D)),((W,0),(W,D)),((0,D),(W,D))]:
+ # Keep the existing parapet inside face; extend thickness only outward.
+ dx,dz=b[0]-a[0],b[1]-a[1]
+ ox=(-.0016 if a[0]==0 else .0016) if dx==0 else 0
+ oz=(-.0016 if a[1]==0 else .0016) if dz==0 else 0
+ seg('Terrace parapet • 600 mm high / 8 inch thick', (PX+a[0]+ox,PZ+a[1]+oz),(PX+b[0]+ox,PZ+b[1]+oz),10.05,.6,EXTERIOR_WALL_THICKNESS,'wall',3)
+for a,b in [((3.425,3.745),(6.675,3.745)),((6.675,3.745),(6.675,6.095)),((3.425,6.095),(6.675,6.095))]:
+ seg('Terrace stairwell guard',(PX+a[0],PZ+a[1]),(PX+b[0],PZ+b[1]),10.05,.9,.04,'trim',3,'railing')
+# Approved external east lift: overall envelope is capped at 5 x 5 ft.
+# Shaft shown through occupied storeys; upper landing openings remain unassigned.
+lift_south,lift_north=4.3348,5.8588
+for f in range(3):
+ y=.6+f*3.15
+ for z in [lift_south+.04,lift_north-.04]:
+  local('Lift shaft glazed side • 5 ft envelope',-.762,y+1.575,z,1.524,3.15,.08,'glass',f,'lift')
+ local('Lift shaft east glazing',-1.484,y+1.575,5.0968,.08,3.15,1.364,'glass',f,'lift')
+ for x in [-1.484,-.04]:
+  for z in [lift_south+.04,lift_north-.04]:
+   local('Lift shaft corner post',x,y+1.575,z,.08,3.15,.08,'trim',f,'lift')
+ for z in [lift_south+.04,lift_north-.04]:
+  local('Lift shaft level beam',-.762,y+3.10,z,1.524,.1,.08,'trim',f,'lift')
+local('Lift base • 1524 x 1524 mm',-.762,.30,5.0968,1.524,.6,1.524,'slab',0,'slab')
+local('Lift cabin floor • indicative',-.762,.62,5.0968,1.30,.04,1.30,'floor',0,'lift')
+local('Lift shaft roof • indicative height',-.762,10.10,5.0968,1.524,.10,1.524,'trim',2,'lift')
+# Landing door shown closed; independent of the hinged garden glass doors.
+for z in [4.8718,5.3218]:local('Lift landing door • 900 mm opening',.075,1.65,z,.04,2.1,.446,'trim',0,'opening')
+for z in [4.6218,5.5718]:local('Lift landing jamb',.075,1.65,z,.15,2.1,.05,'trim',0,'opening')
+local('Lift landing header',.075,2.725,5.0968,.15,.05,1.0,'trim',0,'opening')
+local('Lift call panel',.163,1.75,5.65,.025,.20,.085,'trim',0,'opening')
+# Full-height east glazing between lift and P08; two outward-hinged leaves.
+glass_start,glass_end=5.8588,7.397
+door_south,door_north=5.9279,7.3279
+for z in [(glass_start+door_south)/2,(door_north+glass_end)/2]:
+ local('Dining glass door jamb',.075,2.075,z,.10,2.95,.0691,'trim',0,'opening')
+local('Dining fixed glass transom',.075,3.1375,6.6279,.025,.825,1.4,'glass',0,'opening')
+for y in [2.725,3.525]:local('Dining glazing header',.075,y,6.6279,.10,.05,1.5382,'trim',0,'opening')
+for hinge,direction in [(door_south,1),(door_north,-1)]:
+ # Open 80 degrees toward exterior (-X); remaining 10 degrees clear jambs.
+ end=(.075-.695*math.sin(math.radians(80)),hinge+direction*.695*math.cos(math.radians(80)))
+ a=(PX+.075,PZ+hinge); b=(PX+end[0],PZ+end[1])
+ seg('Dining hinged glass door • outward 80 degrees',a,b,.62,2.05,.025,'glass',0,'opening')
+ for y in [.62,2.65]:seg('Hinged glass leaf rail',a,b,y,.025,.035,'trim',0,'opening')
+ for x,z in [(.075,hinge),end]:local('Hinged glass leaf stile',x,1.65,z,.035,2.075,.035,'trim',0,'opening')
+ local('Glass door handle',end[0],1.65,end[1],.045,.25,.045,'trim',0,'opening')
+local('Dining exterior landing',-.70,.30,6.6279,1.40,.60,1.5382,'paving',0,'slab')
+# Three 150 mm drops from the 600 mm landing down to the site.
+for i in range(3):local('Dining garden step',-1.55-.30*i,(.45-.15*i)/2,6.6279,.30,.45-.15*i,1.5382,'paving',0,'stairs')
+# Entrance steps rise 600 mm; positioned from main door into retained forecourt.
+for k in range(4):local('Entrance step',2.75,(k+1)*.15/2,D+(4-k)*.30,1.5,(k+1)*.15,.30,'paving',0,'stairs')
+# Simple furniture establishes scale without prescribing an interior design.
+def bed(x,z,f):
+ y=.6+f*3.15
+ local('Bed base',x,y+.20,z,1.8,.4,2.0,'wood',f,'furniture');local('Mattress',x,y+.49,z,1.76,.18,1.96,'bed',f,'furniture')
+ local('Headboard',x,y+.65,z-1,1.9,1.3,.09,'wood',f,'furniture')
+ for dx in [-.45,.45]:local('Pillow',x+dx,y+.63,z-.63,.67,.13,.40,'white',f,'furniture')
+def sofa(x,z,w,f):
+ y=.6+f*3.15
+ local('Sofa',x,y+.30,z,w,.6,.8,'fabric',f,'furniture');local('Sofa back',x,y+.70,z-.32,w,.5,.17,'fabric',f,'furniture')
+ local('Coffee table',x,y+.37,z+1,w*.6,.07,.6,'wood',f,'furniture')
+for x,z,f in [(5.95,9.1,1),(5.6,1.85,1),(5.6,1.85,2)]:bed(x,z,f)
+# Guest bed east edge aligns to P02 centre x=4.690, extending west.
+# Headboard is recessed around the retained pillar projection, with its main back on the south wall.
+local('Guest bed base',5.59,.80,1.32,1.8,.4,2.0,'wood',0,'furniture')
+local('Guest mattress',5.59,1.09,1.32,1.76,.18,1.96,'bed',0,'furniture')
+local('Guest headboard against south wall',5.7025,1.25,.235,1.575,1.3,.17,'wood',0,'furniture')
+local('Guest headboard recess around P02',4.8025,1.25,.275,.225,1.3,.09,'wood',0,'furniture')
+for x in [5.14,6.04]:local('Guest pillow',x,1.23,.69,.67,.13,.40,'white',0,'furniture')
+# Southwest L-shaped cupboard: 1 ft reserved between bed and south run.
+# Three non-overlapping bodies wrap around the retained P03 projection.
+local('Guest cupboard south run',7.1949,1.8,.45,.8002,2.4,.60,'wood',0,'furniture')
+local('Guest cupboard corner infill beyond P03',7.635,1.8,.60,.08,2.4,.30,'wood',0,'furniture')
+local('Guest cupboard west return',7.375,1.8,1.0956,.60,2.4,.6912,'wood',0,'furniture')
+# Sliding faces stay inside cupboard footprint to preserve the reserved space.
+local('Guest cupboard south sliding face',6.9349,1.8,.742,.2802,2.34,.016,'white',0,'furniture')
+for z in [.9228,1.2684]:
+ local('Guest cupboard west sliding face',7.083,1.8,z,.016,2.34,.3376,'white',0,'furniture')
+# North-wall TV faces south toward the bed; Vastu exception explicitly approved.
+local('Guest TV wall mount',5.59,2.00,3.625,.30,.25,.04,'trim',0,'furniture')
+local('Guest TV frame',5.59,2.00,3.59,1.20,.70,.06,'trim',0,'furniture')
+local('Guest TV screen facing bed',5.59,2.00,3.557,1.15,.65,.006,'road',0,'furniture')
+local('Guest TV console',5.59,1.02,3.495,1.60,.40,.30,'wood',0,'furniture')
+local('Guest TV console top',5.59,1.235,3.495,1.60,.03,.30,'paving',0,'furniture')
+for x in [5.19,5.99]:
+ local('Guest TV console drawer',x,1.02,3.337,.77,.34,.016,'white',0,'furniture')
+ local('Guest TV console drawer pull',x,1.075,3.322,.18,.02,.014,'trim',0,'furniture')
+
+# North-west cupboards fill the north wall from TV console to retained P06.
+local('Guest north cupboard body',6.9925,1.8,3.495,1.205,2.4,.30,'wood',0,'furniture')
+for x in [6.69125,7.29375]:
+ local('Guest north cupboard sliding door',x,1.8,3.353,.5945,2.34,.016,'white',0,'furniture')
+
+sofa(1.4,5.35,2.15,2)
+# Revision 21: facing single armchairs, east back flush with the wall.
+# Keep both chairs wholly north of the stair void's z=6.095 slab edge.
+lounge_chair_z=6.545
+lounge_east_x=.55
+lounge_west_x=2.9588
+lounge_table_x=(lounge_east_x+lounge_west_x)/2
+for side,x,facing in [('east',lounge_east_x,1),('west',lounge_west_x,-1)]:
+ prefix='Lounge 1 '+side+' single armchair '
+ local(prefix+'base',x,3.75+.225,lounge_chair_z,.8,.25,.9,'wood',1,'furniture')
+ local(prefix+'seat cushion',x+facing*.045,3.75+.40,lounge_chair_z,.63,.15,.68,'fabric',1,'furniture')
+ local(prefix+'back',x-facing*.33,3.75+.55,lounge_chair_z,.14,.60,.9,'fabric',1,'furniture')
+ for z in [lounge_chair_z-.395,lounge_chair_z+.395]:
+  local(prefix+'arm',x,3.75+.51,z,.8,.20,.11,'fabric',1,'furniture')
+ for dx in [-.30,.30]:
+  for dz in [-.34,.34]:
+   local(prefix+'leg',x+dx,3.75+.05,lounge_chair_z+dz,.06,.10,.06,'wood',1,'furniture')
+local('Lounge 1 central coffee table top',lounge_table_x,3.75+.40,lounge_chair_z,.8,.04,.6,'wood',1,'furniture')
+for dx in [-.32,.32]:
+ for dz in [-.22,.22]:
+  local('Lounge 1 central coffee table leg',lounge_table_x+dx,3.75+.19,lounge_chair_z+dz,.045,.38,.045,'wood',1,'furniture')
+# Living: north TV, south/west L sofa, clear passage along south wall.
+local('Living sofa south base',5.600,.81,6.572,2.35,.30,.90,'wood',0,'furniture')
+local('Living sofa south back',5.600,1.19,6.197,2.35,.64,.15,'fabric',0,'furniture')
+for x in [4.81,5.58,6.35]:local('Living sofa south cushion',x,1.025,6.62,.74,.19,.70,'fabric',0,'furniture')
+local('Living sofa west return base',6.325,.81,7.672,.90,.30,1.30,'wood',0,'furniture')
+local('Living sofa west return back',6.700,1.19,7.672,.15,.64,1.30,'fabric',0,'furniture')
+for z in [7.347,7.997]:local('Living sofa west cushion',6.25,1.025,z,.70,.19,.62,'fabric',0,'furniture')
+local('Living sofa east arm',4.50,1.09,6.61,.15,.44,.82,'fabric',0,'furniture')
+local('Living sofa return end arm',6.325,1.09,8.247,.90,.44,.15,'fabric',0,'furniture')
+# User correction: return against west wall; south route clears full garden doorway.
+for o in objects:
+ if o['name'].startswith('Living sofa'):
+  o['p'][0]+=.9
+  o['p'][2]+=1.125
+local('Living coffee table',5.75,.99,8.775,1.0,.10,.65,'oak',0,'furniture')
+for x in [5.37,6.13]:local('Living coffee table leg',x,.78,8.775,.06,.32,.50,'trim',0,'furniture')
+local('Living north TV console',5.6,.97,10.767,2.4,.50,.40,'oak',0,'furniture')
+local('Living north TV console top',5.6,1.235,10.767,2.44,.03,.42,'wood',0,'furniture')
+for x in [4.8,5.6,6.4]:local('Living TV cabinet door',x,.97,10.556,.77,.44,.02,'white',0,'furniture')
+local('Living TV frame facing south',5.6,2.03,10.917,1.45,.84,.06,'trim',0,'furniture')
+local('Living TV screen facing south',5.6,2.03,10.884,1.39,.78,.006,'road',0,'furniture')
+# Garden door shown open outward: 940 mm rough opening, 900 mm between jambs.
+objects[:]=[o for o in objects if not o['name'].startswith('Living garden door •')]
+local('Living garden door outward-open leaf',8.185,1.65,6.27,.90,2.06,.04,'wood',0,'opening')
+local('Living garden door handle',8.535,1.60,6.305,.10,.03,.04,'trim',0,'opening')
+local('Living garden landing',8.325,.30,6.74,1.0,.60,1.20,'paving',0,'slab')
+for i in range(3):
+ height=.45-i*.15
+ local('Living garden access step '+str(i+1),8.975+i*.30,height/2,6.74,.30,height,1.20,'paving',0,'slab')
+# Drawing seating and coffee table removed by user request.
+for f in [0,1,2]:
+ y=.6+f*3.15
+ toilets=[(6.8,6.65)] if f==1 else []
+ toilets +=[(1.05,.85)] if f else []
+ for x,z in toilets:
+  local('WC',x,y+.22,z,.4,.44,.65,'white',f,'furniture');local('Vanity',x+.65,y+.8,z,.55,.15,.5,'white',f,'furniture')
+# Kitchen revision 08: east cooking run, west storage, northeast breakfast return.
+local('Kitchen rear counter',1.4375,1.025,.45,1.375,.85,.60,'white',0,'furniture')
+local('Kitchen rear worktop',1.4375,1.475,.45,1.375,.05,.60,'paving',0,'furniture')
+local('Kitchen east base cupboards',.45,1.025,1.865,.60,.85,3.43,'white',0,'furniture')
+local('Kitchen continuous east worktop',.45,1.475,1.865,.60,.05,3.43,'paving',0,'furniture')
+for z in [.45,1.05,1.65,2.25,2.85,3.30]:
+ local('Kitchen base cupboard front',.758,1.025,z,.016,.78,.43 if z==3.30 else .56,'wood',0,'furniture')
+local('Refrigerator',3.125,1.55,3.105,.85,1.9,.85,'trim',0,'furniture')
+local('Refrigerator east-facing door',2.694,1.55,3.105,.012,1.84,.81,'paving',0,'furniture')
+local('Refrigerator door handle',2.668,1.58,3.40,.04,.48,.025,'trim',0,'furniture')
+local('Refrigerator freezer division',2.684,1.99,3.105,.012,.012,.81,'trim',0,'furniture')
+for n in range(4):
+ z=.15+(n+.5)*.62
+ local('Kitchen west full-height cupboard '+str(n+1),3.25,1.8,z,.6,2.4,.616,'white',0,'furniture')
+ for level,h in [(1.52,1.76),(2.71,.54)]:
+  local('Kitchen west cupboard door',2.942,level,z,.016,h,.596,'wood',0,'furniture')
+ local('Kitchen west cupboard handle',2.916,1.65,z+.23,.036,.36,.025,'trim',0,'furniture')
+# Four-burner hob at the former east window, with an indicative wall hood.
+local('Kitchen stove glass hob',.45,1.515,1.25,.50,.03,.75,'trim',0,'furniture')
+for x in [.33,.57]:
+ for z in [1.04,1.46]:
+  local('Kitchen stove burner',x,1.54,z,.14,.02,.14,'paving',0,'furniture')
+  local('Kitchen stove burner centre',x,1.553,z,.065,.008,.065,'trim',0,'furniture')
+for z in [1.02,1.17,1.32,1.47]:local('Kitchen stove control',.66,1.539,z,.025,.016,.025,'white',0,'furniture')
+local('Kitchen chimney hood',.435,2.35,1.25,.57,.12,.90,'trim',0,'furniture')
+local('Kitchen chimney flue',.31,2.98,1.25,.28,1.14,.32,'paving',0,'furniture')
+# Open underside preserves visual openness at the northeast corner (user approved).
+local('Kitchen breakfast counter attached to P04',1.055,1.475,3.905,1.65,.05,.65,'paving',0,'furniture')
+for z in [3.68,4.13]:local('Kitchen breakfast counter slender leg',1.79,1.025,z,.045,.85,.045,'trim',0,'furniture')
+local('Dining table • rotated 90 degrees',2.4,1.36,5.7,1.0,.10,1.85,'wood',0,'furniture')
+for xx in [1.62,3.18]:
+ for zz in [5.05,5.70,6.35]:local('Dining chair',xx,.85,zz,.45,.5,.44,'fabric',0,'furniture')
+for xx in [4.15,5.0,5.85,6.7]:
+ local('Theatre seat',xx,7.25,9.4,.7,.7,.85,'fabric',2,'furniture');local('Theatre seat back',xx,7.6,9.73,.7,.9,.13,'fabric',2,'furniture')
+local('Theatre screen',5.6,8.6,6.15,2.65,1.5,.06,'trim',2,'furniture')
+# Revision 20: first-floor south-wall media unit, clear of P04 and master door.
+local('Lounge 1 TV console',1.265,4.17,3.945,1.8,.6,.4,'wood',1,'furniture')
+local('Lounge 1 TV frame',1.265,5.25,3.805,1.4,.8,.06,'trim',1,'furniture')
+local('Lounge 1 TV screen',1.265,5.25,3.839,1.34,.74,.006,'road',1,'furniture')
+# Approved Lounge 1 swing, placed below the P08-P09 beam line.
+# Dimensions refer to platform footprint and top; 2 ft is from P08 west face.
+swing_x0=.230+.6096
+swing_x1=swing_x0+1.8288
+swing_x=(swing_x0+swing_x1)/2
+beam_z=lambda x:7.622+(x-.115)*(7.512-7.622)/(3.475-.115)
+swing_z=beam_z(swing_x)
+swing_top=3.75+.9144
+local('Lounge 1 swing platform | 6 x 3 ft | top 3 ft above FFL',swing_x,swing_top-.06,swing_z,1.8288,.12,.9144,'oak',1,'furniture')
+# Open slatted back faces north; the swing seat looks south toward the TV.
+for x in [swing_x0+.045,swing_x1-.045]:
+ local('Lounge 1 swing arm',x,swing_top+.30,swing_z,.09,.07,.9144,'wood',1,'furniture')
+ for z in [swing_z-.38,swing_z+.38]:
+  local('Lounge 1 swing arm post',x,swing_top+.15,z,.045,.30,.045,'wood',1,'furniture')
+for i in range(12):
+ x=swing_x0+.09+i*(1.8288-.18)/11
+ local('Lounge 1 swing back slat',x,swing_top+.28,swing_z+.4172,.055,.56,.045,'oak',1,'furniture')
+local('Lounge 1 swing back rail',swing_x,swing_top+.56,swing_z+.4172,1.8288,.065,.07,'wood',1,'furniture')
+# Indicative beam envelope only: dimensions and anchors require engineering.
+seg('Lounge 1 P08-P09 beam | indicative support envelope',(PX+.115,PZ+7.622),(PX+3.475,PZ+7.512),6.45,.30,.23,'slab',1,'structure')
+def swing_rod(name,a,b,width):
+ dx,dy,dz=[b[i]-a[i] for i in range(3)]
+ length=math.sqrt(dx*dx+dy*dy+dz*dz)
+ local(name,(a[0]+b[0])/2,(a[1]+b[1])/2,(a[2]+b[2])/2,width,length,width,'trim',1,'furniture')
+ # Quaternion maps local vertical axis to the suspension direction.
+ q=[dz/length,0,-dx/length,1+dy/length]
+ n=math.sqrt(sum(v*v for v in q))
+ objects[-1]['quat']=[v/n for v in q]
+for x in [swing_x0+.07,swing_x1-.07]:
+ local('Lounge 1 swing anchor | conceptual',x,6.435,beam_z(x),.12,.03,.12,'trim',1,'furniture')
+ for z in [swing_z-.37,swing_z+.37]:
+  swing_rod('Lounge 1 swing suspension | conceptual',(x,swing_top,z),(x,6.42,beam_z(x)),.018)
+# Revision 19: confirmed GF-to-FF rise 3270 mm. Translate the upper stack
+# by 120 mm so subsequent 3150 mm storeys and their existing stair flights stay coherent.
+for o in objects:
+ if o['floor']>=1:
+  if 'p' in o:o['p'][1]+=.12
+  else:o['y']+=.12
+  # Room finishes share the specified FFL rather than sitting 24 mm above it.
+  if o['kind']=='floor' and o['name'].endswith(' flooring'):o['p'][1]-=.024
+ elif o['floor']==0 and 'p' in o:
+  top=o['p'][1]+o['s'][1]/2
+  # Close the storey-height increase above retained doors/windows; retain sill heights.
+  full_wall=o['kind']=='structure' and o['mat']=='wall' and abs(top-3.55)<1e-7
+  full_column=o['kind']=='pillar' and abs(top-3.75)<1e-7
+  full_lift=o['kind']=='lift' and abs(top-3.75)<1e-7
+  if full_wall or full_column or full_lift:
+   o['p'][1]+=.06;o['s'][1]+=.12
+metadata={'title':'Villa 002 on Villa 001 plot','units':'metres','source':'https://autode.sk/4yC0bW4','drawing':'LS - NORTH FACING VILLA 1 to 5 -12.06.2024.dwg','plot':plot,'buildingOrigin':[PX,PZ],'width':W,'depth':D,'levels':[.6,3.75,6.9,10.05],'parapet':.6,'frontLeftSetback':front_at(PX)-(PZ+D),'plotEdges':{'rear':13.142,'right':21.075,'front':16.116,'left':23.286},'revision':'14-drawing-pooja','guestBedroomRevision':{'southWindow':{'xInterval':[3.650,4.465],'height':1.5,'sill':.9,'between':'kitchen partition and P02'},'westDoor':{'zInterval':[2.548,3.31],'width':.762,'height':2.1,'pillarGap':.05},'westWindow':{'zInterval':[1.4812,2.3956],'width':.9144,'height':1.5,'sill':.9,'doorGap':.1524},'bed':{'eastEdgeX':4.69,'centreLocal':[5.59,1.32],'size':[1.8,2.0],'headDirection':'south','headboard':'attached to south wall with recess around P02'},'cupboards':{'corner':'southwest','depth':.6,'height':2.4,'southStartX':6.7948,'westEndZ':1.4412,'bedSideTableSpace':.3048,'windowFrameGap':.02,'pillar':'P03 retained and wrapped'},'northCupboards':{'xInterval':[6.39,7.595],'zInterval':[3.345,3.645],'width':1.205,'depth':.3,'height':2.4,'between':'TV console and P06','location':'northwest'},'tv':{'wall':'north','facing':'south toward bed','centreX':5.59,'screenSize':[1.2,.7],'consoleSize':[1.6,.4,.3],'vastuExceptionApproved':True}},'kitchenRevision':{'utilityBoundsLocal':[0,-1.325,3.6,0],'utilityDoor':{'wall':'south','centreX':2.55,'width':.75},'fridgeCentreLocal':[3.125,3.105],'fridgeSize':[.85,1.9,.85],'fridgeFacing':'east','westCupboards':{'depth':.6,'height':2.4,'zInterval':[.15,2.63]},'stoveCentreLocal':[.45,1.25],'cookFacing':'east','eastWindow':{'zInterval':[2.33,3.53],'width':1.2,'height':1.0,'sill':1.1},'breakfastCounter':{'pillar':'P04','size':[1.65,.65],'height':.9,'openUnderside':True},'southWindow':{'status':'4 by 3 ft requested by user','size':[1.2192,.9144],'sill':1.2,'xInterval':[.8558,2.075],'doorGap':.1},'vastuExceptionsApproved':['south utility-only door','northeast breakfast counter with open underside']},'kitchenGuestPartition':{'centreX':3.600,'thickness':.100,'kitchenFaceX':3.550,'bedroomFaceX':3.650,'alignedPillar':'P05','pillarBedroomFaceX':3.650,'shiftTowardBedroomMetres':.525,'door':{'wall':'front wall beside stairs','xInterval':[3.650,4.550],'widthMetres':.9}},'pillars':{'layout':pillar_layout,'sizesAreIndicative':True,'groundPorticoPillar':True},'pooja':{'clearSizeMetres':[1.2192,1.2192],'corner':'north-east','windowPlacement':'same east-side wall; 3 ft from pooja outer wall toward rear'},'drawingWindow':{'widthMetres':drawing_window_width,'heightMetres':drawing_window_height,'sillAboveFinishedFloorMetres':drawing_window_sill,'gapFromPoojaOuterWallMetres':.9144,'zInterval':[drawing_window_start,drawing_window_near_pooja],'pillarConflict':'P08 intersects rear edge; original pillar retained'},'windowRevisionStatus':'Requested opening depicted; traced pillar P08 conflict requires resolution','groundStair':{'straightLowerRises':6,'winderRises':3,'returnRises':9,'riserMetres':.175,'totalRiseMetres':3.15,'firstTreadStartX':4.265,'guestDoorWall':'front wall at z=3.695 beside stairs','guestDoorX':[3.650,4.550]},'notes':['Revision 12: 1.205 m wide, 300 mm deep, 2.4 m tall cupboards fill the north wall west of the TV console up to retained P06. Depth matches the TV console and height matches the southwest cupboards. Sliding doors remain within the footprint, clear of the west exterior doorway. Northwest cupboard placement is accepted by the reviewed traditional guidance.','Revision 11: guest west door reduced to 2.5 ft and west window to 3 ft, retaining 1.5 m window height and 0.5 ft gap. Door north edge stays fixed. A 600 mm deep, 2.4 m high L-shaped cupboard wraps around P03 in the southwest, stops 20 mm before the window frame and leaves exactly 1 ft beside the bed for a side table. South/west heavy storage fits reviewed traditional Vastu guidance.','Guest bedroom revision 09: south window resized to the 815 mm gap between partition and P02, height 1.5 m. A 3 ft exterior door is placed on the west wall immediately south of P06; a 1.2 × 1.5 m west window sits 0.5 ft farther south. Both window sills remain 900 mm. Bed east edge aligns to P02 centre and extends west, with a headboard fitted around P02 against the south wall; north-wall TV and console face the bed, with the Vastu exception explicitly approved by the user. Exterior door opens at the 600 mm plinth level; exterior landing and steps are not yet detailed.','Kitchen revision 08: same fridge moved against west wall beside P05, with full-height cupboards along the rest of that wall. East-facing hob and chimney replace the old east window; that window moves south of northeast P04. Continuous east worktop joins an open breakfast counter attached to P04. User approved the south utility-only doorway and open northeast breakfast counter as Vastu exceptions. New south window is 4 × 3 ft, sill 1.2 m above floor, 100 mm beside utility door. Its area is smaller than the east window; reviewed traditional guidance specifies no fixed maximum south-window size.','Utility moved outside the south kitchen wall, retaining its 3.600 × 1.325 m footprint with rotated orientation. The 750 mm utility door is centered at the former fridge x=2.550 m; the old east-side door is closed. The revision 07 fridge position was superseded by revision 08 west-wall placement. Rear counter shortened to clear the new doorway.','Corrected alignment: bedroom-side face of the 100 mm wall is flush with the bedroom-side edge of P05 at x=3.650 m; wall centre x=3.600 m. Door restored to the front wall beside stairs, immediately beyond P05. The 900 mm doorway and existing stair approach still require a circulation clearance review; the staircase has not been moved.','Drawing-room partitions removed; new 4 × 4 ft clear pooja room added at north-east. A front lining clears the front pillar projection. The sliding door is replaced by a 4 ft wide × 5 ft high window, 3 ft from the pooja outer wall, with a 2 ft sill above finished floor. Traced pillar P08 intersects its rear edge and remains visible; the opening is a design proposal requiring that conflict to be resolved.','Pillar positions traced from architectural solid symbols: 12 within the building on each occupied floor, plus the ground portico pillar. Sizes and exact coordinates are interpreted, not dimensioned structural data. Terrace items are projection markers only.','Ground floor revised per user instructions: guest toilet and powder room removed; guest bedroom rear-right, dining middle-left, living front-right; kitchen/dining wall removed.','Ground stair uses 6 straight lower rises, 3 turning winders and 9 return rises at 175 mm. The winders occupy the old landing and former powder-room area. Winder going, headroom, guards and structural support need detailed architectural resolution.','Revised guest bedroom is 4.025 × 3.495 m; kitchen is 3.400 × 3.495 m. These are design dimensions for the revision, not original drawing labels.','Dimension-led visual reconstruction from Autodesk Viewer, not a native DWG/BIM conversion.','Building footprint, plot edge lengths, front-left setback and level heights follow the read dimensions.','Internal wall junctions, window positions, balcony/frame offsets and stair tread division are interpreted from the visible plans.','Some side window bays are represented schematically where clear wall length is limited.','Neutral materials, furniture, boundary wall and gate are illustrative. Lift is a reserved space only.','Not a construction or fabrication model.'], 'materials':materials,'objects':objects,'rooms':rooms}
+metadata['diningRevision']={'lift':{'overallSize':[1.524,1.524],'xInterval':[-1.524,0],'zInterval':[4.3348,5.8588],'P04FaceGap':.3048,'doorWidth':.9,'doorCentreZ':5.0968,'upperStops':'not detailed','vastuExceptionApproved':True},'glazing':{'zInterval':[5.8588,7.397],'overallWidth':1.5382,'height':2.95,'doors':'paired outward hinged','combinedOpening':1.4,'doorHeight':2.1},'table':{'centre':[2.4,5.7],'size':[1,1.85],'rotationDegrees':90},'circulation':{'clearWidthToTuckedChairs':1.245,'xInterval':[.15,1.395]}}
+metadata['notes'].insert(0,'Revision 13: approved east-side external lift, maximum 5 x 5 ft overall (1524 mm square), 1 ft north of P04 north face. 900 mm proposed entrance into dining. Remaining 1538.2 mm bay is full-height glazing with paired outward-hinged glass doors, 1400 mm proposed combined opening and fixed transom. Table rotated 90 degrees and shifted west, leaving 1245 mm beside tucked chairs. Lift product, upper stops, pit and headroom are not detailed. East-side lift Vastu uncertainty explicitly approved; traditional beliefs are not scientifically established effects.')
+metadata['notes']=[n.replace('Lift is a reserved space only.','Lift enclosure is a space-planning proposal; no lift product is selected.') for n in metadata['notes']]
+metadata['drawingWindow'].update(gapFromPoojaOuterWallMetres=pooja_outer_rear-drawing_window_near_pooja,pillarConflict='Resolved: frame clear of P08 by 240.8 mm')
+metadata['windowRevisionStatus']='P08 overlap resolved; original 4 x 5 ft window centered in clear bay'
+metadata['pooja'].update(windowPlacement='Drawing window centered between P08 and pooja south screen',southScreen={'material':'light oak','slatWidth':.03,'height':2.95},eastVent={'width':.8,'height':.35,'sill':2.45,'centreZ':10.2974},cabinet={'wall':'east','size':[.35,.65,.9],'centre':[.325,10.2974],'floatingBaseAboveFloor':.2},westDoorStatus='Existing west entry retained and widened to full-side paired hinged doors',westDoors={'overallWidth':1.2192,'clearFrameOpening':1.1392,'leafWidth':pooja_leaf,'height':2.86,'swingDegrees':70,'directionUnchanged':True})
+metadata['drawingRevision']={'furnitureRemoved':True,'partition':{'xInterval':[1.45,3.36],'centreZ':7.622,'height':2.4,'thickness':.08,'material':'light oak open slats','P08SideClearPassage':1.22},'vastuReview':'Light open screens, east light/ventilation and east-facing worship retained; existing west entrance direction retained, now with paired shutters.'}
+metadata['notes'].insert(0,'Revision 14: drawing furniture removed; 4 x 5 ft east window relocated to clear P08, with 240.8 mm between pillar and frame. Light oak open partition separates dining/drawing with a 1220 mm passage beside P08. Pooja south wall replaced by spaced oak slats; 800 x 350 mm high east vent, sill 2450 mm, above a floating east-wall cabinet. Existing west entry retained, with wall replaced by full-side paired hinged doors; user clarified that the west entrance already existed.')
+metadata['notes']=[n.replace('Traced pillar P08 intersects its rear edge and remains visible; the opening is a design proposal requiring that conflict to be resolved.','The original P08 clash was resolved in revision 14 by centering the window within the clear bay.') for n in metadata['notes']]
+metadata['revision']='16-living-south-passage'
+metadata['livingRevision']={'southWall':{'centreZ':6.047,'xInterval':[3.525,7.675],'thickness':.10},'tv':{'wall':'north','viewersFace':'north'},'sofa':{'sides':['south','west'],'xInterval':[5.325,7.675],'zInterval':[7.247,9.447]},'southPassage':{'clearWidth':1.15,'zInterval':[6.097,7.247],'xInterval':[3.525,7.675],'access':'garden door across south wall, around east end of sofa'},'gardenDoor':{'zInterval':[6.25,7.19],'clearWidth':.9,'swing':'outward','exteriorSteps':3},'westWindow':{'zInterval':[7.5,10.3774],'size':[2.8774,1.5],'sill':1.0,'northwestCornerOffset':.6096},'northWindow':False,'vastuExceptionsApproved':True}
+metadata['notes'].insert(0,'Revision 16: south stair partition retained; north-wall TV and low cabinet face a south/west L sofa. A 1150 mm passage behind the north-facing sofa runs across the south wall from the garden door to the east end of the sofa. The east-facing return now sits against the west wall; 1150 mm clears the full door opening and frame. Combined west window is 2877.4 x 1500 mm, sill 1000 mm, north edge 609.6 mm from northwest inside corner. No north window. All existing pillars and stairs retained. User approved remaining traditional Vastu uncertainties; these are not scientifically established effects.')
+metadata['revision']='17-Q01-stair-coordination'
+metadata['groundStair']={'quotation':'Q01','status':'Conceptual pending site survey and structural engineering; not for fabrication','risers':20,'riserMetres':.1635,'totalRiseMetres':3.27,'lowerTreads':6,'connectorTreads':1,'upperTreads':10,'landings':2,'landingSize':[.9144,1],'surfaces':q01_surfaces,'posts':2,'anchoringZones':['A1','A2'],'ascent':'westward then clockwise','beamAlignmentX':7.375,'guestDoorLateralGap':.2306,'arrivalConnection':.2356,'northSouthOverruns':[.028,.078],'legacyFirstFloorLevelDifference':.12,'upperStairClearance':'Accepted per owner; reported landing separation 3048 mm, not measured soffit clearance','vastuReview':'Prior selected direction and stair zone preserved; traditional guidance, not scientifically established effects or universal certification'}
+metadata['notes'].insert(0,'Revision 17: selected Q01 floating stair replaces ground winders: 20 x 163.5 mm rises, six lower treads, two 914.4 x 1000 mm landings, one connector and ten upper treads. Two conceptual MS posts and A1/A2 zones. All steel and clearances pending site survey and structural engineering. Zero nominal beam-line gap, 28/78 mm N-S overrun, door swing, pillar interfaces and base bearings remain unresolved. Q01 arrival +3270 above GF is 120 mm above legacy first floor; existing upper structure retained, not represented as reconciled. Living south passage stays 1150 mm. Westward / clockwise ascent and all approved Vastu exceptions preserved.')
+metadata['revision']='18-exterior-wall-thickness'
+metadata['exteriorWallRevision']={'standardThickness':.2032,'groundStairBackThickness':.1016,'fixedFace':'inside','stairBack':{'wall':'west exterior between P06 and P07 clear faces','zInterval':list(STAIR_BACK_Z),'insideX':W-.15,'outsideX':W-.15+.1016},'outerWallBounds':[-.0532,-.0532,W+.0532,D+.0532],'outerWallSize':[W+.1064,D+.1064],'outerWallFrontLeftSetback':front_at(PX-.0532)-(PZ+D+.0532),'terraceParapetThickness':.2032,'structureStatus':'Existing slabs, beams and pillars retained; outward masonry support and facade junctions require site / structural coordination'}
+metadata['notes'].insert(0,'Revision 18: all main exterior masonry on ground, first and second floors is 8 inches (203.2 mm); ground west wall between the clear faces of P06/P07, z=3.810–5.882 m, is 4 inches (101.6 mm). Terrace outer parapets are also 8 inches. Inside faces are fixed per owner: rooms, furniture, Q01 stair, internal partitions, pillar positions and the 1150 mm living passage are unchanged. Standard masonry grows 53.2 mm outward; the stair bay exterior retracts 48.4 mm. Window/door widths and heights retained. Existing slabs and structural supports are not resized; outward masonry bearing and facade junctions require coordination. Site compound walls and glazed lift enclosure are unchanged. Prior traditional Vastu direction and approved exceptions retained; this is not scientific validation or structural certification.')
+metadata['revision']='19-ground-stair-first-floor-arrival'
+metadata['levels']=[.6,3.87,7.02,10.17]
+metadata['groundStair'].update(legacyFirstFloorLevelDifference=0,arrivalConnected=True,firstFloorFinishedLevel=3.87,receivingSurface={'xInterval':[2.425,3.425],'zInterval':[5.025,6.025]},stairBackWindowRemoved=True)
+metadata['levelRevision']={'groundToFirst':3.27,'upperStoreyRise':3.15,'upperStackShift':.12,'basis':'Owner confirmed Q01 20 x 163.5 mm; upper storeys translated to retain existing upper flights'}
+metadata['notes']=[n.replace('Q01 arrival +3270 above GF is 120 mm above legacy first floor; existing upper structure retained, not represented as reconciled.','Revision 19 supersedes the earlier level mismatch: first floor corrected to +3270 above GF; upper stack translated 120 mm.') for n in metadata['notes']]
+metadata['notes'].insert(0,'Revision 19: west stair-back window removed and 4-inch masonry closed. Q01 remains 20 equal 163.5 mm rises to first-floor FFL +3.870 m site datum (+3270 mm above GF). Arrival strip and receiving surface connect at the same level; A2 transfer steel remains conceptual. Upper storeys translate +120 mm, retaining their 3150 mm rise and existing stairs. Ground walls and columns extend at their tops to meet the corrected storey. Plan geometry, fixed inside wall faces, living passage and approved Vastu directions/exceptions are unchanged. Steel, guards, support capacities and remaining clearance warnings require site survey and structural engineering; no fabrication approval implied.')
+metadata['revision']='20-lounge-first-floor'
+metadata['loungeFirstFloorRevision']={'status':'Complete; requested sofa and swing exceptions approved','liftDoor':{'width':.9,'centreZ':5.0968},'eastWindow':{'zInterval':[5.877,7.377],'size':[1.5,1.2],'sill':.9,'P08FrameClearance':0},'tv':{'wall':'south','xInterval':[.365,2.165]},'P08P09PartitionRemoved':True,'bedroom1SlidingOpeningClosed':True}
+metadata['loungeFirstFloorRevision'].update(sofa={'size':[2.15,.8],'centreLocal':[1.555,5.65],'backDirection':'east toward relocated window','facing':'west','eastPassage':1.0},swing={'platformSize':[1.8288,.9144],'xInterval':[swing_x0,swing_x1],'centreZ':swing_z,'gapFromP08WestFace':.6096,'seatTopAboveFFL':.9144,'seatTopSiteDatum':3.87+.9144,'beamLine':'P08 to P09','supportStatus':'Indicative beam and suspension; structural sizing and swing travel require verification'},vastuExceptionsApproved=['east-backed lounge sofa','swing directly below P08-P09 beam'])
+metadata['diningRevision']['lift']['upperStops']='First-floor Lounge 1 landing door added; second-floor stop not detailed'
+metadata['notes'].insert(0,'Revision 20: Lounge 1 lift entrance added at the existing shaft; 1500 x 1200 mm east window moved beside P08. South-wall TV and 1800 mm console installed between P04 and master door. P08-P09 partition and door removed, and Bedroom 1 sliding opening closed with masonry. Existing 2150 mm sofa rotated with back east toward window, leaving 1000 mm east-side access to the lift. Swing platform is 1828.8 x 914.4 mm, its east edge 609.6 mm from P08 west face, with its top 914.4 mm above first-floor FFL. Support beam, anchors and suspension are conceptual, not structurally sized; moving swing clearance requires verification. Owner explicitly approved east-backed sofa and under-beam swing as traditional Vastu exceptions; these beliefs are not scientifically established effects.')
+metadata['revision']='21-lounge-facing-armchairs'
+metadata['loungeFirstFloorRevision']['status']='Complete; sofa replaced by facing single armchairs'
+metadata['loungeFirstFloorRevision']['sofa']={'removed':True}
+metadata['loungeFirstFloorRevision']['armchairs']={'size':[.8,.9],'centreZ':lounge_chair_z,'east':{'centreX':lounge_east_x,'facing':'west','backWallX':.15,'wallGap':0,'gapNorthOfLiftEnclosure':6.095-5.8588},'west':{'centreX':lounge_west_x,'facing':'east','backEdgeX':lounge_west_x+.4,'walkingSpaceBehind':4.775-(lounge_west_x+.4),'walkingSpaceMeasuredTo':'east face of Bedroom 1 toilet partition','southEdgeAtContinuousSlabZ':6.095}}
+metadata['loungeFirstFloorRevision']['table']={'centreLocal':[lounge_table_x,lounge_chair_z],'size':[.8,.6],'topAboveFFL':.42,'alignment':'centred between facing chairs and on swing centreline','chairFrontGapEach':.4044,'stationarySwingPlatformGap':swing_z-.4572-(lounge_chair_z+.3)}
+metadata['loungeFirstFloorRevision']['vastuReview']='Smaller east guest chair retains the approved east-backed seating direction; west chair faces east. Prior swing exception retained. Traditional guidance, not scientifically established effects.'
+metadata['notes'].insert(0,'Revision 21: Lounge 1 sofa and old table removed. Two 800 mm deep x 900 mm wide single armchairs face each other; east chair back is flush with the east inside wall, 236.2 mm north of the lift enclosure. West chair leaves 1416.2 mm behind it to the toilet partition east face; both chairs start north of the stair opening at z=6.095. The 800 x 600 mm coffee table is centred between chairs, aligned with the swing centreline, with 404.4 mm to each chair front. Swing geometry remains unchanged; its moving clearance and structural support remain unverified. Smaller east-side guest seating retains the approved directional exception; west chair faces east. Traditional Vastu guidance is not scientific validation.')
+(OUT/'villa-002-model.json').write_text(json.dumps(metadata,separators=(',',':')))
+# Export standard glTF binary (GLB), preserving semantic groups as node extras.
+verts=[[-.5,-.5,-.5],[.5,-.5,-.5],[.5,.5,-.5],[-.5,.5,-.5],[-.5,-.5,.5],[.5,-.5,.5],[.5,.5,.5],[-.5,.5,.5]]
+faces=[[0,3,2,1],[4,5,6,7],[0,4,7,3],[1,2,6,5],[0,1,5,4],[3,7,6,2]]
+def mesh_data(v,fs):
+ pp=[];nn=[]
+ for f in fs:
+  for j in range(1,len(f)-1):
+   tri=[v[f[0]],v[f[j]],v[f[j+1]]];u=[tri[1][k]-tri[0][k] for k in range(3)];w=[tri[2][k]-tri[0][k] for k in range(3)]
+   n=[u[1]*w[2]-u[2]*w[1],u[2]*w[0]-u[0]*w[2],u[0]*w[1]-u[1]*w[0]];mag=math.sqrt(sum(t*t for t in n)) or 1;n=[t/mag for t in n]
+   for p in tri:pp+=p;nn+=n
+ return pp,nn
+blob=bytearray();views=[];access=[];meshes=[];nodes=[]
+def acc(vals):
+ off=len(blob);blob.extend(struct.pack('<'+'f'*len(vals),*vals));views.append({'buffer':0,'byteOffset':off,'byteLength':len(vals)*4,'target':34962})
+ data={'bufferView':len(views)-1,'componentType':5126,'count':len(vals)//3,'type':'VEC3','min':[min(vals[k::3]) for k in range(3)],'max':[max(vals[k::3]) for k in range(3)]};access.append(data);return len(access)-1
+matnames=list(materials)
+def mesh(v,fs,mat):
+ p,n=mesh_data(v,fs);meshes.append({'primitives':[{'attributes':{'POSITION':acc(p),'NORMAL':acc(n)},'material':matnames.index(mat)}]});return len(meshes)-1
+cubemesh={m:mesh(verts,faces,m) for m in materials}
+for o in objects:
+ node={'name':o['name'],'extras':{'floor':o['floor'],'kind':o['kind']}}
+ if 'poly' in o:
+  poly=o['poly']; N=len(poly); vv=[[p[0],o['y'],p[1]] for p in poly]+[[p[0],o['y']+o['h'],p[1]] for p in poly]
+  ff=[list(range(N)),list(range(2*N-1,N-1,-1))]+[[i,(i+1)%N,(i+1)%N+N,i+N] for i in range(N)]
+  node['mesh']=mesh(vv,ff,o['mat'])
+ else:
+  node.update(mesh=cubemesh[o['mat']],translation=o['p'],scale=o['s'])
+  if o.get('quat'):node['rotation']=o['quat']
+  elif o['rot']:node['rotation']=[0,math.sin(o['rot']/2),0,math.cos(o['rot']/2)]
+ nodes.append(node)
+gltf={'asset':{'version':'2.0','generator':'Villa 002 dimension-led reconstruction'},'scene':0,'scenes':[{'nodes':list(range(len(nodes)))}],'nodes':nodes,'meshes':meshes,'materials':[{'name':m,'pbrMetallicRoughness':{'baseColorFactor':materials[m],'metallicFactor':.12 if m in ['trim','glass'] else 0,'roughnessFactor':.25 if m=='glass' else .8},'alphaMode':'BLEND' if materials[m][3]<1 else 'OPAQUE','doubleSided':True} for m in matnames],'buffers':[{'byteLength':len(blob)}],'bufferViews':views,'accessors':access,'extras':{k:v for k,v in metadata.items() if k not in ['objects','rooms','materials']}}
+j=json.dumps(gltf,separators=(',',':')).encode();j+=b' '*((-len(j))%4);blob+=b'\0'*((-len(blob))%4)
+glb=struct.pack('<III',0x46546c67,2,12+8+len(j)+8+len(blob))+struct.pack('<II',len(j),0x4e4f534a)+j+struct.pack('<II',len(blob),0x004e4942)+blob
+(OUT/'villa-002-on-villa-001.glb').write_bytes(glb)
+# Geometric checks with independent boundary distance measurements.
+actual=[math.dist(plot[i],plot[(i+1)%4]) for i in range(4)]
+assert all(abs(x-y)<1e-8 for x,y in zip(actual,[13.142,21.075,16.116,23.286]))
+assert abs(metadata['frontLeftSetback']-6.892)<.003
+assert all(all(math.isfinite(v) and v>0 for v in o['s']) for o in objects if 's' in o)
+print(json.dumps({'objects':len(objects),'rooms':len(rooms),'GLB_bytes':len(glb),'plot_edges_verified_m':actual,'front_left_setback_m':metadata['frontLeftSetback']}))

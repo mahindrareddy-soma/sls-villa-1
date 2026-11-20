@@ -1,0 +1,24 @@
+Category,Description,Graphic objects,Specification,Ready to order
+columns,Lift SHS columns,14,SHS 150 × 150 × 6 mm — owner-selected candidate; engineering pending,No
+rings,Lift ring / side beams,21,RHS 200 × 150 × 6 mm (200 vertical) — candidate; engineering pending,No
+braces,Lift bracing,16,SHS 60 × 60 × 4 mm — owner-selected candidate; engineering pending,No
+arms,Balcony arms / landing outriggers,12,Section and wall thickness TBD; 100 × 150 mm visual envelope,No
+rails,Grating edge / threshold rails,42,Section and wall thickness TBD; 80 × 100 mm visual envelope,No
+b1,First-floor B1 support beam,1,RHS 200 × 150 × 6 mm (200 vertical) — B1 candidate; engineering pending,No
+posts,Canopy-post bearing reservations,2,Actual centres / count / section / footing TBD; guides only,No
+grating,Galvanized open steel grating,307,Bar section / aperture / panel cuts TBD; 40 mm visual depth,No
+transition,Flush transition covers,9,Width / thickness / bearing / movement gap TBD,No
+baseplate,Lift base plates,2,300 × 300 × 20 mm — inherited visual example; design TBD,No
+plate16,Lift end / splice / gusset plates,20,16 mm visual example; shape / thickness / steel grade TBD,No
+rccplate,Steel-to-RCC bearing / seat plates,18,Plate / stiffener / grout / anchors TBD,No
+bolt,Structural bolt graphics,128,M20 visual examples; actual sizes / count / grade TBD,No
+nut,Nut graphics,64,Match engineered bolt diameter / grade; M20 graphic only,No
+washer,Washer graphics,64,Match engineered bolt / nut assembly; graphic only,No
+anchor,Concrete anchor markers,34,System / diameter / count / embedment / edge distances TBD,No
+welding,Weld-location markers,22,Welds / consumables / procedure / inspection TBD,No
+guards,Walkway guards / rails,334,Post / rail / infill / fixings / finish TBD,No
+enclosure,Shaft enclosure / cap,21,Cladding / fire performance / frame / fixings TBD,No
+liftpackage,Lift doors / equipment package,28,1780 × 1500 mm clear; doors 800 × 2100 mm; supplier GA pending,No
+newrcc,New RCC pit / plinth base,10,Pit 1350 mm below landing; concrete / reinforcement / foundation TBD,No
+groundbase,Ground frame RCC bearings,2,Bearing / base extents / rebar / pit-footing interface TBD,No
+brick,Lower red-brick wall reference,3,Nonstructural location graphic only; wall thickness/openings/ties TBD,No

@@ -1,0 +1,13 @@
+# P06 anchor-face correction
+
+Owner authorized correcting the P06 anchoring after the earlier60 mm support-line move left anchors outside the retained column. The model now places the plate on P06's north concrete face, centred at localX7.710 with230 mm visual width matching the column'sX7.595–7.825 bounds. Visual plate height240 mm/thickness12 mm retained. Four illustrative M16 anchors retain145x160 mm pitch; both rows are fully inside the column width, with42.5 mm side distance to their centres. This geometric margin is not a verified or specified anchor edge distance.
+
+The main landing beam/CP axis remainsX7.650. A short local return changes the beam end approximately7.55 mm west over190 mm plan length so its complete end cross-section fits the plate and retained column face. The return and straight beam share a matched mitre plane; beam begins at the exposed plate faceZ3.822. P07's existing plate and hardware already fit within its wider column; the beam's P07 end now stops at the exposed plate faceZ5.870. Existing125x125x6 SHS visual envelope retained; this new joint/offset has not been structurally designed.
+
+Every riser, going, tread frame, landing variant, tread support, sloping stringer, C1/CP position and cast column remains unchanged. The owner instruction to retain risers and stair length refers to the walking geometry: it is verified unchanged. Only P06 connection graphics and landing-beam end geometry change. Model6925 objects, isolated stair676 objects; four extra mesh walls represent the short return, not four new beams.
+
+Anchor embedment/type, concrete strength/rebar, actual dimensions, edge distances, group reactions, eccentric plate bending, return/weld capacity and bearing require engineer design. The230x240x12 plate and displayed bolt pattern are coordination envelopes, not fabrication approval. No support capacity is inferred from visual fit. Source registration/25 mm plinth closure remains unresolved.
+
+Main and isolated JSON/GLB/viewers, plans/diagrams, schedules and ZIP packages refreshed. Normal rebuild retains correction via scripts/stair_p06_anchor_face.py. Model checks: plate fits face, full anchor shank widths within concrete, complete beam end within plate, shared mitre closes, all walking geometry/support posts/RCC/lift unchanged. Validation:output/plinth-wall-alignment/P06-anchor-validation.json. Backup:revisions/before-P06-anchor-face-correction.
+
+Traditional Vastu: retained stair footprint, westward ascent and clockwise turn; existing approvals preserved, no new directional exception identified. This is not engineering certification.

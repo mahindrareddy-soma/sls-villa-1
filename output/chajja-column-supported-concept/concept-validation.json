@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "sourceSHA256": "4d6a163d5c80738dbcb1a10cdefb6b7d6118a70f30705c12bd4294114f30dc92",
+  "sourceModelUnchanged": true,
+  "planColumns": [
+    "P04",
+    "P08",
+    "P10"
+  ],
+  "P10WestOffsetMM": 405,
+  "bayCentresMM": [
+    3817,
+    3400
+  ],
+  "overallCentresMM": 7217,
+  "projectionReferenceMM": 600,
+  "allStructuralSizesAndConnectionsTBD": true,
+  "pdfPages": 1,
+  "pageSize": "A3 landscape",
+  "visualReview": "Rendered sheet reviewed; plan/section/elevation with unresolved P10 offset and all structural details TBD"
+}

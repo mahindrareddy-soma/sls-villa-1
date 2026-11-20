@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "totalObjects": 7087,
+  "unchangedOutOfScopeObjects": 7055,
+  "cupboardDepthMM": 609.6,
+  "bedGapMM": 609.6,
+  "clearancesMM": {
+    "cupboardToNWBed": 603.8,
+    "cupboardToNorthBed": 1743.8,
+    "betweenBedFramesIncludingHeadboard": 609.6,
+    "shortfallFromTwoFeetAtNWBed": 5.8,
+    "studyNorthEndToNorthBedSouthEdge": 20,
+    "entryPassage": 1185
+  },
+  "studyShiftSouthMM": 710,
+  "allConstructionOpeningsNWBedVestibuleStorageOtherRoomsFloorsExactlyRetained": true,
+  "noFurnitureOverlaps": true,
+  "idempotent": true,
+  "glbSynchronized": true,
+  "staticRouteCheck": "600 mm disc reaches NW cupboard aisle, between-bed aisle and north bed approach on10 mm grid, displayed chair footprints included. No occupied-movement/accessibility certification.",
+  "limitations": [
+    "NW cupboard gap only603.8 mm (5.8 mm short of2ft).",
+    "Actual window/furniture/product details and occupied chair movements remain pending."
+  ]
+}

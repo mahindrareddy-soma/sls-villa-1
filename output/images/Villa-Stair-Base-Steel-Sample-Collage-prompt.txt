@@ -1,0 +1,23 @@
+Generated using the built-in image-generation tool.
+
+Create ONE high-resolution portrait catalogue collage for a villa staircase fabricator. Use case: infographic-diagram with realistic studio product illustrations. Exactly FOURTEEN numbered cards in a tidy TWO-column SEVEN-row grid, in the exact order below (left to right then next row). Each card has one large clear photorealistic/isometric dark grey mild-steel sample on white, a bold number and exact item name, then the specified short dimension caption. No railing components. No costs or quantity table. Crisp readable professional typography, pale blue card borders, navy title, gentle realistic shadows. Show open ends of hollow sections so void and wall thickness are obvious. Sample lengths need not be to scale. Plates must visibly look like solid plates, not hollow blocks. No bolt holes in base/end plates, since connections are not designed. Do not depict drilled anchor patterns.
+Title: "VILLA STAIR | BASE STEEL SAMPLE GUIDE"
+Subtitle: "Item numbers match the rows of the base-steel requirements table"
+Cards:
+01 "Mono-stringers" caption "RHS 250 x 150 x 8 mm" image one straight rectangular hollow steel tube with tall rectangular open end.
+02 "Main posts" caption "SHS 150 x 150 x 8 mm" image upright square hollow tube with square open end.
+03 "Landing frame/ties" caption "RHS 150 x 75 x 6 mm" image short rectangular hollow steel tube section, tall narrow open end.
+04 "Tread support arms" caption "RHS 80 x 40 x 4 mm" image smaller rectangular hollow tube cross arm.
+05 "Main tread pans" caption "Steel plate 1000 x 280 x 6 mm" image single flat long rectangular solid plate, NO turned-up edges.
+06 "Turn tread pan" caption "Steel plate 914.4 x 280 x 6 mm" image single flat rectangular solid plate, NO bent edges.
+07 "Landing deck" caption "Steel plate 914.4 x 1000 x 6 mm" image single nearly-square flat solid plate.
+08 "Wedge cleats" caption "Triangular 8 mm plate | 250 x 150 mm blank" image single solid right-triangle steel gusset, not a solid wedge block, with thickness visible.
+09 "Tapered nose webs" caption "12 mm plate | 840 long | 70-250 deep" image single long trapezoidal flat steel web standing slightly tilted, height tapering from 70 at one end to 250 at other end. No holes.
+10 "Nose flanges" caption "Steel plate 840 x 150 x 8 mm" image single long narrow flat steel strip, not a tube.
+11 "Base plate stock" caption "Steel plate 300 x 300 x 20 mm" image single thick square solid steel blank, no holes.
+12 "Caps/end plate stock" caption "Steel plate 250 x 250 x 16 mm" image single square solid steel blank, no holes.
+13 "Joint stiffeners" caption "Steel plate 200 x 150 x 10 mm" image single rectangular solid steel plate.
+14 "End closures/shims" caption "Assorted 6-10 mm steel plates" image a small neat set of flat rectangular closure/shim blanks without holes or slots.
+Footer: "SAMPLE APPEARANCE ONLY - NOT TO SCALE"
+Second footer: "Provisional pricing sizes. Engineer to approve final sections and connections."
+Include all 14 cards once, no duplicated or omitted cards. These are illustrative samples, not photographs of actual supplied products. Keep all labels and captions fully inside their cards. Accurate item identification is priority.

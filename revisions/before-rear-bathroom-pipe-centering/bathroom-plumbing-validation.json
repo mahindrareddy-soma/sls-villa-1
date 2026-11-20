@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "modelObjects": 7240,
+  "retainedExistingObjects": 7129,
+  "plumbingObjects": 111,
+  "bathrooms": {
+    "0": [
+      "Guest bathroom",
+      "Powder room"
+    ],
+    "1": [
+      "SE rear bathroom",
+      "Bedroom 1 bathroom"
+    ],
+    "2": [
+      "SE rear bathroom"
+    ]
+  },
+  "modeledGroundDoorSeparationMM": {
+    "southDropToUtilityDoor": 315.0,
+    "westDropToLivingGardenDoor": 148.0,
+    "westDropToPowderSliderPlane": 46.4,
+    "westDropToGuestBathroomDoor": 2593.0
+  },
+  "modeledP07WestFaceToPipeMM": {
+    "West soil stack beside P07": 120.0,
+    "West cold-water riser beside P07": 134.0
+  },
+  "exposedGroundFloorPipeObjects": 0,
+  "buriedPipeGeometryBelowGrade": true,
+  "GLBNodesSynchronized": true,
+  "openingPlanCounts": [
+    50,
+    45
+  ],
+  "coordination": [
+    "The concealed west drops reserve local sleeves through the nonstructural wet-room canopy and floor zone.",
+    "The south transfer reserves a wall sleeve above the retained utility canopy.",
+    "Final fittings, clearance for installation, structure, water pressure and sanitary service connections require design."
+  ],
+  "viewerBrowserCheck": {
+    "exteriorSegmentsVisible": 25,
+    "buriedSegmentsVisibleInDedicatedView": 39,
+    "groundFloorExteriorSegmentsVisible": 0,
+    "pageErrors": [],
+    "externalRequests": 0,
+    "vercelViewerIdentical": true
+  }
+}

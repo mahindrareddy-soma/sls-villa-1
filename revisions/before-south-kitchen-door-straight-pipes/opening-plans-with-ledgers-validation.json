@@ -1,0 +1,94 @@
+{
+  "status": "passed",
+  "sourceSHA256": "d7e79cd39fef77b59afaf0a19c9e8cd1ee594d2a651105daeafd3f818fea19c9",
+  "source": "output/opening-plans/Villa-Opening-Plans.html",
+  "paper": "A2 landscape",
+  "planScale": "1:50 at100%",
+  "openingCount": 45,
+  "pages": [
+    {
+      "floor": 0,
+      "rows": 14,
+      "pageHeight": 1587.390625,
+      "ledgerBottom": 1458.875,
+      "notesBottom": 1236.28125,
+      "footerTop": 1501.578125,
+      "planInside": true
+    },
+    {
+      "floor": 1,
+      "rows": 17,
+      "pageHeight": 1587.390625,
+      "ledgerBottom": 1458.875,
+      "notesBottom": 1441.015625,
+      "footerTop": 1501.578125,
+      "planInside": true
+    },
+    {
+      "floor": 2,
+      "rows": 12,
+      "pageHeight": 1587.390625,
+      "ledgerBottom": 1458.875,
+      "notesBottom": 1176.71875,
+      "footerTop": 1501.578125,
+      "planInside": true
+    },
+    {
+      "floor": 3,
+      "rows": 2,
+      "pageHeight": 1587.390625,
+      "ledgerBottom": 1458.875,
+      "notesBottom": 601.96875,
+      "footerTop": 1501.578125,
+      "planInside": true
+    }
+  ],
+  "errors": [],
+  "remoteRequests": [],
+  "pdfPageCount": 4,
+  "all45LedgerEntriesPresent": true,
+  "pdfContentCheck": [
+    {
+      "floor": 0,
+      "ledgerEntries": 14,
+      "allOpeningNamesPresent": true,
+      "pageSizePoints": [
+        1684.08,
+        1191.12
+      ]
+    },
+    {
+      "floor": 1,
+      "ledgerEntries": 17,
+      "allOpeningNamesPresent": true,
+      "pageSizePoints": [
+        1684.08,
+        1191.12
+      ]
+    },
+    {
+      "floor": 2,
+      "ledgerEntries": 12,
+      "allOpeningNamesPresent": true,
+      "pageSizePoints": [
+        1684.08,
+        1191.12
+      ]
+    },
+    {
+      "floor": 3,
+      "ledgerEntries": 2,
+      "allOpeningNamesPresent": true,
+      "pageSizePoints": [
+        1684.08,
+        1191.12
+      ]
+    }
+  ],
+  "visualQA": {
+    "allFourPagesRenderedAndInspected": true,
+    "ledgerBesidePlanOnEachPage": true,
+    "noClippedRowsOrOverlappingLabels": true,
+    "allFourRenderedPagesPixelIdenticalToPreviouslyInspectedExport": true
+  }
+}

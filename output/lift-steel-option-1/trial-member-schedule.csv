@@ -1,0 +1,12 @@
+Item,Trial modeling size,Required for construction
+S1–S4 columns,SHS 200 × 200 × 8 mm,"TBD by structural engineer; grade, buckling, deflection, reactions"
+Ring / P11–P12 beams,RHS 300 × 150 × 8 mm,"TBD; spans, landing loads, rail reactions, moment/shear"
+West/north braces,SHS 75 × 75 × 5 mm,"TBD; stability, seismic/wind, gussets"
+Base plate J1,300 × 300 × 20 mm,"TBD; plate bending, stiffeners, foundation reaction"
+End / splice / gusset plates J2–J4,16 mm visual thickness,"TBD; SHS local-wall strength, diaphragms, bolt groups"
+Bolts / nuts / washers,M20 visual examples,TBD diameter/count/grade/pretension; no torque specified
+Welds,Pink markers only — no weld size,"TBD weld throat/length/type, qualified welding and inspection"
+RCC pit walls / base,250 / 300 mm visual shells,"TBD soil, water pressure, reactions, reinforcement, footings"
+RCC pedestal,300 mm square visual envelope,"TBD bearing, anchor embedment, edge distance, footing overlap"
+Access decks / cantilevers J6,150 mm deck envelope,TBD complete support and guard/threshold design
+RCC attachment J5,Bracket and anchor symbols,TBD surveyed RCC/rebar and engineered fixings

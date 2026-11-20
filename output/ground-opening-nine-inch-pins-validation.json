@@ -1,0 +1,22 @@
+{
+  "gapsMM": {
+    "powder_house_side": 228.6,
+    "guest_south_east_wall": 0.0,
+    "guest_south_p02": 277.4,
+    "kitchen_east_p04": 228.6,
+    "kitchen_south_utility": 228.6,
+    "guest_west_to_door": 228.6,
+    "guest_door_p06": 228.6,
+    "cupboard_to_window": 50.0
+  },
+  "source": "output/villa-002-model.json",
+  "sourceSHA256": "929a7a602bf595a97545519d71ba0a00a387cc1166993988eaaf0d0e0c1f94c0",
+  "viewerBrowser": "passed",
+  "apertureAndOpenPowderLeafClashes": [],
+  "upperGeometry": "retained exactly",
+  "pdfPages": [
+    4,
+    4,
+    25
+  ]
+}

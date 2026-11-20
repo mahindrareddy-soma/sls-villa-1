@@ -1,0 +1,112 @@
+{
+  "passed": true,
+  "windows": [
+    {
+      "name": "Kitchen south window \u2022 1.219 \u00d7 0.914 m",
+      "sillAboveFFL": 1.1,
+      "heightRetained": 0.9144,
+      "headAboveFFL": 2.0144
+    },
+    {
+      "name": "KW \u2022 1.200 \u00d7 1.000 m",
+      "sillAboveFFL": 1.1,
+      "heightRetained": 1,
+      "headAboveFFL": 2.1
+    }
+  ],
+  "plannedCountertopAboveFFL": 0.95,
+  "nominalClearance": 0.15,
+  "lowestFrameClearance": 0.1275,
+  "otherOriginalObjectsUnchanged": true,
+  "totalObjects": 6981,
+  "changes": [
+    {
+      "index": 15,
+      "name": "Rear wall"
+    },
+    {
+      "index": 16,
+      "name": "Rear wall"
+    },
+    {
+      "index": 28,
+      "name": "Kitchen south window \u2022 1.219 \u00d7 0.914 m"
+    },
+    {
+      "index": 29,
+      "name": "Kitchen south window frame"
+    },
+    {
+      "index": 30,
+      "name": "Kitchen south window frame"
+    },
+    {
+      "index": 31,
+      "name": "Kitchen south window frame"
+    },
+    {
+      "index": 32,
+      "name": "Kitchen south window frame"
+    },
+    {
+      "index": 33,
+      "name": "Kitchen south window frame"
+    },
+    {
+      "index": 41,
+      "name": "Left side wall"
+    },
+    {
+      "index": 42,
+      "name": "Left side wall"
+    },
+    {
+      "index": 43,
+      "name": "KW \u2022 1.200 \u00d7 1.000 m"
+    },
+    {
+      "index": 44,
+      "name": "KW frame"
+    },
+    {
+      "index": 45,
+      "name": "KW frame"
+    },
+    {
+      "index": 46,
+      "name": "KW frame"
+    },
+    {
+      "index": 47,
+      "name": "KW frame"
+    },
+    {
+      "index": 48,
+      "name": "KW frame"
+    },
+    {
+      "index": 3316,
+      "name": "R46 East chajja 01"
+    },
+    {
+      "index": 3317,
+      "name": "R46 South chajja 04"
+    },
+    {
+      "index": 3466,
+      "name": "R48 Textured white south face \u2022 Rear wall"
+    },
+    {
+      "index": 3467,
+      "name": "R48 Textured white south face \u2022 Rear wall"
+    },
+    {
+      "index": 3475,
+      "name": "R48 Textured white east face \u2022 Left side wall"
+    },
+    {
+      "index": 3476,
+      "name": "R48 Textured white east face \u2022 Left side wall"
+    }
+  ]
+}

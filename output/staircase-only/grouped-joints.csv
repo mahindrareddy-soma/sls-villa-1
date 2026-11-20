@@ -1,0 +1,26 @@
+joint_type,member_sizes,quantity,weight
+frame joint,20 ×40 ×3 RHS / 20 ×40 ×3 RHS,128,Included in members/hardware above; weld metal not quantified
+support-to-frame,100 ×150 ×4 RHS / 20 ×40 ×3 RHS,32,Included in members/hardware above; weld metal not quantified
+pipe-to-stringer,100 ×150 ×4 RHS / 125 ×125 ×6 SHS,16,Included in members/hardware above; weld metal not quantified
+frame corner,20 ×40 ×3 RHS / 20 ×40 ×3 RHS,4,Included in members/hardware above; weld metal not quantified
+middle rail end,20 ×40 ×3 RHS / 20 ×40 ×3 RHS,12,Included in members/hardware above; weld metal not quantified
+standoff bearing joint,100 ×150 ×4 RHS / 125 ×125 ×6 SHS,2,Included in members/hardware above; weld metal not quantified
+standoff-to-frame,100 ×150 ×4 RHS / 20 ×40 ×3 RHS,2,Included in members/hardware above; weld metal not quantified
+standoff bearing joint,125 ×125 ×6 SHS / 125 ×125 ×6 SHS,2,Included in members/hardware above; weld metal not quantified
+standoff-to-frame,125 ×125 ×6 SHS / 20 ×40 ×3 RHS,2,Included in members/hardware above; weld metal not quantified
+shared mitre,125 ×125 ×6 SHS / 125 ×125 ×6 SHS,2,Included in members/hardware above; weld metal not quantified
+90 degree branch,125 ×125 ×6 SHS / 125 ×125 ×6 SHS,1,Included in members/hardware above; weld metal not quantified
+upper branch/link,125 ×125 ×6 SHS / 125 ×125 ×6 SHS,1,Included in members/hardware above; weld metal not quantified
+link/beam,125 ×125 ×6 SHS / 125 ×125 ×6 SHS,1,Included in members/hardware above; weld metal not quantified
+local return mitre; design pending,125 ×125 ×6 SHS / 125 ×125 ×6 SHS,1,Included in members/hardware above; weld metal not quantified
+post head,125 ×125 ×6 SHS / 125 ×125 ×6 SHS,2,Included in members/hardware above; weld metal not quantified
+post base,125 ×125 ×6 SHS / steel plate; 250 ×250 ×12; 4 nominal Ø18 holes,1,Included in members/hardware above; weld metal not quantified
+post base,125 ×125 ×6 SHS / steel plate; 220 ×260 ×12; 4 nominal Ø18 holes,1,Included in members/hardware above; weld metal not quantified
+bolted anchorage,M16 anchor / steel plate; 250 ×250 ×12; 4 nominal Ø18 holes,4,Included in members/hardware above; weld metal not quantified
+bolted anchorage,M16 anchor / steel plate; 220 ×260 ×12; 4 nominal Ø18 holes,4,Included in members/hardware above; weld metal not quantified
+bolted anchorage,M16 anchor / steel plate; 230 ×240 ×12; 4 nominal Ø18 holes,4,Included in members/hardware above; weld metal not quantified
+member-to-anchor-plate,125 ×125 ×6 SHS / steel plate; 230 ×240 ×12; 4 nominal Ø18 holes,1,Included in members/hardware above; weld metal not quantified
+bolted anchorage,M16 anchor / steel plate; 200 ×240 ×12; 4 nominal Ø18 holes,4,Included in members/hardware above; weld metal not quantified
+member-to-anchor-plate,125 ×125 ×6 SHS / steel plate; 200 ×240 ×12; 4 nominal Ø18 holes,1,Included in members/hardware above; weld metal not quantified
+bolted anchorage,M16 anchor / steel plate; 210 ×260 ×12; 4 nominal Ø18 holes,4,Included in members/hardware above; weld metal not quantified
+member-to-anchor-plate,125 ×125 ×6 SHS / steel plate; 210 ×260 ×12; 4 nominal Ø18 holes,1,Included in members/hardware above; weld metal not quantified

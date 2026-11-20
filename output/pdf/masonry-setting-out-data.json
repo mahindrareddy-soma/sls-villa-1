@@ -1,0 +1,2586 @@
+{
+  "sourceSHA256": "b5ccc630e84adb33504a396425e1490414f9bd12316fe81a81f6d1e3574c586a",
+  "scale": "1:50 at A2 100%",
+  "presentation": "Horizontal mirror of model coordinates for owner-requested N up, E right, W left; source model unchanged",
+  "directions": {
+    "top": "N",
+    "right": "E",
+    "bottom": "S",
+    "left": "W"
+  },
+  "idLabelsDisplayed": false,
+  "schedulesDisplayed": false,
+  "walls": [
+    {
+      "floor": 0,
+      "name": "Entrance wall",
+      "axis": 0,
+      "fixed": 10.937,
+      "start": -0.0016000000000000458,
+      "end": 7.7516,
+      "length": 7.7532,
+      "th": 0.2032,
+      "height": 3.070000000000001,
+      "base": 0.5999999999999999,
+      "id": "M01"
+    },
+    {
+      "floor": 0,
+      "name": "Guest bedroom front wall",
+      "axis": 0,
+      "fixed": 3.644,
+      "start": 3.4250000000000007,
+      "end": 7.549999999999999,
+      "length": 4.124999999999998,
+      "th": 0.1,
+      "height": 3.0700000000000003,
+      "base": 0.5999999999999999,
+      "id": "M02"
+    },
+    {
+      "floor": 0,
+      "name": "Kitchen / guest bedroom separation",
+      "axis": 2,
+      "fixed": 3.475,
+      "start": 0.20000000000000062,
+      "end": 3.594,
+      "length": 3.3939999999999992,
+      "th": 0.1,
+      "height": 3.0700000000000003,
+      "base": 0.6000000000000001,
+      "id": "M03"
+    },
+    {
+      "floor": 0,
+      "name": "Left side wall",
+      "axis": 2,
+      "fixed": 0.1,
+      "start": 0.20000000000000018,
+      "end": 4.2586,
+      "length": 4.0586,
+      "th": 0.2032,
+      "height": 3.070000000000001,
+      "base": 0.5999999999999999,
+      "id": "M04"
+    },
+    {
+      "floor": 0,
+      "name": "Left side wall",
+      "axis": 2,
+      "fixed": 0.1,
+      "start": 7.168400000000001,
+      "end": 11.038599999999999,
+      "length": 3.870199999999998,
+      "th": 0.2032,
+      "height": 3.070000000000001,
+      "base": 0.5999999999999999,
+      "id": "M05"
+    },
+    {
+      "floor": 0,
+      "name": "Rear wall",
+      "axis": 0,
+      "fixed": 0.1,
+      "start": -0.0016000000000000458,
+      "end": 7.7516,
+      "length": 7.7532,
+      "th": 0.2032,
+      "height": 3.070000000000001,
+      "base": 0.5999999999999999,
+      "id": "M06"
+    },
+    {
+      "floor": 0,
+      "name": "West exterior north of stair bay",
+      "axis": 2,
+      "fixed": 7.65,
+      "start": 5.881999999999999,
+      "end": 11.038599999999999,
+      "length": 5.1566,
+      "th": 0.2032,
+      "height": 3.0700000000000007,
+      "base": 0.6000000000000001,
+      "id": "M07"
+    },
+    {
+      "floor": 0,
+      "name": "West exterior south of stair bay",
+      "axis": 2,
+      "fixed": 7.65,
+      "start": 0.20000000000000018,
+      "end": 3.81,
+      "length": 3.61,
+      "th": 0.2032,
+      "height": 3.0700000000000007,
+      "base": 0.6000000000000001,
+      "id": "M08"
+    },
+    {
+      "floor": 0,
+      "name": "West stair-back wall P06\u2013P07",
+      "axis": 2,
+      "fixed": 7.65,
+      "start": 3.8099999999999996,
+      "end": 5.881999999999999,
+      "length": 2.071999999999999,
+      "th": 0.1016,
+      "height": 3.0700000000000003,
+      "base": 0.6000000000000001,
+      "id": "M09"
+    },
+    {
+      "floor": 1,
+      "name": "Bedroom 1 east entrance",
+      "axis": 2,
+      "fixed": 3.475,
+      "start": 5.997,
+      "end": 7.287,
+      "length": 1.29,
+      "th": 0.1,
+      "height": 2.9500000000000006,
+      "base": 3.8699999999999997,
+      "id": "M01"
+    },
+    {
+      "floor": 1,
+      "name": "Bedroom 1 south wall",
+      "axis": 0,
+      "fixed": 7.512,
+      "start": 4.775,
+      "end": 7.674999999999999,
+      "length": 2.8999999999999986,
+      "th": 0.1,
+      "height": 2.9500000000000006,
+      "base": 3.8699999999999997,
+      "id": "M02"
+    },
+    {
+      "floor": 1,
+      "name": "Bedroom 1 toilet",
+      "axis": 2,
+      "fixed": 4.825,
+      "start": 6.046999999999999,
+      "end": 7.461999999999999,
+      "length": 1.415,
+      "th": 0.1,
+      "height": 2.9500000000000006,
+      "base": 3.8699999999999997,
+      "id": "M03"
+    },
+    {
+      "floor": 1,
+      "name": "Front glazed facade",
+      "axis": 0,
+      "fixed": 10.937,
+      "start": -0.0016000000000001569,
+      "end": 7.7516,
+      "length": 7.7532,
+      "th": 0.2032,
+      "height": 2.9500000000000006,
+      "base": 3.8699999999999997,
+      "id": "M04"
+    },
+    {
+      "floor": 1,
+      "name": "Left side wall",
+      "axis": 2,
+      "fixed": 0.1,
+      "start": 0.19999999999999962,
+      "end": 11.038599999999999,
+      "length": 10.8386,
+      "th": 0.2032,
+      "height": 2.9500000000000006,
+      "base": 3.8699999999999997,
+      "id": "M05"
+    },
+    {
+      "floor": 1,
+      "name": "R43 West stair bay masonry",
+      "axis": 2,
+      "fixed": 7.65,
+      "start": 3.744999999999999,
+      "end": 6.095000000000001,
+      "length": 2.3500000000000014,
+      "th": 0.2032,
+      "height": 3.1499999999999995,
+      "base": 3.87,
+      "id": "M06"
+    },
+    {
+      "floor": 1,
+      "name": "R49 Former east lift opening masonry",
+      "axis": 2,
+      "fixed": 0.1,
+      "start": 4.646800000000001,
+      "end": 5.546800000000001,
+      "length": 0.9000000000000004,
+      "th": 0.2032,
+      "height": 2.0999999999999996,
+      "base": 3.87,
+      "id": "M07"
+    },
+    {
+      "floor": 1,
+      "name": "Rear bathroom front",
+      "axis": 0,
+      "fixed": 1.925,
+      "start": 0.1499999999999997,
+      "end": 3.0000000000000004,
+      "length": 2.8500000000000005,
+      "th": 0.1,
+      "height": 2.9500000000000006,
+      "base": 3.8699999999999997,
+      "id": "M08"
+    },
+    {
+      "floor": 1,
+      "name": "Rear bathroom side",
+      "axis": 2,
+      "fixed": 3.0,
+      "start": 0.1499999999999999,
+      "end": 1.975,
+      "length": 1.8250000000000002,
+      "th": 0.1,
+      "height": 2.9500000000000006,
+      "base": 3.8699999999999997,
+      "id": "M09"
+    },
+    {
+      "floor": 1,
+      "name": "Rear bedroom entrance",
+      "axis": 0,
+      "fixed": 3.695,
+      "start": 0.1499999999999999,
+      "end": 7.675,
+      "length": 7.525,
+      "th": 0.1,
+      "height": 2.9500000000000006,
+      "base": 3.8699999999999997,
+      "id": "M10"
+    },
+    {
+      "floor": 1,
+      "name": "Rear wall",
+      "axis": 0,
+      "fixed": 0.1,
+      "start": -0.0015999999999998238,
+      "end": 7.7516,
+      "length": 7.7532,
+      "th": 0.2032,
+      "height": 2.9500000000000006,
+      "base": 3.8699999999999997,
+      "id": "M11"
+    },
+    {
+      "floor": 1,
+      "name": "Right side wall",
+      "axis": 2,
+      "fixed": 7.65,
+      "start": 0.20000000000000018,
+      "end": 3.745,
+      "length": 3.545,
+      "th": 0.2032,
+      "height": 2.9500000000000006,
+      "base": 3.8699999999999997,
+      "id": "M12"
+    },
+    {
+      "floor": 1,
+      "name": "Right side wall",
+      "axis": 2,
+      "fixed": 7.65,
+      "start": 6.095,
+      "end": 11.038599999999999,
+      "length": 4.943599999999999,
+      "th": 0.2032,
+      "height": 2.9500000000000006,
+      "base": 3.8699999999999997,
+      "id": "M13"
+    },
+    {
+      "floor": 1,
+      "name": "Sit-out room separation",
+      "axis": 2,
+      "fixed": 3.475,
+      "start": 7.561999999999999,
+      "end": 10.987,
+      "length": 3.4250000000000007,
+      "th": 0.1,
+      "height": 2.9500000000000006,
+      "base": 3.8699999999999997,
+      "id": "M14"
+    },
+    {
+      "floor": 1,
+      "name": "Toilet rear wall",
+      "axis": 0,
+      "fixed": 5.997,
+      "start": 3.424999999999999,
+      "end": 7.674999999999999,
+      "length": 4.25,
+      "th": 0.1,
+      "height": 2.9500000000000006,
+      "base": 3.8699999999999997,
+      "id": "M15"
+    },
+    {
+      "floor": 2,
+      "name": "Front glazed facade",
+      "axis": 0,
+      "fixed": 10.937,
+      "start": -0.0016000000000001569,
+      "end": 7.7516,
+      "length": 7.7532,
+      "th": 0.2032,
+      "height": 2.9499999999999993,
+      "base": 7.02,
+      "id": "M01"
+    },
+    {
+      "floor": 2,
+      "name": "Left side wall",
+      "axis": 2,
+      "fixed": 0.1,
+      "start": 0.19999999999999962,
+      "end": 11.038599999999999,
+      "length": 10.8386,
+      "th": 0.2032,
+      "height": 2.950000000000001,
+      "base": 7.02,
+      "id": "M02"
+    },
+    {
+      "floor": 2,
+      "name": "R43 West stair bay masonry",
+      "axis": 2,
+      "fixed": 7.65,
+      "start": 3.744999999999999,
+      "end": 6.095000000000001,
+      "length": 2.3500000000000014,
+      "th": 0.2032,
+      "height": 3.1500000000000012,
+      "base": 7.019999999999999,
+      "id": "M03"
+    },
+    {
+      "floor": 2,
+      "name": "R49 Former east lift opening masonry",
+      "axis": 2,
+      "fixed": 0.1,
+      "start": 4.646800000000001,
+      "end": 5.546800000000001,
+      "length": 0.9000000000000004,
+      "th": 0.2032,
+      "height": 2.1000000000000005,
+      "base": 7.0200000000000005,
+      "id": "M04"
+    },
+    {
+      "floor": 2,
+      "name": "Rear bathroom front",
+      "axis": 0,
+      "fixed": 1.925,
+      "start": 0.1499999999999997,
+      "end": 3.0000000000000004,
+      "length": 2.8500000000000005,
+      "th": 0.1,
+      "height": 2.950000000000001,
+      "base": 7.02,
+      "id": "M05"
+    },
+    {
+      "floor": 2,
+      "name": "Rear bathroom side",
+      "axis": 2,
+      "fixed": 3.0,
+      "start": 0.1499999999999999,
+      "end": 1.975,
+      "length": 1.8250000000000002,
+      "th": 0.1,
+      "height": 2.9499999999999993,
+      "base": 7.02,
+      "id": "M06"
+    },
+    {
+      "floor": 2,
+      "name": "Rear bedroom entrance",
+      "axis": 0,
+      "fixed": 3.695,
+      "start": 0.1499999999999999,
+      "end": 7.675,
+      "length": 7.525,
+      "th": 0.1,
+      "height": 2.950000000000001,
+      "base": 7.02,
+      "id": "M07"
+    },
+    {
+      "floor": 2,
+      "name": "Rear wall",
+      "axis": 0,
+      "fixed": 0.1,
+      "start": -0.0015999999999998238,
+      "end": 7.7516,
+      "length": 7.7532,
+      "th": 0.2032,
+      "height": 2.950000000000001,
+      "base": 7.02,
+      "id": "M08"
+    },
+    {
+      "floor": 2,
+      "name": "Right side wall",
+      "axis": 2,
+      "fixed": 7.65,
+      "start": 0.20000000000000018,
+      "end": 3.7449999999999997,
+      "length": 3.5449999999999995,
+      "th": 0.2032,
+      "height": 2.950000000000001,
+      "base": 7.02,
+      "id": "M09"
+    },
+    {
+      "floor": 2,
+      "name": "Right side wall",
+      "axis": 2,
+      "fixed": 7.65,
+      "start": 6.095000000000001,
+      "end": 11.038599999999999,
+      "length": 4.943599999999998,
+      "th": 0.2032,
+      "height": 2.950000000000001,
+      "base": 7.02,
+      "id": "M10"
+    },
+    {
+      "floor": 2,
+      "name": "Second-floor stair-side partition",
+      "axis": 0,
+      "fixed": 6.047,
+      "start": 3.4749999999999996,
+      "end": 7.674999999999999,
+      "length": 4.199999999999999,
+      "th": 0.1,
+      "height": 2.9499999999999993,
+      "base": 7.02,
+      "id": "M11"
+    },
+    {
+      "floor": 3,
+      "name": "R28 East covered north of lift solid base",
+      "axis": 2,
+      "fixed": -0.0016,
+      "start": 5.5468,
+      "end": 7.847,
+      "length": 2.3002000000000002,
+      "th": 0.2032,
+      "height": 0.9144000000000005,
+      "base": 10.17,
+      "id": "M01"
+    },
+    {
+      "floor": 3,
+      "name": "R28 East covered south of lift solid base",
+      "axis": 2,
+      "fixed": -0.0016,
+      "start": 3.580000000000002,
+      "end": 4.646800000000001,
+      "length": 1.0667999999999989,
+      "th": 0.2032,
+      "height": 0.9144000000000005,
+      "base": 10.17,
+      "id": "M02"
+    },
+    {
+      "floor": 3,
+      "name": "R28 East former lift opening closure solid base",
+      "axis": 2,
+      "fixed": -0.0016,
+      "start": 4.646800000000001,
+      "end": 5.546800000000001,
+      "length": 0.9000000000000004,
+      "th": 0.2032,
+      "height": 0.9144000000000005,
+      "base": 10.17,
+      "id": "M03"
+    },
+    {
+      "floor": 3,
+      "name": "R28 East northeast open-terrace parapet",
+      "axis": 2,
+      "fixed": -0.0016,
+      "start": 7.847000000000001,
+      "end": 11.137,
+      "length": 3.289999999999999,
+      "th": 0.2032,
+      "height": 0.6000000000000014,
+      "base": 10.17,
+      "id": "M04"
+    },
+    {
+      "floor": 3,
+      "name": "R28 East south open-terrace parapet",
+      "axis": 2,
+      "fixed": -0.0016,
+      "start": -4.440892098500626e-16,
+      "end": 3.5800000000000005,
+      "length": 3.580000000000001,
+      "th": 0.2032,
+      "height": 0.6000000000000014,
+      "base": 10.17,
+      "id": "M05"
+    },
+    {
+      "floor": 3,
+      "name": "R28 Headroom east side south of arrival solid base",
+      "axis": 2,
+      "fixed": 3.425,
+      "start": 3.745000000000001,
+      "end": 4.845000000000001,
+      "length": 1.0999999999999996,
+      "th": 0.2032,
+      "height": 1.828800000000001,
+      "base": 10.17,
+      "id": "M06"
+    },
+    {
+      "floor": 3,
+      "name": "R28 South P02-P03 solid base",
+      "axis": 0,
+      "fixed": -0.0016,
+      "start": 3.1999999999999993,
+      "end": 7.824999999999999,
+      "length": 4.625,
+      "th": 0.2032,
+      "height": 0.9144000000000005,
+      "base": 10.17,
+      "id": "M07"
+    },
+    {
+      "floor": 3,
+      "name": "R28 South southeast open-terrace parapet",
+      "axis": 0,
+      "fixed": -0.0016,
+      "start": 2.220446049250313e-16,
+      "end": 3.2,
+      "length": 3.2,
+      "th": 0.2032,
+      "height": 0.6000000000000014,
+      "base": 10.17,
+      "id": "M08"
+    },
+    {
+      "floor": 3,
+      "name": "R28 Stairwell north enclosure extension solid base",
+      "axis": 0,
+      "fixed": 6.095,
+      "start": 6.675,
+      "end": 7.825,
+      "length": 1.1500000000000004,
+      "th": 0.2032,
+      "height": 1.828800000000001,
+      "base": 10.17,
+      "id": "M09"
+    },
+    {
+      "floor": 3,
+      "name": "R28 Stairwell north guard replacement solid base",
+      "axis": 0,
+      "fixed": 6.095,
+      "start": 3.424999999999999,
+      "end": 6.674999999999999,
+      "length": 3.25,
+      "th": 0.2032,
+      "height": 1.828800000000001,
+      "base": 10.17,
+      "id": "M10"
+    },
+    {
+      "floor": 3,
+      "name": "R28 Stairwell south shared P05-P06 solid base",
+      "axis": 0,
+      "fixed": 3.745,
+      "start": 3.425,
+      "end": 7.825,
+      "length": 4.4,
+      "th": 0.2032,
+      "height": 1.828800000000001,
+      "base": 10.17,
+      "id": "M11"
+    },
+    {
+      "floor": 3,
+      "name": "R28 West P03-P06 solid base",
+      "axis": 2,
+      "fixed": 7.8266,
+      "start": -4.440892098500626e-16,
+      "end": 3.7449999999999997,
+      "length": 3.745,
+      "th": 0.2032,
+      "height": 0.9144000000000005,
+      "base": 10.17,
+      "id": "M12"
+    },
+    {
+      "floor": 3,
+      "name": "R28 West covered north of headroom solid base",
+      "axis": 2,
+      "fixed": 7.8266,
+      "start": 6.094999999999999,
+      "end": 7.737,
+      "length": 1.6420000000000012,
+      "th": 0.2032,
+      "height": 0.9144000000000005,
+      "base": 10.17,
+      "id": "M13"
+    },
+    {
+      "floor": 3,
+      "name": "R28 West north open-terrace parapet",
+      "axis": 2,
+      "fixed": 7.8266,
+      "start": 7.737000000000002,
+      "end": 11.137,
+      "length": 3.3999999999999986,
+      "th": 0.2032,
+      "height": 0.6000000000000014,
+      "base": 10.17,
+      "id": "M14"
+    },
+    {
+      "floor": 3,
+      "name": "R43 West stair bay masonry",
+      "axis": 2,
+      "fixed": 7.65,
+      "start": 3.744999999999999,
+      "end": 6.095000000000001,
+      "length": 2.3500000000000014,
+      "th": 0.2032,
+      "height": 2.8733120000000003,
+      "base": 10.17,
+      "id": "M15"
+    }
+  ],
+  "openings": [
+    {
+      "floor": 0,
+      "name": "Kitchen south window",
+      "axis": 0,
+      "fixed": 0.09999999999999964,
+      "start": 0.7271999999999996,
+      "end": 1.6415999999999995,
+      "width": 0.9144,
+      "height": 1.1860000000000004,
+      "sill": 1.1,
+      "head": 2.2860000000000005,
+      "type": "W",
+      "granite": true,
+      "source": "current model",
+      "id": "W01",
+      "host": "M06",
+      "offset": 0.7287999999999997
+    },
+    {
+      "floor": 0,
+      "name": "Kitchen / utility door",
+      "axis": 0,
+      "fixed": 0.09999999999999964,
+      "start": 1.8701999999999992,
+      "end": 2.620199999999999,
+      "width": 0.75,
+      "height": 2.286,
+      "sill": -1.1102230246251565e-16,
+      "head": 2.286,
+      "type": "D",
+      "granite": false,
+      "source": "current model",
+      "id": "D01",
+      "host": "M06",
+      "offset": 1.8717999999999992
+    },
+    {
+      "floor": 0,
+      "name": "Guest south window",
+      "axis": 0,
+      "fixed": 0.09999999999999964,
+      "start": 3.5249999999999995,
+      "end": 4.1876,
+      "width": 0.6625999999999999,
+      "height": 1.3860000000000001,
+      "sill": 0.9,
+      "head": 2.286,
+      "type": "W",
+      "granite": true,
+      "source": "current model",
+      "id": "W02",
+      "host": "M06",
+      "offset": 3.5265999999999993
+    },
+    {
+      "floor": 0,
+      "name": "Guest bedroom entry",
+      "axis": 0,
+      "fixed": 3.6439999999999992,
+      "start": 3.65,
+      "end": 4.619264,
+      "width": 0.9692640000000001,
+      "height": 2.286,
+      "sill": -1.1102230246251565e-16,
+      "head": 2.286,
+      "type": "D",
+      "granite": false,
+      "source": "Finished opening abuts the P05 face (0 mm).",
+      "columnGap": 0,
+      "id": "D02",
+      "host": "M02",
+      "offset": 0.2249999999999992
+    },
+    {
+      "floor": 0,
+      "name": "Entrance east window",
+      "axis": 0,
+      "fixed": 10.937000000000001,
+      "start": 1.0739999999999996,
+      "end": 1.6835999999999998,
+      "width": 0.6096,
+      "height": 1.3716000000000004,
+      "sill": 0.9143999999999995,
+      "head": 2.286,
+      "type": "W",
+      "granite": true,
+      "source": "current model",
+      "id": "W03",
+      "host": "M01",
+      "offset": 1.0755999999999997
+    },
+    {
+      "floor": 0,
+      "name": "Main entrance",
+      "axis": 0,
+      "fixed": 10.937000000000001,
+      "start": 1.9121999999999995,
+      "end": 3.1313999999999993,
+      "width": 1.2192,
+      "height": 2.7432,
+      "sill": 1.1102230246251565e-16,
+      "head": 2.7432,
+      "type": "D",
+      "granite": false,
+      "source": "current model",
+      "id": "D03",
+      "host": "M01",
+      "offset": 1.9137999999999995
+    },
+    {
+      "floor": 0,
+      "name": "Kitchen east",
+      "axis": 2,
+      "fixed": 0.10000000000000009,
+      "start": 2.1513999999999993,
+      "end": 3.351399999999999,
+      "width": 1.2,
+      "height": 1.186,
+      "sill": 1.1,
+      "head": 2.286,
+      "type": "W",
+      "granite": true,
+      "source": "current model",
+      "id": "W04",
+      "host": "M04",
+      "offset": 1.9513999999999991
+    },
+    {
+      "floor": 0,
+      "name": "Drawing window",
+      "axis": 2,
+      "fixed": 0.10000000000000009,
+      "start": 8.107800000000001,
+      "end": 9.327000000000002,
+      "width": 1.2192,
+      "height": 1.3860000000000001,
+      "sill": 0.9,
+      "head": 2.286,
+      "type": "W",
+      "granite": true,
+      "source": "current model",
+      "id": "W05",
+      "host": "M05",
+      "offset": 0.9394
+    },
+    {
+      "floor": 0,
+      "name": "Pooja east vent",
+      "axis": 2,
+      "fixed": 0.10000000000000009,
+      "start": 9.8974,
+      "end": 10.6974,
+      "width": 0.8,
+      "height": 0.3500000000000001,
+      "sill": 2.286,
+      "head": 2.636,
+      "type": "V",
+      "granite": true,
+      "source": "current model",
+      "id": "V01",
+      "host": "M05",
+      "offset": 2.7289999999999983
+    },
+    {
+      "floor": 0,
+      "name": "R49 Dining full-height fixed glass",
+      "axis": 2,
+      "fixed": 0.12660000000000027,
+      "start": 4.2586,
+      "end": 5.6993,
+      "width": 1.4406999999999996,
+      "height": 2.97,
+      "sill": -1.1102230246251565e-16,
+      "head": 2.97,
+      "type": "F",
+      "granite": true,
+      "source": "current model",
+      "id": "F01",
+      "host": "--",
+      "offset": null
+    },
+    {
+      "floor": 0,
+      "name": "Dining door + transom",
+      "axis": 2,
+      "fixed": 0.12660000000000027,
+      "start": 5.699299999999999,
+      "end": 7.099299999999999,
+      "width": 1.3999999999999995,
+      "height": 2.97,
+      "sill": 0,
+      "head": 2.97,
+      "type": "D",
+      "granite": false,
+      "source": "1400 door width / 2100 door head; transom above",
+      "id": "D04",
+      "host": "--",
+      "offset": null
+    },
+    {
+      "floor": 0,
+      "name": "R49 Dining full-height fixed glass",
+      "axis": 2,
+      "fixed": 0.12660000000000027,
+      "start": 7.0992999999999995,
+      "end": 7.1684,
+      "width": 0.0691000000000006,
+      "height": 2.97,
+      "sill": -1.1102230246251565e-16,
+      "head": 2.97,
+      "type": "F",
+      "granite": true,
+      "source": "current model",
+      "id": "F02",
+      "host": "--",
+      "offset": null
+    },
+    {
+      "floor": 0,
+      "name": "Guest west window",
+      "axis": 2,
+      "fixed": 7.65,
+      "start": 1.3287999999999989,
+      "end": 2.1407999999999987,
+      "width": 0.812,
+      "height": 1.3860000000000001,
+      "sill": 0.9,
+      "head": 2.286,
+      "type": "W",
+      "granite": true,
+      "source": "current model",
+      "id": "W06",
+      "host": "M08",
+      "offset": 1.1287999999999987
+    },
+    {
+      "floor": 0,
+      "name": "Guest / bathroom door",
+      "axis": 2,
+      "fixed": 7.65,
+      "start": 2.3693999999999997,
+      "end": 3.1313999999999997,
+      "width": 0.762,
+      "height": 2.286,
+      "sill": -1.1102230246251565e-16,
+      "head": 2.286,
+      "type": "D",
+      "granite": false,
+      "source": "current model",
+      "id": "D05",
+      "host": "M08",
+      "offset": 2.1693999999999996
+    },
+    {
+      "floor": 0,
+      "name": "Living garden door",
+      "axis": 2,
+      "fixed": 7.65,
+      "start": 6.340600000000001,
+      "end": 7.280599999999999,
+      "width": 0.9399999999999977,
+      "height": 2.286,
+      "sill": 0,
+      "head": 2.286,
+      "type": "D",
+      "granite": false,
+      "source": "current model",
+      "id": "D06",
+      "host": "M07",
+      "offset": 0.45860000000000234
+    },
+    {
+      "floor": 0,
+      "name": "Living west window",
+      "axis": 2,
+      "fixed": 7.65,
+      "start": 7.590600000000003,
+      "end": 10.468000000000004,
+      "width": 2.8774,
+      "height": 1.3860000000000001,
+      "sill": 0.9,
+      "head": 2.286,
+      "type": "W",
+      "granite": true,
+      "source": "current model",
+      "id": "W07",
+      "host": "M07",
+      "offset": 1.7086000000000041
+    },
+    {
+      "floor": 1,
+      "name": "Master south window",
+      "axis": 0,
+      "fixed": 0.09999999999999964,
+      "start": 3.05,
+      "end": 4.2364,
+      "width": 1.1864,
+      "height": 1.3860000000000008,
+      "sill": 0.9000000000000004,
+      "head": 2.2860000000000014,
+      "type": "W",
+      "granite": true,
+      "source": "current model",
+      "id": "W01",
+      "host": "M11",
+      "offset": 3.0515999999999996
+    },
+    {
+      "floor": 1,
+      "name": "Bathroom door",
+      "axis": 0,
+      "fixed": 1.9249999999999998,
+      "start": 1.2500000000000004,
+      "end": 2.0000000000000004,
+      "width": 0.75,
+      "height": 2.286000000000001,
+      "sill": -8.881784197001252e-16,
+      "head": 2.286,
+      "type": "D",
+      "granite": false,
+      "source": "current model",
+      "id": "D01",
+      "host": "M08",
+      "offset": 1.1000000000000008
+    },
+    {
+      "floor": 1,
+      "name": "Rear bedroom entry",
+      "axis": 0,
+      "fixed": 3.6949999999999994,
+      "start": 2.0714,
+      "end": 2.9714,
+      "width": 0.9,
+      "height": 2.286000000000001,
+      "sill": -8.881784197001252e-16,
+      "head": 2.286,
+      "type": "D",
+      "granite": false,
+      "source": "current model",
+      "id": "D02",
+      "host": "M10",
+      "offset": 1.9214000000000002
+    },
+    {
+      "floor": 1,
+      "name": "Sit-out north balcony entrance",
+      "axis": 0,
+      "fixed": 10.937,
+      "start": 2.21,
+      "end": 3.1313999999999997,
+      "width": 0.9213999999999998,
+      "height": 2.75,
+      "sill": 0,
+      "head": 2.75,
+      "type": "D",
+      "granite": false,
+      "source": "Inward glazed door with shared side-window mullion. Door module head 2400 mm plus fixed transom to 2750 mm. Modeled frame clear 846.4 mm, or 811.4 mm with the leaf at 90 degrees.",
+      "doorModuleHead": 2.4,
+      "sharedBalconyFrame": true,
+      "id": "D03",
+      "host": "M04",
+      "offset": 2.2116000000000002
+    },
+    {
+      "floor": 1,
+      "name": "Sit-out north fixed window",
+      "axis": 0,
+      "fixed": 10.937000000000001,
+      "start": 0.9735999999999997,
+      "end": 2.2099999999999995,
+      "width": 1.2364,
+      "height": 1.85,
+      "sill": 0.9000000000000004,
+      "head": 2.7500000000000004,
+      "type": "F",
+      "granite": true,
+      "source": "current model",
+      "id": "F01",
+      "host": "M04",
+      "offset": 0.9751999999999998
+    },
+    {
+      "floor": 1,
+      "name": "Bedroom 1 north window",
+      "axis": 0,
+      "fixed": 10.937000000000001,
+      "start": 4.038599999999999,
+      "end": 5.562599999999999,
+      "width": 1.524,
+      "height": 1.3860000000000001,
+      "sill": 0.9000000000000012,
+      "head": 2.2860000000000014,
+      "type": "W",
+      "granite": true,
+      "source": "current model",
+      "id": "W02",
+      "host": "M04",
+      "offset": 4.040199999999999
+    },
+    {
+      "floor": 1,
+      "name": "Ventilator",
+      "axis": 2,
+      "fixed": 0.10000000000000009,
+      "start": 0.6500000000000001,
+      "end": 1.25,
+      "width": 0.6,
+      "height": 0.49999999999999967,
+      "sill": 2.2860000000000005,
+      "head": 2.786,
+      "type": "V",
+      "granite": true,
+      "source": "current model",
+      "id": "V01",
+      "host": "M05",
+      "offset": 0.4500000000000005
+    },
+    {
+      "floor": 1,
+      "name": "Lounge 1 east window",
+      "axis": 2,
+      "fixed": 0.10000000000000009,
+      "start": 5.876999999999999,
+      "end": 7.168399999999999,
+      "width": 1.2914000000000003,
+      "height": 1.3860000000000008,
+      "sill": 0.9000000000000004,
+      "head": 2.2860000000000014,
+      "type": "W",
+      "granite": true,
+      "source": "current model",
+      "id": "W03",
+      "host": "M05",
+      "offset": 5.677
+    },
+    {
+      "floor": 1,
+      "name": "Sit-out east window",
+      "axis": 2,
+      "fixed": 0.10000000000000009,
+      "start": 8.107800000000001,
+      "end": 10.217400000000001,
+      "width": 2.1096,
+      "height": 1.3860000000000008,
+      "sill": 0.9000000000000004,
+      "head": 2.2860000000000014,
+      "type": "W",
+      "granite": true,
+      "source": "current model",
+      "id": "W04",
+      "host": "M05",
+      "offset": 7.907800000000002
+    },
+    {
+      "floor": 1,
+      "name": "Bedroom 1 entry",
+      "axis": 2,
+      "fixed": 3.475,
+      "start": 6.296400000000001,
+      "end": 7.134600000000002,
+      "width": 0.8382000000000005,
+      "height": 2.286000000000001,
+      "sill": 0,
+      "head": 2.286000000000001,
+      "type": "D",
+      "granite": false,
+      "source": "current model",
+      "id": "D04",
+      "host": "M01",
+      "offset": 0.2994000000000012
+    },
+    {
+      "floor": 1,
+      "name": "Bathroom door",
+      "axis": 2,
+      "fixed": 4.824999999999999,
+      "start": 6.483399999999999,
+      "end": 7.233399999999999,
+      "width": 0.75,
+      "height": 2.286000000000001,
+      "sill": -8.881784197001252e-16,
+      "head": 2.286,
+      "type": "D",
+      "granite": false,
+      "source": "current model",
+      "id": "D05",
+      "host": "M03",
+      "offset": 0.4363999999999999
+    },
+    {
+      "floor": 1,
+      "name": "Master west window",
+      "axis": 2,
+      "fixed": 7.65,
+      "start": 1.6450000000000005,
+      "end": 3.1314,
+      "width": 1.4863999999999997,
+      "height": 1.3860000000000008,
+      "sill": 0.9000000000000004,
+      "head": 2.2860000000000014,
+      "type": "W",
+      "granite": true,
+      "source": "current model",
+      "id": "W05",
+      "host": "M12",
+      "offset": 1.4450000000000003
+    },
+    {
+      "floor": 1,
+      "name": "R43 W1 west stair fixed glass",
+      "axis": 2,
+      "fixed": 7.65,
+      "start": 4.236399999999999,
+      "end": 5.455599999999999,
+      "width": 1.2192,
+      "height": 0.6654,
+      "sill": 0.3048000000000002,
+      "head": 0.9702000000000002,
+      "type": "F",
+      "granite": true,
+      "source": "current model",
+      "id": "F02",
+      "host": "M06",
+      "offset": 0.4913999999999996
+    },
+    {
+      "floor": 1,
+      "name": "R43 W2 west stair fixed glass",
+      "axis": 2,
+      "fixed": 7.65,
+      "start": 4.236399999999999,
+      "end": 5.455599999999999,
+      "width": 1.2192,
+      "height": 1.8288000000000002,
+      "sill": 2.0856000000000003,
+      "head": 3.9144000000000005,
+      "type": "F",
+      "granite": true,
+      "source": "current model",
+      "id": "F03",
+      "host": "M06",
+      "offset": 0.4913999999999996
+    },
+    {
+      "floor": 1,
+      "name": "Ventilator",
+      "axis": 2,
+      "fixed": 7.65,
+      "start": 6.4,
+      "end": 7.0,
+      "width": 0.6,
+      "height": 0.49999999999999967,
+      "sill": 2.2860000000000005,
+      "head": 2.786,
+      "type": "V",
+      "granite": true,
+      "source": "current model",
+      "id": "V02",
+      "host": "M13",
+      "offset": 0.3050000000000006
+    },
+    {
+      "floor": 1,
+      "name": "Bedroom 1 west window",
+      "axis": 2,
+      "fixed": 7.65,
+      "start": 9.764,
+      "end": 10.6784,
+      "width": 0.9144,
+      "height": 1.3860000000000001,
+      "sill": 0.9000000000000012,
+      "head": 2.2860000000000014,
+      "type": "W",
+      "granite": true,
+      "source": "current model",
+      "id": "W06",
+      "host": "M13",
+      "offset": 3.6689999999999996
+    },
+    {
+      "floor": 2,
+      "name": "Master south window",
+      "axis": 0,
+      "fixed": 0.09999999999999964,
+      "start": 3.05,
+      "end": 4.2364,
+      "width": 1.1864,
+      "height": 1.386,
+      "sill": 0.9000000000000004,
+      "head": 2.2860000000000005,
+      "type": "W",
+      "granite": true,
+      "source": "current model",
+      "id": "W01",
+      "host": "M08",
+      "offset": 3.0515999999999996
+    },
+    {
+      "floor": 2,
+      "name": "Bathroom door",
+      "axis": 0,
+      "fixed": 1.9249999999999998,
+      "start": 1.2500000000000004,
+      "end": 2.0000000000000004,
+      "width": 0.75,
+      "height": 2.286,
+      "sill": -8.881784197001252e-16,
+      "head": 2.285999999999999,
+      "type": "D",
+      "granite": false,
+      "source": "current model",
+      "id": "D01",
+      "host": "M05",
+      "offset": 1.1000000000000008
+    },
+    {
+      "floor": 2,
+      "name": "Rear bedroom entry",
+      "axis": 0,
+      "fixed": 3.6949999999999994,
+      "start": 2.0714,
+      "end": 2.9714,
+      "width": 0.9,
+      "height": 2.286,
+      "sill": -8.881784197001252e-16,
+      "head": 2.285999999999999,
+      "type": "D",
+      "granite": false,
+      "source": "current model",
+      "id": "D02",
+      "host": "M07",
+      "offset": 1.9214000000000002
+    },
+    {
+      "floor": 2,
+      "name": "Sit-out north balcony entrance",
+      "axis": 0,
+      "fixed": 10.937,
+      "start": 2.21,
+      "end": 3.1313999999999997,
+      "width": 0.9213999999999998,
+      "height": 2.75,
+      "sill": 0,
+      "head": 2.75,
+      "type": "D",
+      "granite": false,
+      "source": "Inward glazed door with shared side-window mullion. Door module head 2400 mm plus fixed transom to 2750 mm. Modeled frame clear 846.4 mm, or 811.4 mm with the leaf at 90 degrees.",
+      "doorModuleHead": 2.4,
+      "sharedBalconyFrame": true,
+      "id": "D03",
+      "host": "M01",
+      "offset": 2.2116000000000002
+    },
+    {
+      "floor": 2,
+      "name": "Sit-out north fixed window",
+      "axis": 0,
+      "fixed": 10.937000000000001,
+      "start": 0.9735999999999997,
+      "end": 2.2099999999999995,
+      "width": 1.2364,
+      "height": 1.85,
+      "sill": 0.8999999999999995,
+      "head": 2.7499999999999996,
+      "type": "F",
+      "granite": true,
+      "source": "current model",
+      "id": "F01",
+      "host": "M01",
+      "offset": 0.9751999999999998
+    },
+    {
+      "floor": 2,
+      "name": "Open lounge north window",
+      "axis": 0,
+      "fixed": 10.937000000000001,
+      "start": 4.038599999999999,
+      "end": 5.257799999999999,
+      "width": 1.2192,
+      "height": 1.3860000000000001,
+      "sill": 0.9000000000000004,
+      "head": 2.2860000000000005,
+      "type": "W",
+      "granite": true,
+      "source": "current model",
+      "id": "W02",
+      "host": "M01",
+      "offset": 4.040199999999999
+    },
+    {
+      "floor": 2,
+      "name": "Ventilator",
+      "axis": 2,
+      "fixed": 0.10000000000000009,
+      "start": 0.6500000000000001,
+      "end": 1.25,
+      "width": 0.6,
+      "height": 0.5000000000000014,
+      "sill": 2.2859999999999996,
+      "head": 2.786000000000001,
+      "type": "V",
+      "granite": true,
+      "source": "current model",
+      "id": "V01",
+      "host": "M02",
+      "offset": 0.4500000000000005
+    },
+    {
+      "floor": 2,
+      "name": "Lounge 2 east window",
+      "axis": 2,
+      "fixed": 0.10000000000000009,
+      "start": 5.876999999999999,
+      "end": 7.168399999999999,
+      "width": 1.2914000000000003,
+      "height": 1.386,
+      "sill": 0.9000000000000004,
+      "head": 2.2860000000000005,
+      "type": "W",
+      "granite": true,
+      "source": "current model",
+      "id": "W03",
+      "host": "M02",
+      "offset": 5.677
+    },
+    {
+      "floor": 2,
+      "name": "Sit-out east window",
+      "axis": 2,
+      "fixed": 0.10000000000000009,
+      "start": 8.107800000000001,
+      "end": 10.217400000000001,
+      "width": 2.1096,
+      "height": 1.386,
+      "sill": 0.9000000000000004,
+      "head": 2.2860000000000005,
+      "type": "W",
+      "granite": true,
+      "source": "current model",
+      "id": "W04",
+      "host": "M02",
+      "offset": 7.907800000000002
+    },
+    {
+      "floor": 2,
+      "name": "Master west window",
+      "axis": 2,
+      "fixed": 7.65,
+      "start": 1.6450000000000005,
+      "end": 3.1314,
+      "width": 1.4863999999999997,
+      "height": 1.386,
+      "sill": 0.9000000000000004,
+      "head": 2.2860000000000005,
+      "type": "W",
+      "granite": true,
+      "source": "current model",
+      "id": "W05",
+      "host": "M09",
+      "offset": 1.4450000000000003
+    },
+    {
+      "floor": 2,
+      "name": "R43 W3 west stair fixed glass",
+      "axis": 2,
+      "fixed": 7.65,
+      "start": 4.236399999999999,
+      "end": 5.455599999999999,
+      "width": 1.2192,
+      "height": 0.6653999999999982,
+      "sill": 1.8798000000000012,
+      "head": 2.5451999999999995,
+      "type": "F",
+      "granite": true,
+      "source": "current model",
+      "id": "F02",
+      "host": "M03",
+      "offset": 0.4913999999999996
+    },
+    {
+      "floor": 2,
+      "name": "Open lounge west window",
+      "axis": 2,
+      "fixed": 7.65,
+      "start": 8.107800000000001,
+      "end": 10.217400000000001,
+      "width": 2.1096,
+      "height": 1.386,
+      "sill": 0.9000000000000004,
+      "head": 2.2860000000000005,
+      "type": "W",
+      "granite": true,
+      "source": "current model",
+      "id": "W06",
+      "host": "M10",
+      "offset": 2.0128000000000004
+    },
+    {
+      "floor": 3,
+      "name": "Headroom open passage",
+      "axis": 2,
+      "fixed": 3.4249999999999994,
+      "start": 4.845,
+      "end": 6.095,
+      "width": 1.25,
+      "height": 2.200000000000001,
+      "sill": 0,
+      "head": 2.200000000000001,
+      "type": "O",
+      "granite": false,
+      "source": "underside of current modeled lintel",
+      "id": "O01",
+      "host": "--",
+      "offset": null
+    },
+    {
+      "floor": 3,
+      "name": "R43 W4 west stair fixed glass",
+      "axis": 2,
+      "fixed": 7.65,
+      "start": 4.236399999999999,
+      "end": 5.455599999999999,
+      "width": 1.2192,
+      "height": 1.8288000000000002,
+      "sill": 0.9445119999999978,
+      "head": 2.773311999999998,
+      "type": "F",
+      "granite": true,
+      "source": "current model",
+      "id": "F01",
+      "host": "M15",
+      "offset": 0.4913999999999996
+    }
+  ],
+  "pages": [
+    {
+      "floor": 0,
+      "title": "GROUND FLOOR",
+      "wallRuns": 9,
+      "openings": 16,
+      "explicitPins": 23,
+      "directDimensionBlocks": 48,
+      "dimensionRectangles": [
+        [
+          996.486811023622,
+          249.30944881889758,
+          1072.396811023622,
+          282.3094488188976
+        ],
+        [
+          924.0729527559055,
+          187.30944881889758,
+          999.9829527559056,
+          220.30944881889758
+        ],
+        [
+          838.0850393700788,
+          249.30944881889758,
+          942.3450393700788,
+          282.3094488188976
+        ],
+        [
+          811.0025196850394,
+          187.30944881889758,
+          912.4625196850394,
+          220.30944881889758
+        ],
+        [
+          638.3494881889764,
+          259.3094488188976,
+          714.2594881889764,
+          292.3094488188976
+        ],
+        [
+          949.190905511811,
+          505.2291338582677,
+          1020.1009055118111,
+          538.2291338582677
+        ],
+        [
+          674.6089338582677,
+          450.2291338582677,
+          756.0789338582678,
+          483.2291338582677
+        ],
+        [
+          973.1578346456693,
+          1017.6905511811024,
+          1046.8678346456693,
+          1050.6905511811024
+        ],
+        [
+          921.6918503937007,
+          872.6905511811024,
+          997.6018503937008,
+          905.6905511811024
+        ],
+        [
+          839.6118503937008,
+          1017.6905511811024,
+          915.5218503937009,
+          1050.6905511811024
+        ],
+        [
+          1092.1707480314963,
+          394.38062992125975,
+          1173.640748031496,
+          427.38062992125975
+        ],
+        [
+          1094.9507480314962,
+          517.1207874015747,
+          1170.860748031496,
+          550.1207874015747
+        ],
+        [
+          1094.9507480314962,
+          772.9022047244094,
+          1170.860748031496,
+          805.9022047244094
+        ],
+        [
+          1094.9507480314962,
+          865.583779527559,
+          1170.860748031496,
+          898.583779527559
+        ],
+        [
+          1083.5557480314963,
+          931.0187401574804,
+          1182.255748031496,
+          964.0187401574804
+        ],
+        [
+          1093.4427165354332,
+          587.5925984251969,
+          1169.352716535433,
+          620.5925984251969
+        ],
+        [
+          1093.4427165354332,
+          701.5176377952755,
+          1169.352716535433,
+          734.5176377952755
+        ],
+        [
+          512.9192519685039,
+          371.06283464566917,
+          588.829251968504,
+          404.06283464566917
+        ],
+        [
+          512.9192519685039,
+          448.48834645669285,
+          588.829251968504,
+          481.48834645669285
+        ],
+        [
+          512.9192519685039,
+          504.64834645669293,
+          588.829251968504,
+          537.6483464566929
+        ],
+        [
+          512.9192519685039,
+          673.6272440944881,
+          588.829251968504,
+          706.6272440944881
+        ],
+        [
+          517.089251968504,
+          742.1859842519685,
+          584.6592519685039,
+          775.1859842519685
+        ],
+        [
+          514.0192519685039,
+          926.5456692913388,
+          587.729251968504,
+          959.5456692913388
+        ],
+        [
+          1075.8424527559057,
+          309.3094488188976,
+          1193.0134527559055,
+          344.3094488188976
+        ],
+        [
+          884.8766102362205,
+          399.3094488188976,
+          983.6996102362206,
+          434.3094488188976
+        ],
+        [
+          647.422657480315,
+          399.3094488188976,
+          758.4776574803151,
+          434.3094488188976
+        ],
+        [
+          752.0852055118111,
+          592.7291338582677,
+          902.2562055118111,
+          642.7291338582677
+        ],
+        [
+          783.2923503937008,
+          865.6905511811024,
+          903.5213503937008,
+          900.6905511811024
+        ],
+        [
+          724.6083503937008,
+          815.6905511811024,
+          832.6053503937009,
+          850.6905511811024
+        ],
+        [
+          1158.3202480314962,
+          443.62503937007864,
+          1275.491248031496,
+          478.62503937007864
+        ],
+        [
+          1191.3782480314962,
+          813.8549606299214,
+          1302.433248031496,
+          848.8549606299214
+        ],
+        [
+          1188.3202480314962,
+          871.4297637795275,
+          1305.491248031496,
+          906.4297637795275
+        ],
+        [
+          1165.9862165354332,
+          633.9113385826772,
+          1264.809216535433,
+          668.9113385826772
+        ],
+        [
+          1195.9862165354332,
+          682.4351181102361,
+          1294.809216535433,
+          717.4351181102361
+        ],
+        [
+          1195.9862165354332,
+          756.0788976377953,
+          1294.809216535433,
+          791.0788976377953
+        ],
+        [
+          381.3467519685039,
+          417.9910236220471,
+          492.40175196850396,
+          452.9910236220471
+        ],
+        [
+          387.46275196850394,
+          475.5683464566929,
+          486.2857519685039,
+          510.5683464566929
+        ],
+        [
+          387.46275196850394,
+          705.7529133858268,
+          486.2857519685039,
+          740.7529133858268
+        ],
+        [
+          411.3467519685039,
+          831.5374803149608,
+          522.401751968504,
+          866.5374803149608
+        ],
+        [
+          792.3705,
+          1067.1905511811024,
+          891.4095,
+          1085.1905511811024
+        ],
+        [
+          704.7061771653543,
+          512.7291338582677,
+          796.2391771653542,
+          530.7291338582677
+        ],
+        [
+          905.8006653543308,
+          467.68661417322835,
+          997.3336653543307,
+          485.68661417322835
+        ],
+        [
+          1298.386248031496,
+          454.52566929133855,
+          1397.4252480314963,
+          472.52566929133855
+        ],
+        [
+          1368.386248031496,
+          844.244094488189,
+          1467.4252480314963,
+          862.244094488189
+        ],
+        [
+          652.3705,
+          193.80944881889758,
+          751.4095,
+          211.80944881889758
+        ],
+        [
+          401.35475196850393,
+          775.7792125984251,
+          500.3937519685039,
+          793.7792125984251
+        ],
+        [
+          216.35475196850393,
+          441.8094488188976,
+          315.3937519685039,
+          459.8094488188976
+        ],
+        [
+          491.35475196850393,
+          602.8740157480314,
+          590.3937519685039,
+          620.8740157480314
+        ]
+      ]
+    },
+    {
+      "floor": 1,
+      "title": "FIRST FLOOR",
+      "wallRuns": 15,
+      "openings": 16,
+      "explicitPins": 29,
+      "directDimensionBlocks": 59,
+      "dimensionRectangles": [
+        [
+          837.9316535433071,
+          249.30944881889758,
+          939.3916535433071,
+          282.3094488188976
+        ],
+        [
+          776.9661811023622,
+          187.30944881889758,
+          852.8761811023622,
+          220.30944881889758
+        ],
+        [
+          968.2973228346458,
+          290.77401574803145,
+          1072.557322834646,
+          323.77401574803145
+        ],
+        [
+          871.9100787401575,
+          197.77401574803145,
+          970.6100787401575,
+          230.77401574803145
+        ],
+        [
+          955.6035039370079,
+          485.1204724409448,
+          1037.073503937008,
+          518.1204724409448
+        ],
+        [
+          848.6827165354331,
+          485.1204724409448,
+          924.5927165354332,
+          518.1204724409448
+        ],
+        [
+          885.8337007874015,
+          1017.6905511811024,
+          986.7337007874016,
+          1050.6905511811024
+        ],
+        [
+          699.6118503937008,
+          1007.6905511811024,
+          775.5218503937009,
+          1040.6905511811024
+        ],
+        [
+          1104.9038188976378,
+          962.6905511811024,
+          1180.8138188976377,
+          995.6905511811024
+        ],
+        [
+          661.1400393700787,
+          1052.6905511811024,
+          737.0500393700788,
+          1085.6905511811024
+        ],
+        [
+          654.1049212598425,
+          872.6905511811024,
+          735.5749212598425,
+          905.6905511811024
+        ],
+        [
+          1098.8307480314961,
+          351.8212598425196,
+          1166.9807480314962,
+          384.8212598425196
+        ],
+        [
+          1080.775748031496,
+          409.22283464566925,
+          1185.0357480314963,
+          442.22283464566925
+        ],
+        [
+          1096.0507480314961,
+          601.4685039370079,
+          1169.7607480314962,
+          634.4685039370079
+        ],
+        [
+          1094.9507480314962,
+          733.5176377952755,
+          1170.860748031496,
+          766.5176377952755
+        ],
+        [
+          1094.9507480314962,
+          804.9022047244094,
+          1170.860748031496,
+          837.9022047244094
+        ],
+        [
+          1080.775748031496,
+          917.412440944882,
+          1185.0357480314963,
+          950.412440944882
+        ],
+        [
+          892.2171653543307,
+          670.531811023622,
+          990.9171653543308,
+          703.531811023622
+        ],
+        [
+          903.6121653543307,
+          729.4414173228347,
+          979.5221653543308,
+          762.4414173228347
+        ],
+        [
+          658.9017322834646,
+          707.8325984251967,
+          763.1617322834646,
+          740.8325984251967
+        ],
+        [
+          513.6317322834647,
+          737.2026771653543,
+          598.4317322834646,
+          770.2026771653543
+        ],
+        [
+          514.0192519685039,
+          380.02598425196845,
+          587.729251968504,
+          413.02598425196845
+        ],
+        [
+          512.9192519685039,
+          504.64834645669293,
+          588.829251968504,
+          537.6483464566929
+        ],
+        [
+          512.9192519685039,
+          548.7270866141731,
+          588.829251968504,
+          581.7270866141731
+        ],
+        [
+          512.9192519685039,
+          642.0209448818896,
+          588.829251968504,
+          675.0209448818896
+        ],
+        [
+          409.0192519685039,
+          675.3110236220472,
+          482.72925196850395,
+          708.3110236220472
+        ],
+        [
+          393.74425196850393,
+          730.5866141732283,
+          498.0042519685039,
+          763.5866141732283
+        ],
+        [
+          498.74425196850393,
+          811.7708661417323,
+          603.0042519685039,
+          844.7708661417323
+        ],
+        [
+          512.9192519685039,
+          932.5097637795277,
+          588.829251968504,
+          965.5097637795277
+        ],
+        [
+          659.5039173228346,
+          264.3094488188976,
+          770.5589173228346,
+          299.3094488188976
+        ],
+        [
+          920.0375551181102,
+          366.77401574803145,
+          1018.8605551181103,
+          401.77401574803145
+        ],
+        [
+          869.218027559055,
+          603.1204724409448,
+          968.0410275590551,
+          638.1204724409448
+        ],
+        [
+          698.5887755905511,
+          808.1905511811024,
+          841.7417755905511,
+          858.1905511811024
+        ],
+        [
+          915.8037598425198,
+          865.6905511811024,
+          1026.8587598425197,
+          900.6905511811024
+        ],
+        [
+          503.8875393700788,
+          1000.6905511811024,
+          614.9425393700789,
+          1035.6905511811024
+        ],
+        [
+          1188.3202480314962,
+          341.49842519685035,
+          1305.491248031496,
+          376.49842519685035
+        ],
+        [
+          1161.3782480314962,
+          689.4310236220472,
+          1272.433248031496,
+          724.4310236220472
+        ],
+        [
+          1161.3782480314962,
+          871.0946456692914,
+          1272.433248031496,
+          906.0946456692914
+        ],
+        [
+          691.1556653543307,
+          610.3614173228348,
+          789.9786653543308,
+          645.3614173228348
+        ],
+        [
+          392.62023228346465,
+          618.4628346456692,
+          491.4432322834646,
+          653.4628346456692
+        ],
+        [
+          411.3467519685039,
+          455.03417322834645,
+          522.401751968504,
+          490.03417322834645
+        ],
+        [
+          244.11475196850392,
+          579.3740157480313,
+          379.63375196850393,
+          644.3740157480313
+        ],
+        [
+          253.28875196850393,
+          699.4826771653543,
+          370.45975196850395,
+          734.4826771653543
+        ],
+        [
+          411.3467519685039,
+          867.1097637795276,
+          522.401751968504,
+          902.1097637795276
+        ],
+        [
+          678.8006653543308,
+          564.6944881889764,
+          770.3336653543307,
+          582.6944881889764
+        ],
+        [
+          662.8951535433072,
+          776.0173228346456,
+          754.4281535433071,
+          794.0173228346456
+        ],
+        [
+          510.2652322834645,
+          711.0724409448818,
+          601.7982322834645,
+          729.0724409448818
+        ],
+        [
+          792.3705,
+          1067.1905511811024,
+          891.4095,
+          1085.1905511811024
+        ],
+        [
+          1093.386248031496,
+          646.7146456692913,
+          1192.4252480314963,
+          664.7146456692913
+        ],
+        [
+          401.35475196850393,
+          575.0692913385826,
+          500.3937519685039,
+          593.0692913385826
+        ],
+        [
+          1183.386248031496,
+          617.0925984251969,
+          1282.4252480314963,
+          635.0925984251969
+        ],
+        [
+          926.5172007874016,
+          415.27401574803145,
+          1018.0502007874015,
+          433.27401574803145
+        ],
+        [
+          1207.7297992125984,
+          388.3763779527559,
+          1299.2627992125983,
+          406.3763779527559
+        ],
+        [
+          793.9975157480316,
+          305.6204724409448,
+          885.5305157480315,
+          323.6204724409448
+        ],
+        [
+          652.3705,
+          378.8094488188976,
+          751.4095,
+          396.8094488188976
+        ],
+        [
+          401.35475196850393,
+          407.96692913385823,
+          500.3937519685039,
+          425.96692913385823
+        ],
+        [
+          491.35475196850393,
+          781.8170078740156,
+          590.3937519685039,
+          799.8170078740156
+        ],
+        [
+          905.8006653543308,
+          821.9385826771653,
+          997.3336653543307,
+          839.9385826771653
+        ],
+        [
+          371.16287007874024,
+          808.1275590551181,
+          462.69587007874026,
+          826.1275590551181
+        ]
+      ]
+    },
+    {
+      "floor": 2,
+      "title": "SECOND FLOOR",
+      "wallRuns": 11,
+      "openings": 12,
+      "explicitPins": 23,
+      "directDimensionBlocks": 46,
+      "dimensionRectangles": [
+        [
+          837.9316535433071,
+          249.30944881889758,
+          939.3916535433071,
+          282.3094488188976
+        ],
+        [
+          776.9661811023622,
+          187.30944881889758,
+          852.8761811023622,
+          220.30944881889758
+        ],
+        [
+          968.2973228346458,
+          290.77401574803145,
+          1072.557322834646,
+          323.77401574803145
+        ],
+        [
+          871.9100787401575,
+          197.77401574803145,
+          970.6100787401575,
+          230.77401574803145
+        ],
+        [
+          955.6035039370079,
+          485.1204724409448,
+          1037.073503937008,
+          518.1204724409448
+        ],
+        [
+          848.6827165354331,
+          485.1204724409448,
+          924.5927165354332,
+          518.1204724409448
+        ],
+        [
+          885.8337007874015,
+          1017.6905511811024,
+          986.7337007874016,
+          1050.6905511811024
+        ],
+        [
+          839.6118503937008,
+          872.6905511811024,
+          915.5218503937009,
+          905.6905511811024
+        ],
+        [
+          1104.9038188976378,
+          962.6905511811024,
+          1180.8138188976377,
+          995.6905511811024
+        ],
+        [
+          661.1400393700787,
+          1007.6905511811024,
+          737.0500393700788,
+          1040.6905511811024
+        ],
+        [
+          662.7449212598425,
+          1049.6905511811024,
+          744.2149212598425,
+          1082.6905511811024
+        ],
+        [
+          1098.8307480314961,
+          351.8212598425196,
+          1166.9807480314962,
+          384.8212598425196
+        ],
+        [
+          1080.775748031496,
+          409.22283464566925,
+          1185.0357480314963,
+          442.22283464566925
+        ],
+        [
+          1096.0507480314961,
+          601.4685039370079,
+          1169.7607480314962,
+          634.4685039370079
+        ],
+        [
+          1094.9507480314962,
+          733.5176377952755,
+          1170.860748031496,
+          766.5176377952755
+        ],
+        [
+          1094.9507480314962,
+          804.9022047244094,
+          1170.860748031496,
+          837.9022047244094
+        ],
+        [
+          1080.775748031496,
+          917.412440944882,
+          1185.0357480314963,
+          950.412440944882
+        ],
+        [
+          514.0192519685039,
+          380.02598425196845,
+          587.729251968504,
+          413.02598425196845
+        ],
+        [
+          512.9192519685039,
+          504.64834645669293,
+          588.829251968504,
+          537.6483464566929
+        ],
+        [
+          512.9192519685039,
+          548.7270866141731,
+          588.829251968504,
+          581.7270866141731
+        ],
+        [
+          512.9192519685039,
+          642.0209448818896,
+          588.829251968504,
+          675.0209448818896
+        ],
+        [
+          510.1392519685039,
+          723.7211023622046,
+          591.6092519685039,
+          756.7211023622046
+        ],
+        [
+          512.9192519685039,
+          919.4420472440946,
+          588.829251968504,
+          952.4420472440946
+        ],
+        [
+          659.5039173228346,
+          264.3094488188976,
+          770.5589173228346,
+          299.3094488188976
+        ],
+        [
+          920.0375551181102,
+          366.77401574803145,
+          1018.8605551181103,
+          401.77401574803145
+        ],
+        [
+          869.218027559055,
+          603.1204724409448,
+          968.0410275590551,
+          638.1204724409448
+        ],
+        [
+          698.5887755905511,
+          808.1905511811024,
+          841.7417755905511,
+          858.1905511811024
+        ],
+        [
+          1055.8037598425199,
+          1045.6905511811024,
+          1166.8587598425197,
+          1080.6905511811024
+        ],
+        [
+          882.5275393700787,
+          815.6905511811024,
+          993.5825393700787,
+          850.6905511811024
+        ],
+        [
+          1188.3202480314962,
+          341.49842519685035,
+          1305.491248031496,
+          376.49842519685035
+        ],
+        [
+          1161.3782480314962,
+          689.4310236220472,
+          1272.433248031496,
+          724.4310236220472
+        ],
+        [
+          1161.3782480314962,
+          871.0946456692914,
+          1272.433248031496,
+          906.0946456692914
+        ],
+        [
+          411.3467519685039,
+          455.03417322834645,
+          522.401751968504,
+          490.03417322834645
+        ],
+        [
+          399.1147519685039,
+          594.3740157480313,
+          534.6337519685039,
+          629.3740157480313
+        ],
+        [
+          411.3467519685039,
+          839.0946456692914,
+          522.401751968504,
+          874.0946456692914
+        ],
+        [
+          792.3705,
+          1067.1905511811024,
+          891.4095,
+          1085.1905511811024
+        ],
+        [
+          1093.386248031496,
+          646.7146456692913,
+          1192.4252480314963,
+          664.7146456692913
+        ],
+        [
+          401.35475196850393,
+          639.0692913385826,
+          500.3937519685039,
+          657.0692913385826
+        ],
+        [
+          1183.386248031496,
+          617.0925984251969,
+          1282.4252480314963,
+          635.0925984251969
+        ],
+        [
+          926.5172007874016,
+          415.27401574803145,
+          1018.0502007874015,
+          433.27401574803145
+        ],
+        [
+          1207.7297992125984,
+          388.3763779527559,
+          1299.2627992125983,
+          406.3763779527559
+        ],
+        [
+          793.9975157480316,
+          305.6204724409448,
+          885.5305157480315,
+          323.6204724409448
+        ],
+        [
+          652.3705,
+          378.8094488188976,
+          751.4095,
+          396.8094488188976
+        ],
+        [
+          401.35475196850393,
+          407.96692913385823,
+          500.3937519685039,
+          425.96692913385823
+        ],
+        [
+          491.35475196850393,
+          781.8170078740158,
+          590.3937519685039,
+          799.8170078740158
+        ],
+        [
+          699.7455472440946,
+          692.9622047244094,
+          791.2785472440945,
+          710.9622047244094
+        ]
+      ]
+    },
+    {
+      "floor": 3,
+      "title": "TERRACE",
+      "wallRuns": 15,
+      "openings": 2,
+      "explicitPins": 4,
+      "directDimensionBlocks": 21,
+      "dimensionRectangles": [
+        [
+          909.6277952755905,
+          617.408031496063,
+          999.4277952755905,
+          650.408031496063
+        ],
+        [
+          909.6727952755905,
+          700.0631496062992,
+          983.3827952755905,
+          733.0631496062992
+        ],
+        [
+          515.0452362204724,
+          548.8177952755905,
+          590.9552362204724,
+          581.8177952755905
+        ],
+        [
+          515.0452362204724,
+          642.111653543307,
+          590.9552362204724,
+          675.111653543307
+        ],
+        [
+          1092.1162952755906,
+          629.8411023622047,
+          1190.9392952755904,
+          664.8411023622047
+        ],
+        [
+          404.2987362204724,
+          594.4647244094488,
+          533.7017362204724,
+          629.4647244094488
+        ],
+        [
+          1100.0212322834645,
+          707.8976377952756,
+          1201.5622322834647,
+          725.8976377952756
+        ],
+        [
+          1100.0212322834645,
+          561.4314960629922,
+          1201.5622322834647,
+          579.4314960629922
+        ],
+        [
+          1245.0212322834645,
+          617.1833070866141,
+          1346.5622322834647,
+          635.1833070866141
+        ],
+        [
+          1103.7742322834647,
+          866.36,
+          1197.8092322834646,
+          884.36
+        ],
+        [
+          1103.7742322834647,
+          429.71118110236216,
+          1197.8092322834646,
+          447.71118110236216
+        ],
+        [
+          903.2552952755905,
+          571.7269291338582,
+          1009.8002952755905,
+          589.7269291338582
+        ],
+        [
+          700.4108385826772,
+          274.1401574803149,
+          801.9518385826772,
+          292.1401574803149
+        ],
+        [
+          925.9748622047243,
+          274.1401574803149,
+          1020.0098622047244,
+          292.1401574803149
+        ],
+        [
+          599.404901574803,
+          997.7741732283464,
+          705.9499015748031,
+          1015.7741732283464
+        ],
+        [
+          724.129311023622,
+          727.7741732283464,
+          830.6743110236221,
+          745.7741732283464
+        ],
+        [
+          691.5308858267715,
+          486.54582677165354,
+          798.0758858267716,
+          504.54582677165354
+        ],
+        [
+          482.2177677165354,
+          434.38834645669283,
+          583.7587677165353,
+          452.38834645669283
+        ],
+        [
+          482.2177677165354,
+          720.3190551181102,
+          583.7587677165353,
+          738.3190551181102
+        ],
+        [
+          485.97076771653536,
+          863.2418897637796,
+          580.0057677165354,
+          881.2418897637796
+        ],
+        [
+          344.7277362204724,
+          639.16,
+          451.2727362204724,
+          657.16
+        ]
+      ]
+    }
+  ]
+}

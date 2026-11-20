@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1190" viewBox="0 0 1400 1190"><rect width="1400" height="1190" fill="#f5f7fa"/>
+<text x="70" y="92" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="700" fill="#243a49">STAIRCASE • TUBE MATERIAL QUOTATION</text>
+<text x="70" y="139" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="400" fill="#61727e">Consolidated sections and total required lengths</text>
+<rect x="60" y="182" width="1280" height="256" rx="15" fill="white" stroke="#d6e0e7"/>
+<rect x="60" y="182" width="8" height="256" rx="4" fill="#28738c"/>
+<text x="94" y="233" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700" fill="#243a49">125 × 125 × 6 mm SHS</text>
+<text x="94" y="270" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="400" fill="#61727e">Metric square section • 6 mm wall</text>
+<text x="950" y="236" font-family="Arial,Helvetica,sans-serif" font-size="38" font-weight="700" fill="#243a49">11.849 m</text>
+<text x="950" y="276" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" fill="#28738c">38.87 ft</text>
+<text x="94" y="315" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" fill="#61727e">COVERS</text>
+<text x="94" y="350" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="400" fill="#243a49">S1 / S2 — lower and upper stringers</text>
+<text x="94" y="382" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="400" fill="#243a49">L1 / L2 — landing branches; LB — P06–P07 beam</text>
+<text x="94" y="414" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="400" fill="#243a49">C1 / CP posts; vertical link; upper landing standoffs</text>
+<rect x="60" y="464" width="1280" height="256" rx="15" fill="white" stroke="#d6e0e7"/>
+<rect x="60" y="464" width="8" height="256" rx="4" fill="#28738c"/>
+<text x="94" y="515" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700" fill="#243a49">20 × 40 × 3 mm RHS</text>
+<text x="94" y="552" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="400" fill="#61727e">20 × 40 mm • 3 mm wall</text>
+<text x="950" y="518" font-family="Arial,Helvetica,sans-serif" font-size="38" font-weight="700" fill="#243a49">82.277 m</text>
+<text x="950" y="558" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" fill="#28738c">269.94 ft</text>
+<text x="94" y="597" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" fill="#61727e">COVERS</text>
+<text x="94" y="632" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="400" fill="#243a49">Lower and upper tread-frame perimeter rails</text>
+<text x="94" y="664" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="400" fill="#243a49">Tread-frame middle rails</text>
+<text x="94" y="696" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="400" fill="#243a49">Alternate landing perimeter and middle rails</text>
+<rect x="60" y="746" width="1280" height="256" rx="15" fill="white" stroke="#d6e0e7"/>
+<rect x="60" y="746" width="8" height="256" rx="4" fill="#28738c"/>
+<text x="94" y="797" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700" fill="#243a49">100 × 150 × 4 mm RHS</text>
+<text x="94" y="834" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="400" fill="#61727e">Metric rectangular section • 4 mm wall</text>
+<text x="950" y="800" font-family="Arial,Helvetica,sans-serif" font-size="38" font-weight="700" fill="#243a49">2.806 m</text>
+<text x="950" y="840" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" fill="#28738c">9.21 ft</text>
+<text x="94" y="879" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" fill="#61727e">COVERS</text>
+<text x="94" y="914" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="400" fill="#243a49">Lower and upper tread-support pipes</text>
+<text x="94" y="946" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="400" fill="#243a49">Alternate landing lower support stubs</text>
+<text x="94" y="978" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="400" fill="#243a49">150 mm side along stringer / north–south at stubs</text>
+<text x="70" y="1083" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" fill="#243a49">Excludes original landing frame and CU upper support.</text>
+<text x="70" y="1124" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="400" fill="#61727e">Net modeled lengths • add cutting / trimming allowance separately.</text>
+<text x="70" y="1160" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" fill="#61727e">Feet shown as decimal feet. Steel grade to be confirmed.</text>
+</svg>

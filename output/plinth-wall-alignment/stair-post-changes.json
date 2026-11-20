@@ -1,0 +1,423 @@
+{
+  "status": "Owner-authorized post relocation; member/anchor engineering pending",
+  "source": "source-structure/plinth-beams/Villa no.01 LS North PB.pdf",
+  "C1": {
+    "oldLocalXZ": [
+      5.581608,
+      4.245
+    ],
+    "newLocalXZ": [
+      5.087,
+      4.245
+    ],
+    "shiftEastMm": 494.608,
+    "headLoweredMm": 282.421,
+    "longestHeightMm": 183.868
+  },
+  "CP": {
+    "oldLocalXZ": [
+      7.71,
+      4.846
+    ],
+    "newLocalXZ": [
+      7.65,
+      4.846
+    ],
+    "shiftEastMm": 60.0,
+    "heightUnchanged": true
+  },
+  "supportCoordination": "Landing iron beam, raised vertical link and P06/P07 plate graphics translated 60 mm east with CP. Only horizontal branch support ends shortened 60 mm; stringers and all walking surfaces unchanged. C1 head follows existing lower stringer underside at new X; base elevation retained.",
+  "preserved": {
+    "risers": 18,
+    "riserMetres": 0.18166666666666667,
+    "totalRiseMetres": 3.27,
+    "lowerGoingMetres": 0.31815599999999994,
+    "upperGoingMetres": 0.302,
+    "landingSize": [
+      0.9144,
+      2.072
+    ],
+    "allGroundStairMetadataUnchanged": true
+  },
+  "changes": [
+    {
+      "index": 4010,
+      "name": "B1 Guest north-wall plinth beam | owner face dimensions / provisional section & datum"
+    },
+    {
+      "index": 4011,
+      "name": "B2 5 ft transverse plinth beam | owner face dimensions / provisional section & datum"
+    },
+    {
+      "index": 4012,
+      "name": "B3 C1 longitudinal plinth beam | owner face dimensions / provisional section & datum"
+    },
+    {
+      "index": 4013,
+      "name": "B4 6.89 ft far transverse beam | owner face dimensions / provisional section & datum"
+    },
+    {
+      "index": 4018,
+      "name": "Q01 L1 lower 90-degree landing branch | wall 1 | 125.0 x 125.0 x 6.0 mm"
+    },
+    {
+      "index": 4019,
+      "name": "Q01 L1 lower 90-degree landing branch | wall 2 | 125.0 x 125.0 x 6.0 mm"
+    },
+    {
+      "index": 4020,
+      "name": "Q01 L1 lower 90-degree landing branch | wall 3 | 125.0 x 125.0 x 6.0 mm"
+    },
+    {
+      "index": 4021,
+      "name": "Q01 L1 lower 90-degree landing branch | wall 4 | 125.0 x 125.0 x 6.0 mm"
+    },
+    {
+      "index": 4022,
+      "name": "Q01 LB P06-P07 landing iron beam | wall 1 | 125.0 x 125.0 x 6.0 mm"
+    },
+    {
+      "index": 4023,
+      "name": "Q01 LB P06-P07 landing iron beam | wall 2 | 125.0 x 125.0 x 6.0 mm"
+    },
+    {
+      "index": 4024,
+      "name": "Q01 LB P06-P07 landing iron beam | wall 3 | 125.0 x 125.0 x 6.0 mm"
+    },
+    {
+      "index": 4025,
+      "name": "Q01 LB P06-P07 landing iron beam | wall 4 | 125.0 x 125.0 x 6.0 mm"
+    },
+    {
+      "index": 4026,
+      "name": "Q01 C1 steel post | wall 1 | 125.0 x 125.0 x 6.0 mm"
+    },
+    {
+      "index": 4027,
+      "name": "Q01 C1 steel post | wall 2 | 125.0 x 125.0 x 6.0 mm"
+    },
+    {
+      "index": 4028,
+      "name": "Q01 C1 steel post | wall 3 | 125.0 x 125.0 x 6.0 mm"
+    },
+    {
+      "index": 4029,
+      "name": "Q01 C1 steel post | wall 4 | 125.0 x 125.0 x 6.0 mm"
+    },
+    {
+      "index": 4030,
+      "name": "Q01 CP central steel post | wall 1 | 125.0 x 125.0 x 6.0 mm"
+    },
+    {
+      "index": 4031,
+      "name": "Q01 CP central steel post | wall 2 | 125.0 x 125.0 x 6.0 mm"
+    },
+    {
+      "index": 4032,
+      "name": "Q01 CP central steel post | wall 3 | 125.0 x 125.0 x 6.0 mm"
+    },
+    {
+      "index": 4033,
+      "name": "Q01 CP central steel post | wall 4 | 125.0 x 125.0 x 6.0 mm"
+    },
+    {
+      "index": 4035,
+      "name": "B5 P06-P07 west plinth support | location owner intent; section/datum provisional"
+    },
+    {
+      "index": 4036,
+      "name": "Q01 C1 base anchor perforated plate quadrant | 12 mm provisional"
+    },
+    {
+      "index": 4037,
+      "name": "Q01 C1 base anchor anchor M16 shank | provisional embedment"
+    },
+    {
+      "index": 4038,
+      "name": "Q01 C1 base anchor anchor M16 nut | provisional"
+    },
+    {
+      "index": 4039,
+      "name": "Q01 C1 base anchor anchor washer | provisional"
+    },
+    {
+      "index": 4040,
+      "name": "Q01 C1 base anchor perforated plate quadrant | 12 mm provisional"
+    },
+    {
+      "index": 4041,
+      "name": "Q01 C1 base anchor anchor M16 shank | provisional embedment"
+    },
+    {
+      "index": 4042,
+      "name": "Q01 C1 base anchor anchor M16 nut | provisional"
+    },
+    {
+      "index": 4043,
+      "name": "Q01 C1 base anchor anchor washer | provisional"
+    },
+    {
+      "index": 4044,
+      "name": "Q01 C1 base anchor perforated plate quadrant | 12 mm provisional"
+    },
+    {
+      "index": 4045,
+      "name": "Q01 C1 base anchor anchor M16 shank | provisional embedment"
+    },
+    {
+      "index": 4046,
+      "name": "Q01 C1 base anchor anchor M16 nut | provisional"
+    },
+    {
+      "index": 4047,
+      "name": "Q01 C1 base anchor anchor washer | provisional"
+    },
+    {
+      "index": 4048,
+      "name": "Q01 C1 base anchor perforated plate quadrant | 12 mm provisional"
+    },
+    {
+      "index": 4049,
+      "name": "Q01 C1 base anchor anchor M16 shank | provisional embedment"
+    },
+    {
+      "index": 4050,
+      "name": "Q01 C1 base anchor anchor M16 nut | provisional"
+    },
+    {
+      "index": 4051,
+      "name": "Q01 C1 base anchor anchor washer | provisional"
+    },
+    {
+      "index": 4052,
+      "name": "Q01 CP base anchor perforated plate quadrant | 12 mm provisional"
+    },
+    {
+      "index": 4053,
+      "name": "Q01 CP base anchor anchor M16 shank | provisional embedment"
+    },
+    {
+      "index": 4054,
+      "name": "Q01 CP base anchor anchor M16 nut | provisional"
+    },
+    {
+      "index": 4055,
+      "name": "Q01 CP base anchor anchor washer | provisional"
+    },
+    {
+      "index": 4056,
+      "name": "Q01 CP base anchor perforated plate quadrant | 12 mm provisional"
+    },
+    {
+      "index": 4057,
+      "name": "Q01 CP base anchor anchor M16 shank | provisional embedment"
+    },
+    {
+      "index": 4058,
+      "name": "Q01 CP base anchor anchor M16 nut | provisional"
+    },
+    {
+      "index": 4059,
+      "name": "Q01 CP base anchor anchor washer | provisional"
+    },
+    {
+      "index": 4060,
+      "name": "Q01 CP base anchor perforated plate quadrant | 12 mm provisional"
+    },
+    {
+      "index": 4061,
+      "name": "Q01 CP base anchor anchor M16 shank | provisional embedment"
+    },
+    {
+      "index": 4062,
+      "name": "Q01 CP base anchor anchor M16 nut | provisional"
+    },
+    {
+      "index": 4063,
+      "name": "Q01 CP base anchor anchor washer | provisional"
+    },
+    {
+      "index": 4064,
+      "name": "Q01 CP base anchor perforated plate quadrant | 12 mm provisional"
+    },
+    {
+      "index": 4065,
+      "name": "Q01 CP base anchor anchor M16 shank | provisional embedment"
+    },
+    {
+      "index": 4066,
+      "name": "Q01 CP base anchor anchor M16 nut | provisional"
+    },
+    {
+      "index": 4067,
+      "name": "Q01 CP base anchor anchor washer | provisional"
+    },
+    {
+      "index": 4068,
+      "name": "Q01 P06 iron-beam end anchor perforated plate quadrant | 12 mm provisional"
+    },
+    {
+      "index": 4069,
+      "name": "Q01 P06 iron-beam end anchor anchor M16 shank | provisional embedment"
+    },
+    {
+      "index": 4070,
+      "name": "Q01 P06 iron-beam end anchor anchor M16 nut | provisional"
+    },
+    {
+      "index": 4071,
+      "name": "Q01 P06 iron-beam end anchor anchor washer | provisional"
+    },
+    {
+      "index": 4072,
+      "name": "Q01 P06 iron-beam end anchor perforated plate quadrant | 12 mm provisional"
+    },
+    {
+      "index": 4073,
+      "name": "Q01 P06 iron-beam end anchor anchor M16 shank | provisional embedment"
+    },
+    {
+      "index": 4074,
+      "name": "Q01 P06 iron-beam end anchor anchor M16 nut | provisional"
+    },
+    {
+      "index": 4075,
+      "name": "Q01 P06 iron-beam end anchor anchor washer | provisional"
+    },
+    {
+      "index": 4076,
+      "name": "Q01 P06 iron-beam end anchor perforated plate quadrant | 12 mm provisional"
+    },
+    {
+      "index": 4077,
+      "name": "Q01 P06 iron-beam end anchor anchor M16 shank | provisional embedment"
+    },
+    {
+      "index": 4078,
+      "name": "Q01 P06 iron-beam end anchor anchor M16 nut | provisional"
+    },
+    {
+      "index": 4079,
+      "name": "Q01 P06 iron-beam end anchor anchor washer | provisional"
+    },
+    {
+      "index": 4080,
+      "name": "Q01 P06 iron-beam end anchor perforated plate quadrant | 12 mm provisional"
+    },
+    {
+      "index": 4081,
+      "name": "Q01 P06 iron-beam end anchor anchor M16 shank | provisional embedment"
+    },
+    {
+      "index": 4082,
+      "name": "Q01 P06 iron-beam end anchor anchor M16 nut | provisional"
+    },
+    {
+      "index": 4083,
+      "name": "Q01 P06 iron-beam end anchor anchor washer | provisional"
+    },
+    {
+      "index": 4084,
+      "name": "Q01 P07 iron-beam end anchor perforated plate quadrant | 12 mm provisional"
+    },
+    {
+      "index": 4085,
+      "name": "Q01 P07 iron-beam end anchor anchor M16 shank | provisional embedment"
+    },
+    {
+      "index": 4086,
+      "name": "Q01 P07 iron-beam end anchor anchor M16 nut | provisional"
+    },
+    {
+      "index": 4087,
+      "name": "Q01 P07 iron-beam end anchor anchor washer | provisional"
+    },
+    {
+      "index": 4088,
+      "name": "Q01 P07 iron-beam end anchor perforated plate quadrant | 12 mm provisional"
+    },
+    {
+      "index": 4089,
+      "name": "Q01 P07 iron-beam end anchor anchor M16 shank | provisional embedment"
+    },
+    {
+      "index": 4090,
+      "name": "Q01 P07 iron-beam end anchor anchor M16 nut | provisional"
+    },
+    {
+      "index": 4091,
+      "name": "Q01 P07 iron-beam end anchor anchor washer | provisional"
+    },
+    {
+      "index": 4092,
+      "name": "Q01 P07 iron-beam end anchor perforated plate quadrant | 12 mm provisional"
+    },
+    {
+      "index": 4093,
+      "name": "Q01 P07 iron-beam end anchor anchor M16 shank | provisional embedment"
+    },
+    {
+      "index": 4094,
+      "name": "Q01 P07 iron-beam end anchor anchor M16 nut | provisional"
+    },
+    {
+      "index": 4095,
+      "name": "Q01 P07 iron-beam end anchor anchor washer | provisional"
+    },
+    {
+      "index": 4096,
+      "name": "Q01 P07 iron-beam end anchor perforated plate quadrant | 12 mm provisional"
+    },
+    {
+      "index": 4097,
+      "name": "Q01 P07 iron-beam end anchor anchor M16 shank | provisional embedment"
+    },
+    {
+      "index": 4098,
+      "name": "Q01 P07 iron-beam end anchor anchor M16 nut | provisional"
+    },
+    {
+      "index": 4099,
+      "name": "Q01 P07 iron-beam end anchor anchor washer | provisional"
+    },
+    {
+      "index": 4569,
+      "name": "Q01 L2 upper 90-degree landing branch | wall 1 | 125.0 x 125.0 x 6.0 mm"
+    },
+    {
+      "index": 4570,
+      "name": "Q01 L2 upper 90-degree landing branch | wall 2 | 125.0 x 125.0 x 6.0 mm"
+    },
+    {
+      "index": 4571,
+      "name": "Q01 L2 upper 90-degree landing branch | wall 3 | 125.0 x 125.0 x 6.0 mm"
+    },
+    {
+      "index": 4572,
+      "name": "Q01 L2 upper 90-degree landing branch | wall 4 | 125.0 x 125.0 x 6.0 mm"
+    },
+    {
+      "index": 4573,
+      "name": "Q01 Upper landing raised-branch vertical link | wall 1 | 125.0 x 125.0 x 6.0 mm"
+    },
+    {
+      "index": 4574,
+      "name": "Q01 Upper landing raised-branch vertical link | wall 2 | 125.0 x 125.0 x 6.0 mm"
+    },
+    {
+      "index": 4575,
+      "name": "Q01 Upper landing raised-branch vertical link | wall 3 | 125.0 x 125.0 x 6.0 mm"
+    },
+    {
+      "index": 4576,
+      "name": "Q01 Upper landing raised-branch vertical link | wall 4 | 125.0 x 125.0 x 6.0 mm"
+    }
+  ],
+  "limits": [
+    "Source corner/orientation registration remains provisional; 25 mm drawing closure issue retained.",
+    "200 mm source beam envelopes do not define footing, bearing capacity, reinforcement or anchor edge distances.",
+    "C1 existing 250 mm plate overhangs 200 mm beam by25 mm each side; connection layout needs design.",
+    "Translated P06/P07 plates need concrete-edge/anchor design; existing columns unchanged."
+  ],
+  "vastu": "Same stair zone, westward ascent and clockwise turn retained; no new directional exception identified."
+}

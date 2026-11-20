@@ -1,0 +1,224 @@
+{
+  "passed": true,
+  "panels": [
+    {
+      "panel": "W1",
+      "clearBrickBelowMetres": 0.3048000000000002,
+      "clearBrickAboveMetres": 0.3048000000000002,
+      "widthMetres": 1.2192,
+      "heightMetres": 0.6654,
+      "sillSiteMetres": 4.1748,
+      "headSiteMetres": 4.8402
+    },
+    {
+      "panel": "W3",
+      "clearBrickBelowMetres": 0.3048000000000002,
+      "clearBrickAboveMetres": 0.3048000000000002,
+      "widthMetres": 1.2192,
+      "heightMetres": 0.6653999999999982,
+      "sillSiteMetres": 8.8998,
+      "headSiteMetres": 9.565199999999999
+    }
+  ],
+  "changedObjects": 49,
+  "totalObjects": 6981,
+  "allOtherObjectsUnchanged": true,
+  "changes": [
+    {
+      "index": 3277,
+      "name": "R43 West stair bay masonry"
+    },
+    {
+      "index": 3278,
+      "name": "R43 West stair bay masonry"
+    },
+    {
+      "index": 3281,
+      "name": "R43 West stair bay masonry"
+    },
+    {
+      "index": 3282,
+      "name": "R43 West stair bay masonry"
+    },
+    {
+      "index": 3288,
+      "name": "R43 W1 west stair fixed glass"
+    },
+    {
+      "index": 3289,
+      "name": "R43 W1 vertical frame"
+    },
+    {
+      "index": 3290,
+      "name": "R43 W1 vertical frame"
+    },
+    {
+      "index": 3291,
+      "name": "R43 W1 vertical frame"
+    },
+    {
+      "index": 3292,
+      "name": "R43 W1 horizontal frame"
+    },
+    {
+      "index": 3293,
+      "name": "R43 W1 horizontal frame"
+    },
+    {
+      "index": 3300,
+      "name": "R43 W3 west stair fixed glass"
+    },
+    {
+      "index": 3301,
+      "name": "R43 W3 vertical frame"
+    },
+    {
+      "index": 3302,
+      "name": "R43 W3 vertical frame"
+    },
+    {
+      "index": 3303,
+      "name": "R43 W3 vertical frame"
+    },
+    {
+      "index": 3304,
+      "name": "R43 W3 horizontal frame"
+    },
+    {
+      "index": 3305,
+      "name": "R43 W3 horizontal frame"
+    },
+    {
+      "index": 3549,
+      "name": "R48 Textured white west face \u2022 R43 West stair bay masonry"
+    },
+    {
+      "index": 3550,
+      "name": "R48 Textured white west face \u2022 R43 West stair bay masonry"
+    },
+    {
+      "index": 3553,
+      "name": "R48 Textured white west face \u2022 R43 West stair bay masonry"
+    },
+    {
+      "index": 3554,
+      "name": "R48 Textured white west face \u2022 R43 West stair bay masonry"
+    },
+    {
+      "index": 6921,
+      "name": "R43 W1 black MS grill side frame"
+    },
+    {
+      "index": 6922,
+      "name": "R43 W1 black MS grill horizontal frame"
+    },
+    {
+      "index": 6923,
+      "name": "R43 W1 black MS grill side frame"
+    },
+    {
+      "index": 6924,
+      "name": "R43 W1 black MS grill horizontal frame"
+    },
+    {
+      "index": 6925,
+      "name": "R43 W1 black MS grill vertical bar 01"
+    },
+    {
+      "index": 6926,
+      "name": "R43 W1 black MS grill vertical bar 02"
+    },
+    {
+      "index": 6927,
+      "name": "R43 W1 black MS grill vertical bar 03"
+    },
+    {
+      "index": 6928,
+      "name": "R43 W1 black MS grill vertical bar 04"
+    },
+    {
+      "index": 6929,
+      "name": "R43 W1 black MS grill vertical bar 05"
+    },
+    {
+      "index": 6930,
+      "name": "R43 W1 black MS grill vertical bar 06"
+    },
+    {
+      "index": 6931,
+      "name": "R43 W1 black MS grill vertical bar 07"
+    },
+    {
+      "index": 6932,
+      "name": "R43 W1 black MS grill vertical bar 08"
+    },
+    {
+      "index": 6933,
+      "name": "R43 W1 black MS grill vertical bar 09"
+    },
+    {
+      "index": 6934,
+      "name": "R43 W1 black MS grill vertical bar 10"
+    },
+    {
+      "index": 6951,
+      "name": "R43 W3 black MS grill side frame"
+    },
+    {
+      "index": 6952,
+      "name": "R43 W3 black MS grill horizontal frame"
+    },
+    {
+      "index": 6953,
+      "name": "R43 W3 black MS grill side frame"
+    },
+    {
+      "index": 6954,
+      "name": "R43 W3 black MS grill horizontal frame"
+    },
+    {
+      "index": 6955,
+      "name": "R43 W3 black MS grill vertical bar 01"
+    },
+    {
+      "index": 6956,
+      "name": "R43 W3 black MS grill vertical bar 02"
+    },
+    {
+      "index": 6957,
+      "name": "R43 W3 black MS grill vertical bar 03"
+    },
+    {
+      "index": 6958,
+      "name": "R43 W3 black MS grill vertical bar 04"
+    },
+    {
+      "index": 6959,
+      "name": "R43 W3 black MS grill vertical bar 05"
+    },
+    {
+      "index": 6960,
+      "name": "R43 W3 black MS grill vertical bar 06"
+    },
+    {
+      "index": 6961,
+      "name": "R43 W3 black MS grill vertical bar 07"
+    },
+    {
+      "index": 6962,
+      "name": "R43 W3 black MS grill vertical bar 08"
+    },
+    {
+      "index": 6963,
+      "name": "R43 W3 black MS grill vertical bar 09"
+    },
+    {
+      "index": 6964,
+      "name": "R43 W3 black MS grill vertical bar 10"
+    },
+    {
+      "index": 6965,
+      "name": "R43 W3 black MS grill middle rail"
+    }
+  ]
+}

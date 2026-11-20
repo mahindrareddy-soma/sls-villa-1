@@ -1,0 +1,1009 @@
+{
+  "revision": 98,
+  "status": "UNVERIFIED ARCHITECTURAL SUPPORT CONCEPT \u2014 NOT FOR FABRICATION",
+  "geometrySource": "R95 reused shaft / R97 grating diagrams",
+  "floors": [
+    {
+      "floor": 0,
+      "name": "Ground floor",
+      "finishedLevelMM": 624,
+      "members": [
+        {
+          "id": "I1",
+          "localPlanEnds": [
+            [
+              4.625,
+              12.337
+            ],
+            [
+              5.425,
+              12.337
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "I2",
+          "localPlanEnds": [
+            [
+              5.425,
+              12.337
+            ],
+            [
+              5.425,
+              11.137
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "E1",
+          "localPlanEnds": [
+            [
+              4.625,
+              12.337
+            ],
+            [
+              5.825,
+              12.337
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "G1",
+          "localPlanEnds": [
+            [
+              5.825,
+              11.137
+            ],
+            [
+              5.825,
+              12.337
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "L1",
+          "localPlanEnds": [
+            [
+              4.625,
+              12.337
+            ],
+            [
+              4.625,
+              13.467
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "L2",
+          "localPlanEnds": [
+            [
+              5.825,
+              11.137
+            ],
+            [
+              5.825,
+              13.467
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "T1",
+          "localPlanEnds": [
+            [
+              6.05,
+              11.927
+            ],
+            [
+              6.05,
+              12.727
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "T2",
+          "localPlanEnds": [
+            [
+              5.825,
+              11.927
+            ],
+            [
+              6.05,
+              11.927
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "T3",
+          "localPlanEnds": [
+            [
+              5.825,
+              12.727
+            ],
+            [
+              6.05,
+              12.727
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "J1",
+          "localPlanEnds": [
+            [
+              5.825,
+              12.337
+            ],
+            [
+              4.625,
+              12.337
+            ]
+          ],
+          "role": "joist",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "J2",
+          "localPlanEnds": [
+            [
+              5.825,
+              12.902
+            ],
+            [
+              4.625,
+              12.902
+            ]
+          ],
+          "role": "joist",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "J3",
+          "localPlanEnds": [
+            [
+              5.825,
+              13.467
+            ],
+            [
+              4.625,
+              13.467
+            ]
+          ],
+          "role": "joist",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        }
+      ],
+      "landingOutriggerProjectionMM": null,
+      "landingClearReferenceWidthMM": 1200,
+      "landingOutriggerPositionsLocalZ": [
+        12.337,
+        12.902,
+        13.467
+      ],
+      "positionsStatus": "Coordination proposals; not fabrication spacing. Interface at lift-side frame must be checked for moment/torsion and combined loads.",
+      "houseSupport": "P11\u2013P12 beam exists; section/rebar/capacity not verified. East continuation for first-floor widening is NOT confirmed.",
+      "groundSupport": "Engineered RCC bearing/base locations not fixed; coordinate pit, soil and existing footings.",
+      "gratingBearingDirection": "Landing north\u2013south between transverse O members; widening across strip between inner/outer rails; confirm supplier span/load tables."
+    },
+    {
+      "floor": 1,
+      "name": "First floor",
+      "finishedLevelMM": 3870,
+      "members": [
+        {
+          "id": "A1",
+          "localPlanEnds": [
+            [
+              0.75,
+              11.137
+            ],
+            [
+              0.75,
+              12.337
+            ]
+          ],
+          "role": "arm",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "A2",
+          "localPlanEnds": [
+            [
+              1.75,
+              11.137
+            ],
+            [
+              1.75,
+              12.337
+            ]
+          ],
+          "role": "arm",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "A3",
+          "localPlanEnds": [
+            [
+              2.75,
+              11.137
+            ],
+            [
+              2.75,
+              12.337
+            ]
+          ],
+          "role": "arm",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "A4",
+          "localPlanEnds": [
+            [
+              3.75,
+              11.137
+            ],
+            [
+              3.75,
+              12.337
+            ]
+          ],
+          "role": "arm",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "A5",
+          "localPlanEnds": [
+            [
+              4.625,
+              11.137
+            ],
+            [
+              4.625,
+              12.337
+            ]
+          ],
+          "role": "arm",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "A6",
+          "localPlanEnds": [
+            [
+              5.65,
+              11.137
+            ],
+            [
+              5.65,
+              12.337
+            ]
+          ],
+          "role": "arm",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "E1",
+          "localPlanEnds": [
+            [
+              0.52,
+              12.337
+            ],
+            [
+              5.825,
+              12.337
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "I1",
+          "localPlanEnds": [
+            [
+              0.52,
+              12.197704
+            ],
+            [
+              5.825,
+              11.77761839272338
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "L1",
+          "localPlanEnds": [
+            [
+              4.625,
+              12.337
+            ],
+            [
+              4.625,
+              13.467
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "L2",
+          "localPlanEnds": [
+            [
+              5.825,
+              11.137
+            ],
+            [
+              5.825,
+              13.467
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "T1",
+          "localPlanEnds": [
+            [
+              6.05,
+              11.927
+            ],
+            [
+              6.05,
+              12.727
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "T2",
+          "localPlanEnds": [
+            [
+              5.825,
+              11.927
+            ],
+            [
+              6.05,
+              11.927
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "T3",
+          "localPlanEnds": [
+            [
+              5.825,
+              12.727
+            ],
+            [
+              6.05,
+              12.727
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "O1",
+          "localPlanEnds": [
+            [
+              5.925,
+              12.337
+            ],
+            [
+              4.625,
+              12.337
+            ]
+          ],
+          "role": "outrigger",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "O2",
+          "localPlanEnds": [
+            [
+              5.925,
+              12.902
+            ],
+            [
+              4.625,
+              12.902
+            ]
+          ],
+          "role": "outrigger",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "O3",
+          "localPlanEnds": [
+            [
+              5.925,
+              13.467
+            ],
+            [
+              4.625,
+              13.467
+            ]
+          ],
+          "role": "outrigger",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        }
+      ],
+      "landingOutriggerProjectionMM": 1300,
+      "landingClearReferenceWidthMM": 1200,
+      "landingOutriggerPositionsLocalZ": [
+        12.337,
+        12.902,
+        13.467
+      ],
+      "positionsStatus": "Coordination proposals; not fabrication spacing. Interface at lift-side frame must be checked for moment/torsion and combined loads.",
+      "houseSupport": "P11\u2013P12 beam exists; section/rebar/capacity not verified. East continuation for first-floor widening is NOT confirmed.",
+      "groundSupport": "Engineered RCC bearing/base locations not fixed; coordinate pit, soil and existing footings.",
+      "gratingBearingDirection": "Landing north\u2013south between transverse O members; widening across strip between inner/outer rails; confirm supplier span/load tables."
+    },
+    {
+      "floor": 2,
+      "name": "Second floor",
+      "finishedLevelMM": 7020,
+      "members": [
+        {
+          "id": "A1",
+          "localPlanEnds": [
+            [
+              4.625,
+              11.137
+            ],
+            [
+              4.625,
+              12.337
+            ]
+          ],
+          "role": "arm",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "A2",
+          "localPlanEnds": [
+            [
+              5.25,
+              11.137
+            ],
+            [
+              5.25,
+              12.337
+            ]
+          ],
+          "role": "arm",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "A3",
+          "localPlanEnds": [
+            [
+              5.65,
+              11.137
+            ],
+            [
+              5.65,
+              12.337
+            ]
+          ],
+          "role": "arm",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "E1",
+          "localPlanEnds": [
+            [
+              4.625,
+              12.337
+            ],
+            [
+              5.825,
+              12.337
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "I1",
+          "localPlanEnds": [
+            [
+              4.625,
+              12.23428
+            ],
+            [
+              5.545,
+              12.23428
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "I2",
+          "localPlanEnds": [
+            [
+              5.545,
+              12.23428
+            ],
+            [
+              5.545,
+              11.7466
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "I3",
+          "localPlanEnds": [
+            [
+              5.545,
+              11.7466
+            ],
+            [
+              5.825,
+              11.7466
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "L1",
+          "localPlanEnds": [
+            [
+              4.625,
+              12.337
+            ],
+            [
+              4.625,
+              13.467
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "L2",
+          "localPlanEnds": [
+            [
+              5.825,
+              11.137
+            ],
+            [
+              5.825,
+              13.467
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "T1",
+          "localPlanEnds": [
+            [
+              6.05,
+              11.927
+            ],
+            [
+              6.05,
+              12.727
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "T2",
+          "localPlanEnds": [
+            [
+              5.825,
+              11.927
+            ],
+            [
+              6.05,
+              11.927
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "T3",
+          "localPlanEnds": [
+            [
+              5.825,
+              12.727
+            ],
+            [
+              6.05,
+              12.727
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "O1",
+          "localPlanEnds": [
+            [
+              5.925,
+              12.337
+            ],
+            [
+              4.625,
+              12.337
+            ]
+          ],
+          "role": "outrigger",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "O2",
+          "localPlanEnds": [
+            [
+              5.925,
+              12.902
+            ],
+            [
+              4.625,
+              12.902
+            ]
+          ],
+          "role": "outrigger",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "O3",
+          "localPlanEnds": [
+            [
+              5.925,
+              13.467
+            ],
+            [
+              4.625,
+              13.467
+            ]
+          ],
+          "role": "outrigger",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        }
+      ],
+      "landingOutriggerProjectionMM": 1300,
+      "landingClearReferenceWidthMM": 1200,
+      "landingOutriggerPositionsLocalZ": [
+        12.337,
+        12.902,
+        13.467
+      ],
+      "positionsStatus": "Coordination proposals; not fabrication spacing. Interface at lift-side frame must be checked for moment/torsion and combined loads.",
+      "houseSupport": "P11\u2013P12 beam exists; section/rebar/capacity not verified. East continuation for first-floor widening is NOT confirmed.",
+      "groundSupport": "Engineered RCC bearing/base locations not fixed; coordinate pit, soil and existing footings.",
+      "gratingBearingDirection": "Landing north\u2013south between transverse O members; widening across strip between inner/outer rails; confirm supplier span/load tables."
+    },
+    {
+      "floor": 3,
+      "name": "Terrace",
+      "finishedLevelMM": 10170,
+      "members": [
+        {
+          "id": "A1",
+          "localPlanEnds": [
+            [
+              4.625,
+              11.137
+            ],
+            [
+              4.625,
+              12.337
+            ]
+          ],
+          "role": "arm",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "A2",
+          "localPlanEnds": [
+            [
+              5.25,
+              11.137
+            ],
+            [
+              5.25,
+              12.337
+            ]
+          ],
+          "role": "arm",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "A3",
+          "localPlanEnds": [
+            [
+              5.65,
+              11.137
+            ],
+            [
+              5.65,
+              12.337
+            ]
+          ],
+          "role": "arm",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "E1",
+          "localPlanEnds": [
+            [
+              4.625,
+              12.337
+            ],
+            [
+              5.825,
+              12.337
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "I1",
+          "localPlanEnds": [
+            [
+              4.625,
+              12.205324
+            ],
+            [
+              5.545,
+              12.2038
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "I2",
+          "localPlanEnds": [
+            [
+              5.545,
+              12.2038
+            ],
+            [
+              5.545,
+              11.137
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "I3",
+          "localPlanEnds": [
+            [
+              5.545,
+              11.137
+            ],
+            [
+              5.825,
+              11.137
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "L1",
+          "localPlanEnds": [
+            [
+              4.625,
+              12.337
+            ],
+            [
+              4.625,
+              13.467
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "L2",
+          "localPlanEnds": [
+            [
+              5.825,
+              11.137
+            ],
+            [
+              5.825,
+              13.467
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "T1",
+          "localPlanEnds": [
+            [
+              6.05,
+              11.927
+            ],
+            [
+              6.05,
+              12.727
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "T2",
+          "localPlanEnds": [
+            [
+              5.825,
+              11.927
+            ],
+            [
+              6.05,
+              11.927
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "T3",
+          "localPlanEnds": [
+            [
+              5.825,
+              12.727
+            ],
+            [
+              6.05,
+              12.727
+            ]
+          ],
+          "role": "edge",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "O1",
+          "localPlanEnds": [
+            [
+              5.925,
+              12.337
+            ],
+            [
+              4.625,
+              12.337
+            ]
+          ],
+          "role": "outrigger",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "O2",
+          "localPlanEnds": [
+            [
+              5.925,
+              12.902
+            ],
+            [
+              4.625,
+              12.902
+            ]
+          ],
+          "role": "outrigger",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        },
+        {
+          "id": "O3",
+          "localPlanEnds": [
+            [
+              5.925,
+              13.467
+            ],
+            [
+              4.625,
+              13.467
+            ]
+          ],
+          "role": "outrigger",
+          "size": "TBD by structural engineer",
+          "level": "below grating; actual depth/offset TBD"
+        }
+      ],
+      "landingOutriggerProjectionMM": 1300,
+      "landingClearReferenceWidthMM": 1200,
+      "landingOutriggerPositionsLocalZ": [
+        12.337,
+        12.902,
+        13.467
+      ],
+      "positionsStatus": "Coordination proposals; not fabrication spacing. Interface at lift-side frame must be checked for moment/torsion and combined loads.",
+      "houseSupport": "P11\u2013P12 beam exists; section/rebar/capacity not verified. East continuation for first-floor widening is NOT confirmed.",
+      "groundSupport": "Engineered RCC bearing/base locations not fixed; coordinate pit, soil and existing footings.",
+      "gratingBearingDirection": "Landing north\u2013south between transverse O members; widening across strip between inner/outer rails; confirm supplier span/load tables."
+    }
+  ],
+  "mainModelModified": false,
+  "vastu": "Same approved footprint and directions; no new exception identified. Traditional guidance is not scientifically established structural evidence."
+}

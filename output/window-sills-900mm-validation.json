@@ -1,0 +1,413 @@
+{
+  "passed": true,
+  "ordinaryWindowsChecked": 19,
+  "changedObjects": 57,
+  "retainedTotalObjects": 6925,
+  "openingSizesRetained": true,
+  "horizontalGeometryRetained": true,
+  "unrelatedObjectsRetained": true,
+  "stairWindowsAndLiftRetained": true,
+  "windows": [
+    {
+      "name": "Kitchen south window \u2022 1.219 \u00d7 0.914 m",
+      "floor": 0,
+      "sillAboveFFL": 0.9,
+      "openingHeight": 0.9144
+    },
+    {
+      "name": "Guest south window \u2022 0.815 \u00d7 1.500 m",
+      "floor": 0,
+      "sillAboveFFL": 0.9,
+      "openingHeight": 1.5
+    },
+    {
+      "name": "KW \u2022 1.200 \u00d7 1.000 m",
+      "floor": 0,
+      "sillAboveFFL": 0.9,
+      "openingHeight": 1
+    },
+    {
+      "name": "Drawing window \u2022 1.219 \u00d7 1.524 m",
+      "floor": 0,
+      "sillAboveFFL": 0.9,
+      "openingHeight": 1.524
+    },
+    {
+      "name": "Guest west window \u2022 0.914 \u00d7 1.500 m",
+      "floor": 0,
+      "sillAboveFFL": 0.9,
+      "openingHeight": 1.5
+    },
+    {
+      "name": "Living west window \u2022 2.877 \u00d7 1.500 m",
+      "floor": 0,
+      "sillAboveFFL": 0.9,
+      "openingHeight": 1.5
+    },
+    {
+      "name": "Master south window \u2022 1.415 \u00d7 1.200 m",
+      "floor": 1,
+      "sillAboveFFL": 0.9,
+      "openingHeight": 1.2
+    },
+    {
+      "name": "Lounge 1 east window \u2022 1.500 \u00d7 1.200 m",
+      "floor": 1,
+      "sillAboveFFL": 0.9,
+      "openingHeight": 1.2
+    },
+    {
+      "name": "Sit-out east window \u2022 2.110 \u00d7 1.200 m",
+      "floor": 1,
+      "sillAboveFFL": 0.9,
+      "openingHeight": 1.2
+    },
+    {
+      "name": "Master west window \u2022 1.500 \u00d7 1.200 m",
+      "floor": 1,
+      "sillAboveFFL": 0.9,
+      "openingHeight": 1.2
+    },
+    {
+      "name": "Bedroom 1 west window \u2022 0.914 \u00d7 1.524 m",
+      "floor": 1,
+      "sillAboveFFL": 0.9,
+      "openingHeight": 1.524
+    },
+    {
+      "name": "Bedroom 1 north window \u2022 1.219 \u00d7 1.524 m",
+      "floor": 1,
+      "sillAboveFFL": 0.9,
+      "openingHeight": 1.524
+    },
+    {
+      "name": "Master south window \u2022 1.415 \u00d7 1.200 m",
+      "floor": 2,
+      "sillAboveFFL": 0.9,
+      "openingHeight": 1.2
+    },
+    {
+      "name": "Lounge 2 east window \u2022 1.500 \u00d7 1.200 m",
+      "floor": 2,
+      "sillAboveFFL": 0.9,
+      "openingHeight": 1.2
+    },
+    {
+      "name": "Sit-out east window \u2022 2.110 \u00d7 1.200 m",
+      "floor": 2,
+      "sillAboveFFL": 0.9,
+      "openingHeight": 1.2
+    },
+    {
+      "name": "Master west window \u2022 1.500 \u00d7 1.200 m",
+      "floor": 2,
+      "sillAboveFFL": 0.9,
+      "openingHeight": 1.2
+    },
+    {
+      "name": "Home theatre west window \u2022 0.914 \u00d7 1.524 m",
+      "floor": 2,
+      "sillAboveFFL": 0.9,
+      "openingHeight": 1.524
+    },
+    {
+      "name": "Home theatre north window \u2022 1.219 \u00d7 1.524 m",
+      "floor": 2,
+      "sillAboveFFL": 0.9,
+      "openingHeight": 1.524
+    },
+    {
+      "name": "R45 Entry casement nominal opening",
+      "floor": 0,
+      "sillAboveFFL": 0.9,
+      "openingHeight": 1.524
+    }
+  ],
+  "changes": [
+    {
+      "index": 15,
+      "name": "Rear wall",
+      "floor": 0
+    },
+    {
+      "index": 16,
+      "name": "Rear wall",
+      "floor": 0
+    },
+    {
+      "index": 28,
+      "name": "Kitchen south window \u2022 1.219 \u00d7 0.914 m",
+      "floor": 0
+    },
+    {
+      "index": 29,
+      "name": "Kitchen south window frame",
+      "floor": 0
+    },
+    {
+      "index": 30,
+      "name": "Kitchen south window frame",
+      "floor": 0
+    },
+    {
+      "index": 31,
+      "name": "Kitchen south window frame",
+      "floor": 0
+    },
+    {
+      "index": 32,
+      "name": "Kitchen south window frame",
+      "floor": 0
+    },
+    {
+      "index": 33,
+      "name": "Kitchen south window frame",
+      "floor": 0
+    },
+    {
+      "index": 41,
+      "name": "Left side wall",
+      "floor": 0
+    },
+    {
+      "index": 42,
+      "name": "Left side wall",
+      "floor": 0
+    },
+    {
+      "index": 43,
+      "name": "KW \u2022 1.200 \u00d7 1.000 m",
+      "floor": 0
+    },
+    {
+      "index": 44,
+      "name": "KW frame",
+      "floor": 0
+    },
+    {
+      "index": 45,
+      "name": "KW frame",
+      "floor": 0
+    },
+    {
+      "index": 46,
+      "name": "KW frame",
+      "floor": 0
+    },
+    {
+      "index": 47,
+      "name": "KW frame",
+      "floor": 0
+    },
+    {
+      "index": 48,
+      "name": "KW frame",
+      "floor": 0
+    },
+    {
+      "index": 50,
+      "name": "Left side wall",
+      "floor": 0
+    },
+    {
+      "index": 51,
+      "name": "Left side wall",
+      "floor": 0
+    },
+    {
+      "index": 56,
+      "name": "Drawing window \u2022 1.219 \u00d7 1.524 m",
+      "floor": 0
+    },
+    {
+      "index": 57,
+      "name": "Drawing window frame",
+      "floor": 0
+    },
+    {
+      "index": 58,
+      "name": "Drawing window frame",
+      "floor": 0
+    },
+    {
+      "index": 59,
+      "name": "Drawing window frame",
+      "floor": 0
+    },
+    {
+      "index": 60,
+      "name": "Drawing window frame",
+      "floor": 0
+    },
+    {
+      "index": 61,
+      "name": "Drawing window frame",
+      "floor": 0
+    },
+    {
+      "index": 92,
+      "name": "West exterior north of stair bay",
+      "floor": 0
+    },
+    {
+      "index": 93,
+      "name": "West exterior north of stair bay",
+      "floor": 0
+    },
+    {
+      "index": 99,
+      "name": "Living west window \u2022 2.877 \u00d7 1.500 m",
+      "floor": 0
+    },
+    {
+      "index": 100,
+      "name": "Living west window frame",
+      "floor": 0
+    },
+    {
+      "index": 101,
+      "name": "Living west window frame",
+      "floor": 0
+    },
+    {
+      "index": 102,
+      "name": "Living west window frame",
+      "floor": 0
+    },
+    {
+      "index": 103,
+      "name": "Living west window frame",
+      "floor": 0
+    },
+    {
+      "index": 104,
+      "name": "Living west window frame",
+      "floor": 0
+    },
+    {
+      "index": 106,
+      "name": "Entrance wall",
+      "floor": 0
+    },
+    {
+      "index": 107,
+      "name": "Entrance wall",
+      "floor": 0
+    },
+    {
+      "index": 116,
+      "name": "R45 Entry casement frame",
+      "floor": 0
+    },
+    {
+      "index": 117,
+      "name": "R45 Entry casement frame",
+      "floor": 0
+    },
+    {
+      "index": 118,
+      "name": "R45 Entry casement frame",
+      "floor": 0
+    },
+    {
+      "index": 119,
+      "name": "R45 Entry casement frame",
+      "floor": 0
+    },
+    {
+      "index": 289,
+      "name": "R45 Entry casement open glass",
+      "floor": 0
+    },
+    {
+      "index": 290,
+      "name": "R45 Casement sash stile",
+      "floor": 0
+    },
+    {
+      "index": 291,
+      "name": "R45 Casement sash stile",
+      "floor": 0
+    },
+    {
+      "index": 292,
+      "name": "R45 Casement sash rail",
+      "floor": 0
+    },
+    {
+      "index": 293,
+      "name": "R45 Casement sash rail",
+      "floor": 0
+    },
+    {
+      "index": 294,
+      "name": "R45 Casement handle",
+      "floor": 0
+    },
+    {
+      "index": 3316,
+      "name": "R46 East chajja 01",
+      "floor": 0
+    },
+    {
+      "index": 3317,
+      "name": "R46 South chajja 04",
+      "floor": 0
+    },
+    {
+      "index": 3320,
+      "name": "R46 West chajja 07",
+      "floor": 0
+    },
+    {
+      "index": 3470,
+      "name": "R48 Textured white south face \u2022 Rear wall",
+      "floor": 0
+    },
+    {
+      "index": 3471,
+      "name": "R48 Textured white south face \u2022 Rear wall",
+      "floor": 0
+    },
+    {
+      "index": 3479,
+      "name": "R48 Textured white east face \u2022 Left side wall",
+      "floor": 0
+    },
+    {
+      "index": 3480,
+      "name": "R48 Textured white east face \u2022 Left side wall",
+      "floor": 0
+    },
+    {
+      "index": 3482,
+      "name": "R48 Textured white east face \u2022 Left side wall",
+      "floor": 0
+    },
+    {
+      "index": 3483,
+      "name": "R48 Textured white east face \u2022 Left side wall",
+      "floor": 0
+    },
+    {
+      "index": 3498,
+      "name": "R48 Textured white west face \u2022 West exterior north of stair bay",
+      "floor": 0
+    },
+    {
+      "index": 3499,
+      "name": "R48 Textured white west face \u2022 West exterior north of stair bay",
+      "floor": 0
+    },
+    {
+      "index": 3565,
+      "name": "R48 North front paint \u2022 Entrance wall",
+      "floor": 0
+    },
+    {
+      "index": 3566,
+      "name": "R48 North front paint \u2022 Entrance wall",
+      "floor": 0
+    }
+  ]
+}

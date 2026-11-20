@@ -1,0 +1,31 @@
+{
+  "status": "Model connection geometry corrected; structural connection design pending",
+  "P06ColumnLocalXBounds": [
+    7.595,
+    7.825
+  ],
+  "P06PlateLocalXBounds": [
+    7.595,
+    7.825
+  ],
+  "P06PlateSizeMm": [
+    230,
+    240,
+    12
+  ],
+  "P06AnchorRowLocalX": [
+    7.6375,
+    7.7825
+  ],
+  "P06AnchorCentreSideMarginMm": 42.5,
+  "P06BeamEndLocalXBounds": [
+    7.595,
+    7.720098632
+  ],
+  "P06BeamEndLocalZ": 3.822,
+  "localReturn": "7.55 mm west offset over190 mm plan length, ending at pillar-side plate; 125x125x6 visual SHS envelope retained; joint sizing unverified",
+  "P07": "Existing plate/anchors already inside retained450 mm pillar face; beam end trimmed12 mm to exposed plate faceZ5.870",
+  "preserved": "All rises, goings, tread/landing frames and supports, sloping stringers, C1/CP positions, cast columns and lift unchanged.",
+  "limits": "42.5 mm side margin is geometry only, not an accepted anchor edge distance. Anchor type, embedment, group forces, rebar clash, eccentric plate bending, local return/weld capacity and actual concrete survey require engineer design. Plate size/thickness and SHS are visual envelopes, not fabrication release.",
+  "vastu": "Same footprint, stair zone, ascent and turn; existing approvals retained, no new directional exception."
+}

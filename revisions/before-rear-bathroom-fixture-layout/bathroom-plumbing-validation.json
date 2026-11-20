@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "sourceSHA256": "a9e3ca2722a0afceb2972a4a717e72905b88934fe55d005aa7ca1f633b513cba",
+  "modelObjects": 7262,
+  "nonPlumbingObjectsRetained": 7122,
+  "plumbingGraphics": 140,
+  "waterAndSoilRunsExact": true,
+  "greywaterNetworkConnected": true,
+  "fixtureDrainage": {
+    "handwash": 5,
+    "showers": 4,
+    "upperShowersUseReservedDrainPositions": true
+  },
+  "greywaterClearanceMM": {
+    "toExistingSoilOrSupply": 23.11,
+    "southCanopySteel": 74.3,
+    "westCanopySteel": 74.3,
+    "southUtilityDoorTrim": 255.5,
+    "westLivingDoorTrim": 493.1
+  },
+  "canopySteelBounds": [
+    "R25 South MS longitudinal beam",
+    "R25 West house-side MS beam"
+  ],
+  "ventAndSleevesPending": true,
+  "GLBSynchronized": true,
+  "viewerBrowserCheck": {
+    "southAndWestView": true,
+    "separateBuriedRoutesVisible": true,
+    "exposedSouthGroundDrops": 3,
+    "pipeToggle": true
+  }
+}

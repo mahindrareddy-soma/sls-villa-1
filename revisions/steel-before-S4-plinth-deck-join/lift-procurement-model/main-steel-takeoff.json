@@ -1,0 +1,140 @@
+{
+  "status": "Revised east-corner support concept; candidate-section net estimate only. S4 footing, ring/arm joints and unselected members excluded/TBD.",
+  "densityKgM3": 7850,
+  "unitMassMethod": "Sharp-corner nominal hollow-section area \u00d7 density; supplier rounded-corner kg/m may differ. Coating and tolerances not included.",
+  "lengthMethod": "Modeled member centreline / vertical length; no fabrication end-cut / splice adjustment or stock optimization",
+  "excludes": [
+    "nuts",
+    "bolts",
+    "washers",
+    "anchors",
+    "plates",
+    "weld metal",
+    "coatings",
+    "cutting waste",
+    "unselected support sections",
+    "grating",
+    "guards",
+    "canopy-post guides",
+    "existing RCC"
+  ],
+  "rows": [
+    {
+      "id": "columns",
+      "sectionMM": [
+        150,
+        150,
+        6
+      ],
+      "profile": "SHS",
+      "modelPieces": 14,
+      "netCentrelineLengthM": 51.11800000000001,
+      "approxKgPerM": 27.129599999999996,
+      "approxNetMassKg": 1386.8108928000001,
+      "fulfills": "Terrace S1, S2/S3, new east-corner S4 and P12 upper extension",
+      "breakdown": [
+        {
+          "category": "columns",
+          "modeledPieces": 14,
+          "lengthM": 51.11800000000001,
+          "netMassKg": 1386.8108928000001
+        }
+      ]
+    },
+    {
+      "id": "beams",
+      "sectionMM": [
+        200,
+        150,
+        6
+      ],
+      "profile": "RHS",
+      "modelPieces": 22,
+      "netCentrelineLengthM": 42.28500000000001,
+      "approxKgPerM": 31.839599999999997,
+      "approxNetMassKg": 1346.3374860000001,
+      "fulfills": "Existing rings, five east ring extensions, side beams, top tie and first-floor B1",
+      "breakdown": [
+        {
+          "category": "rings",
+          "modeledPieces": 21,
+          "lengthM": 38.18000000000001,
+          "netMassKg": 1215.6359280000001
+        },
+        {
+          "category": "b1",
+          "modeledPieces": 1,
+          "lengthM": 4.105,
+          "netMassKg": 130.701558
+        }
+      ]
+    },
+    {
+      "id": "braces",
+      "sectionMM": [
+        60,
+        60,
+        4
+      ],
+      "profile": "SHS",
+      "modelPieces": 16,
+      "netCentrelineLengthM": 55.63889503869924,
+      "approxKgPerM": 7.0336,
+      "approxNetMassKg": 391.34173214419496,
+      "fulfills": "North and west X bracing across all four storeys",
+      "breakdown": [
+        {
+          "category": "braces",
+          "modeledPieces": 16,
+          "lengthM": 55.63889503869924,
+          "netMassKg": 391.34173214419496
+        }
+      ]
+    }
+  ],
+  "knownSectionsSubtotalKg": 3124.4901109441953,
+  "pendingMainItems": [
+    {
+      "category": "arms",
+      "section": "TBD / not selected",
+      "weightKg": null,
+      "reason": "Illustrative envelopes / bar patterns cannot be used as selected steel specification",
+      "netLineLengthM": 22.040000000000006,
+      "quantityStatus": "Model guide post count and grating bar graphics are not order quantities"
+    },
+    {
+      "category": "rails",
+      "section": "TBD / not selected",
+      "weightKg": null,
+      "reason": "Illustrative envelopes / bar patterns cannot be used as selected steel specification",
+      "netLineLengthM": 42.14108787281789,
+      "quantityStatus": "Model guide post count and grating bar graphics are not order quantities"
+    },
+    {
+      "category": "posts",
+      "section": "TBD / not selected",
+      "weightKg": null,
+      "reason": "Illustrative envelopes / bar patterns cannot be used as selected steel specification",
+      "netLineLengthM": null,
+      "quantityStatus": "Model guide post count and grating bar graphics are not order quantities"
+    },
+    {
+      "category": "grating",
+      "section": "TBD / not selected",
+      "weightKg": null,
+      "reason": "Illustrative envelopes / bar patterns cannot be used as selected steel specification",
+      "netLineLengthM": null,
+      "quantityStatus": "Model guide post count and grating bar graphics are not order quantities"
+    },
+    {
+      "category": "guards",
+      "section": "TBD / not selected",
+      "weightKg": null,
+      "reason": "Illustrative envelopes / bar patterns cannot be used as selected steel specification",
+      "netLineLengthM": null,
+      "quantityStatus": "Model guide post count and grating bar graphics are not order quantities"
+    }
+  ],
+  "completeAssemblyWeightAvailable": false,
+  "Vastu": "Same axes, finished levels and approved location; no new directional exception identified."
+}

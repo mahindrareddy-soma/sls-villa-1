@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "sourceSHA256": "344b184fce7bf4c49db13c341ba4ea4c9a38f57530df611688d458c967180740",
+  "floors": [
+    {
+      "floor": 1,
+      "p10GapMM": 152.4,
+      "p11GapMM": 228.6,
+      "windowMM": [
+        1312.6,
+        1850
+      ],
+      "doorBayMM": [
+        921.4,
+        2750
+      ],
+      "sharedMullion": true,
+      "modeledLeafClearanceAt90MM": 811.4
+    },
+    {
+      "floor": 2,
+      "p10GapMM": 152.4,
+      "p11GapMM": 228.6,
+      "windowMM": [
+        1312.6,
+        1850
+      ],
+      "doorBayMM": [
+        921.4,
+        2750
+      ],
+      "sharedMullion": true,
+      "modeledLeafClearanceAt90MM": 811.4
+    }
+  ]
+}

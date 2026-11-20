@@ -1,0 +1,5 @@
+# Open grating balcony diagrams
+
+Balcony diagrams revision 97: owner confirmed original balcony slabs already cast with structural drawings available; selected OPEN STEEL GRATING for added walkway. Updated all four floor diagrams only in output/balcony-walkway-floor-views. Teal access/infills and gold first-floor widening use schematic grating; pink/silver indicates proposed flush transition cover over movement gap, fixed/sliding-side concept. Actual gap, panel/bar sizes, support frame, cover bearing/fixings and waterproofing termination require drawings and engineer design. No existing slab-edge capacity assumed. Open grating passes rain below. Main villa/reused model geometry unchanged; no lift-frame beam joints shown. Prior approved location/directions retained; no new traditional Vastu exception identified. Traditional guidance is not scientific structural evidence.
+
+See output/balcony-walkway-floor-views/README.md. Previous images and script archived in revisions/revision-97-before-grating-diagrams.

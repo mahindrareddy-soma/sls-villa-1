@@ -1,0 +1,232 @@
+"""Villa 002 reconstructed from visible Autodesk drawings, on Villa 001's plot.
+All geometric coordinates are metres; +Y is up, +Z is the entrance / north side.
+"""
+import math, json, struct, base64
+from pathlib import Path
+ROOT=Path(__file__).resolve().parent
+OUT=ROOT/'output'; OUT.mkdir(exist_ok=True)
+W,D=7.825,11.137
+s=-.217/W
+rx=13.142/math.sqrt(1+s*s); rz=s*rx
+rear_z=4.763+s*3.392
+left_front=23.286
+r,R=16.116,21.075
+d=math.hypot(rx,rz-left_front); a=(r*r-R*R+d*d)/(2*d); h=math.sqrt(r*r-a*a)
+fx=a*rx/d-h*(rz-left_front)/d
+fz=left_front+a*(rz-left_front)/d+h*rx/d
+PX,PZ=3.390,rear_z
+plot=[[0,0],[rx,rz],[fx,fz],[0,left_front]]
+materials={
+ 'wall':[.88,.86,.81,1], 'slab':[.69,.69,.65,1], 'trim':[.16,.19,.20,1],
+ 'glass':[.37,.64,.69,.28], 'floor':[.77,.73,.65,1], 'wood':[.39,.24,.14,1],
+ 'lawn':[.30,.43,.29,1], 'paving':[.61,.61,.56,1], 'road':[.23,.26,.27,1],
+ 'white':[.91,.91,.86,1], 'fabric':[.41,.48,.47,1], 'bed':[.84,.83,.76,1],
+ 'water':[.30,.56,.60,1], 'reserve':[.54,.69,.71,.10], 'line':[.91,.69,.30,1]}
+objects=[]; rooms=[]
+def box(name,x,y,z,w,ht,dep,mat='wall',floor=-1,kind='structure',rot=0):
+ if min(w,ht,dep)<=0: return
+ objects.append(dict(name=name,p=[x,y,z],s=[w,ht,dep],mat=mat,floor=floor,kind=kind,rot=rot))
+def local(name,x,y,z,w,ht,dep,mat='wall',floor=0,kind='structure'):
+ box(name,PX+x,y,PZ+z,w,ht,dep,mat,floor,kind)
+def prism(name,poly,y,h,mat,floor=-1,kind='site'):
+ objects.append(dict(name=name,poly=poly,y=y,h=h,mat=mat,floor=floor,kind=kind))
+def seg(name,a,b,y,h,t,mat='wall',floor=-1,kind='structure'):
+ dx,dz=b[0]-a[0],b[1]-a[1]
+ box(name,(a[0]+b[0])/2,y+h/2,(a[1]+b[1])/2,math.hypot(dx,dz),h,t,mat,floor,kind,-math.atan2(dz,dx))
+def room(name,x,z,w,dep,f):
+ rooms.append(dict(name=name,x=PX+x+w/2,z=PZ+z+dep/2,floor=f,dimensions=f'{w:.3f} × {dep:.3f} m'))
+ local(name+' flooring',x+w/2,.6+f*3.15+.012,z+dep/2,w,.024,dep,'floor',f,'floor')
+# Site uses all four measured edge lengths and the rear slope implied by the setbacks.
+prism('Villa 001 plot • 16.116 / 13.142 / 23.286 / 21.075 m',plot,-.20,.20,'lawn')
+prism('North road',[[0,left_front],[fx,fz],[fx+1,fz+5],[-1,left_front+5]],-.16,.12,'road')
+for i in range(3): seg('Plot boundary',plot[i],plot[i+1],0,.6,.15,'paving')
+A=plot[3]; B=plot[2]
+def front_at(x): return left_front+(fz-left_front)*x/fx
+for xa,xb in [(0,1),(6.7,fx)]: seg('Front compound wall',(xa,front_at(xa)),(xb,front_at(xb)),0,.6,.15,'paving')
+for x in [1,6.7]: box('Entrance gate pier',x,.65,front_at(x),.28,1.3,.28,'trim')
+seg('Entrance sliding gate',(1,front_at(1)),(6.7,front_at(6.7)),0,1.05,.045,'trim')
+for k in range(34):
+ x=1.05+k*.167; box('Gate vertical',x,.53,front_at(x)-.025,.025,1,.035,'paving')
+prism('Driveway and portico approach',[[1,front_at(1)],[6.65,front_at(6.65)],[PX+3.425,PZ+D],[1,PZ+D]],.005,.035,'paving')
+# ground plinth / storey slabs, with the stairwell kept open above ground
+local('Ground plinth • +0.600 m',W/2,.30,D/2,W,.60,D,'slab',0,'slab')
+for f in [1,2,3]:
+ y=.6+f*3.15
+ for x,z,w,dp in [(0,0,W,3.745),(0,3.745,3.425,2.35),(6.675,3.745,1.15,2.35),(0,6.095,W,D-6.095)]:
+  local('Level slab with stair opening',x+w/2,y-.10,z+dp/2,w,.20,dp,'slab',f,'slab')
+ if f<3:
+  local('Front balcony slab • 5.546 × 0.915 m',2.773,y-.10,D+.4575,5.546,.20,.915,'slab',f,'slab')
+# Wall with rectangular holes. Opening tuple: distance along wall, width, sill, height, label.
+def wall(name,axis,fixed,start,end,y,height,openings,f,th=.15):
+ edges=sorted(set([start,end]+[max(start,min(end,v)) for o in openings for v in [o[0],o[0]+o[1]]]))
+ for a,b in zip(edges,edges[1:]):
+  mid=(a+b)/2; holes=sorted([(o[2],min(height,o[2]+o[3])) for o in openings if o[0]<=mid<=o[0]+o[1]])
+  levels=[]; last=0
+  for lo,hi in holes:
+   if lo>last:levels.append((last,lo))
+   last=max(last,hi)
+  if last<height:levels.append((last,height))
+  for lo,hi in levels:
+   if axis=='x':local(name,mid,y+(lo+hi)/2,fixed,b-a,hi-lo,th,'wall',f)
+   else:local(name,fixed,y+(lo+hi)/2,mid,th,hi-lo,b-a,'wall',f)
+ for p,w,si,ht,label in openings:
+  door=label in ['MD','D1','D2']; material='wood' if door else 'glass'
+  cx,cz=(p+w/2,fixed) if axis=='x' else (fixed,p+w/2)
+  local(label+' • '+f'{w:.3f} × {ht:.3f} m',cx,y+si+ht/2,cz,w if axis=='x' else .04,ht,.04 if axis=='x' else w,material,f,'opening')
+  # frames and central mullion
+  for off in [-w/2,w/2]+([] if door else [0]):
+   local(label+' frame',cx+off if axis=='x' else cx,y+si+ht/2,cz if axis=='x' else cz+off,.04 if axis=='x' else .09,ht,.09 if axis=='x' else .04,'trim',f,'opening')
+  for off in [0,ht]:
+   local(label+' frame',cx,y+si+off,cz,w if axis=='x' else .09,.045,.09 if axis=='x' else w,'trim',f,'opening')
+def partition(name,axis,fixed,start,end,f,doors=[],th=.10):wall(name,axis,fixed,start,end,.6+f*3.15,2.95,doors,f,th)
+# Rear, side walls and windows traced from Villa 002 plans; scheduled opening sizes.
+for f in range(3):
+ y=.6+f*3.15
+ wall('Rear wall','x',.075,0,W,y,2.95,[(4.725,1.2,.9,1.2,'W2')],f)
+ left=[(.65,1.2,1.1,1,'KW'),(2.78,.75,0,2.1,'D2'),(8.15,1.8,0,2.1,'SD1')] if f==0 else [(.65,.6,1.5,.9,'V1'),(4.45,1.5,.9,1.2,'W1')]
+ wall('Left side wall','z',.075,.15,D,y,2.95,left,f)
+ right=[(1.1,1.5,.9,1.2,'W1'),(4.35,.6,1.525,.45,'V2'),(6.4,.6,1.5,.9,'V1'),(7.8,1.8,.9,1.2,'W3'),(9.8,1.0,.9,1.2,'W3 partial bay')]
+ if f: right=[(1.1,1.5,.9,1.2,'W1'),(4.25,1.2,.9,1.2,'W2')]+ ([(6.4,.6,1.5,.9,'V1')] if f==1 else []) +[(7.8,1.8,.9,1.2,'W3'),(9.8,1.0,.9,1.2,'W3 partial bay')]
+ wall('Right side wall','z',W-.075,.15,D,y,2.95,right,f)
+ if f==0: wall('Entrance wall','x',D-.075,0,W,y,2.95,[(2.25,1.075,0,2.1,'MD')],f)
+ else:
+  wall('Front glazed facade','x',D-.075,0,W,y,2.95,[(.52,6.650 if f==1 else 6.678,0,2.75 if f==1 else 2.95,'FW1' if f==1 else 'FW2')],f)
+  # dark architectural surround and 900 mm glass guard to balcony
+  fw=6.650 if f==1 else 6.678; x=.52
+  local('Front elevation dark frame',x+fw/2,y+3.02,D+.11,fw+.35,.26,.32,'trim',f,'facade')
+  for xx in [x-.13,x+fw+.13]: local('Front elevation dark frame',xx,y+1.48,D+.11,.26,2.96,.32,'trim',f,'facade')
+  local('Balcony glass guard • 900 mm',2.773,y+.45,D+.915,5.546,.9,.035,'glass',f,'railing')
+  local('Balcony handrail',2.773,y+.91,D+.915,5.546,.04,.045,'trim',f,'railing')
+  for xx in [0,5.546]:local('Balcony side guard',xx,y+.45,D+.4575,.035,.9,.915,'glass',f,'railing')
+# Revised ground floor: open kitchen / dining, rear-right guest bedroom.
+# 900 mm guest door ends at x=4.125; shortened stair starts at x=4.265.
+partition('Kitchen / guest bedroom separation','z',3.075,.15,3.645,0)
+partition('Relocated guest bedroom entrance','x',3.695,3.025,7.675,0,[(3.225,.9,0,2.1,'D1')])
+partition('Drawing / relocated living separation','z',3.475,7.512,D-.15,0,[(8.0,1.2,0,2.5,'passage')])
+partition('Dining / drawing opening','x',7.462,.15,3.425,0,[(2.25,1.075,0,2.5,'passage')])
+for name,x,z,w,dp in [('Kitchen',.15,.15,2.875,3.495),('Dining',.15,3.746,3.275,3.666),('Drawing',.15,7.462,3.275,3.525),('Guest bedroom',3.125,.15,4.550,3.495),('Living room',3.525,6.097,4.150,4.890)]:room(name,x,z,w,dp,0)
+# external utility - ground only
+local('Utility slab',-.6625,.56,1.95,1.325,.08,3.6,'floor',0,'slab');room('Utility',-1.325,.15,1.325,3.6,0)
+# First and second floor partitions
+for f in [1,2]:
+ partition('Rear bedroom entrance','x',3.695,.15,7.675,f,[(2.3,.9,0,2.1,'D1')])
+ partition('Rear bathroom front','x',1.925,.15,3.0,f,[(1.25,.75,0,2.1,'D2')])
+ partition('Rear bathroom side','z',3.0,.15,1.975,f)
+ room('Master bedroom' if f==1 else 'Bedroom 2',3.05,.15,4.625,3.495,f)
+ room('Rear toilet',.15,.15,2.8,1.725,f);room('Walk-in wardrobe',.15,1.975,2.125,1.67,f)
+ room('Lounge '+str(f),.15,3.745,3.275,3.775 if f==1 else 3.765,f)
+ partition('Lounge / sit-out','x',7.562,.15,3.475,f,[(2.45,.9,0,2.1,'D1')])
+ partition('Sit-out room separation','z',3.475,7.562,10.987,f,[(8.45,1.8,0,2.1,'SD1')])
+ room('Sit-out',.15,7.662,3.325 if f==1 else 3.225,3.225 if f==1 else 3.325,f)
+ if f==1:
+  partition('Bedroom 1 entrance','x',7.512,3.525,7.675,f,[(3.65,.9,0,2.1,'D1')])
+  partition('Bedroom 1 toilet','z',4.825,6.047,7.462,f,[(6.15,.75,0,2.1,'D2')])
+  partition('Toilet rear wall','x',5.997,4.825,7.675,f)
+  room('Bedroom 1',3.525,7.562,4.15,3.425,f);room('Bedroom 1 toilet',4.875,6.047,2.8,1.415,f)
+ else:
+  partition('Home theatre rear','x',6.047,3.475,7.675,f)
+  partition('Home theatre entrance','z',3.475,6.097,7.562,f,[(6.55,.9,0,2.1,'D1')])
+  room('Home theatre',3.525,6.097,4.15,4.89,f)
+# Revised ground stair: 6 straight + 3 winders + 9 return rises, each 175 mm.
+# Upper-floor stair geometry remains unchanged.
+for f in range(3):
+ y=.6+f*3.15
+ for n in range(3 if f==0 else 0,9):
+  x=3.425+(n+.5)*.28
+  rise=(n-2 if f==0 else n+1)*.175
+  local('Stair lower flight' if f else 'Ground stair • retained lower tread '+str(n-2),x,y+rise/2,4.245,.28,rise,1.0,'paving',f,'stairs')
+ if f==0:
+  # Three fan-shaped winders use the former landing and removed powder-room area.
+  pivot=(5.945,4.87); edge=7.625; dz=(edge-pivot[0])/math.sqrt(3)
+  polys=[ [pivot,(5.945,3.745),(edge,3.745),(edge,4.87-dz)],
+          [pivot,(edge,4.87-dz),(edge,4.87+dz)],
+          [pivot,(edge,4.87+dz),(edge,5.995),(5.945,5.995)] ]
+  for n,poly in enumerate(polys):
+   height=(7+n)*.175
+   prism('Ground winder '+str(n+1)+' • 175 mm rise',[(PX+x,PZ+z) for x,z in poly],y+height-.18,.18,'paving',0,'stairs')
+  local('Ground winder return connection',5.875,y+1.575-.09,5.495,.14,.18,1.0,'paving',0,'stairs')
+ else:
+  local('Stair half landing',6.25,y+1.575-.10,4.87,.85,.20,2.25,'paving',f,'stairs')
+ for n in range(9):
+  x=5.805-(n+.5)*.28
+  local('Stair return flight',x,y+1.575+(n+1)*.175-.09,5.495,.28,.18,1.0,'paving',f,'stairs')
+ local('Stair centre handrail',4.80,y+2.2,4.92,2.7,.04,.04,'trim',f,'railing')
+# Terrace parapet, open stairwell guard. No invented rooftop room.
+for a,b in [((0,0),(W,0)),((0,0),(0,D)),((W,0),(W,D)),((0,D),(W,D))]:
+ seg('Terrace parapet • 600 mm', (PX+a[0],PZ+a[1]),(PX+b[0],PZ+b[1]),10.05,.6,.2,'wall',3)
+for a,b in [((3.425,3.745),(6.675,3.745)),((6.675,3.745),(6.675,6.095)),((3.425,6.095),(6.675,6.095))]:
+ seg('Terrace stairwell guard',(PX+a[0],PZ+a[1]),(PX+b[0],PZ+b[1]),10.05,.9,.04,'trim',3,'railing')
+# Lift reserve, as labelled in plans, not a specified lift installation.
+local('Lift space • indicative reserve',-.95,5.05,6.65,1.9,8.9,1.85,'reserve',-1,'reserve')
+# Entrance steps rise 600 mm; positioned from main door into retained forecourt.
+for k in range(4):local('Entrance step',2.75,(k+1)*.15/2,D+(4-k)*.30,1.5,(k+1)*.15,.30,'paving',0,'stairs')
+# Simple furniture establishes scale without prescribing an interior design.
+def bed(x,z,f):
+ y=.6+f*3.15
+ local('Bed base',x,y+.20,z,1.8,.4,2.0,'wood',f,'furniture');local('Mattress',x,y+.49,z,1.76,.18,1.96,'bed',f,'furniture')
+ local('Headboard',x,y+.65,z-1,1.9,1.3,.09,'wood',f,'furniture')
+ for dx in [-.45,.45]:local('Pillow',x+dx,y+.63,z-.63,.67,.13,.40,'white',f,'furniture')
+def sofa(x,z,w,f):
+ y=.6+f*3.15
+ local('Sofa',x,y+.30,z,w,.6,.8,'fabric',f,'furniture');local('Sofa back',x,y+.70,z-.32,w,.5,.17,'fabric',f,'furniture')
+ local('Coffee table',x,y+.37,z+1,w*.6,.07,.6,'wood',f,'furniture')
+for x,z,f in [(5.95,1.85,0),(5.95,9.1,1),(5.6,1.85,1),(5.6,1.85,2)]:bed(x,z,f)
+for f in [1,2]:sofa(1.4,5.35,2.15,f)
+sofa(5.65,8.65,2.6,0)
+sofa(1.5,9.3,2.1,0)
+for f in [0,1,2]:
+ y=.6+f*3.15
+ toilets=[(6.8,6.65)] if f==1 else []
+ toilets +=[(1.05,.85)] if f else []
+ for x,z in toilets:
+  local('WC',x,y+.22,z,.4,.44,.65,'white',f,'furniture');local('Vanity',x+.65,y+.8,z,.55,.15,.5,'white',f,'furniture')
+local('Kitchen rear counter',1.30,1.05,.45,2.3,.9,.60,'white',0,'furniture')
+local('Kitchen return counter',.45,1.05,1.6,.6,.9,2.3,'white',0,'furniture')
+local('Refrigerator',2.55,1.55,.6,.85,1.9,.85,'trim',0,'furniture')
+local('Dining table',1.70,1.36,5.4,1.85,.10,1.0,'wood',0,'furniture')
+for xx in [1.05,1.70,2.35]:
+ for zz in [4.62,6.18]:local('Dining chair',xx,.85,zz,.44,.5,.45,'fabric',0,'furniture')
+for xx in [4.15,5.0,5.85,6.7]:
+ local('Theatre seat',xx,7.25,9.4,.7,.7,.85,'fabric',2,'furniture');local('Theatre seat back',xx,7.6,9.73,.7,.9,.13,'fabric',2,'furniture')
+local('Theatre screen',5.6,8.6,6.15,2.65,1.5,.06,'trim',2,'furniture')
+metadata={'title':'Villa 002 on Villa 001 plot','units':'metres','source':'https://autode.sk/4yC0bW4','drawing':'LS - NORTH FACING VILLA 1 to 5 -12.06.2024.dwg','plot':plot,'buildingOrigin':[PX,PZ],'width':W,'depth':D,'levels':[.6,3.75,6.9,10.05],'parapet':.6,'frontLeftSetback':front_at(PX)-(PZ+D),'plotEdges':{'rear':13.142,'right':21.075,'front':16.116,'left':23.286},'revision':'02-ground-floor-reconfiguration','groundStair':{'straightLowerRises':6,'winderRises':3,'returnRises':9,'riserMetres':.175,'totalRiseMetres':3.15,'firstTreadStartX':4.265,'guestDoorX':[3.225,4.125]},'notes':['Ground floor revised per user instructions: guest toilet and powder room removed; guest bedroom rear-right, dining middle-left, living front-right; kitchen/dining wall removed.','Ground stair uses 6 straight lower rises, 3 turning winders and 9 return rises at 175 mm. The winders occupy the old landing and former powder-room area. Winder going, headroom, guards and structural support need detailed architectural resolution.','Revised guest bedroom is 4.550 × 3.495 m; kitchen is 2.875 × 3.495 m. These are design dimensions for the revision, not original drawing labels.','Dimension-led visual reconstruction from Autodesk Viewer, not a native DWG/BIM conversion.','Building footprint, plot edge lengths, front-left setback and level heights follow the read dimensions.','Internal wall junctions, window positions, balcony/frame offsets and stair tread division are interpreted from the visible plans.','Some side window bays are represented schematically where clear wall length is limited.','Neutral materials, furniture, boundary wall and gate are illustrative. Lift is a reserved space only.','Not a construction or fabrication model.'], 'materials':materials,'objects':objects,'rooms':rooms}
+(OUT/'villa-002-model.json').write_text(json.dumps(metadata,separators=(',',':')))
+# Export standard glTF binary (GLB), preserving semantic groups as node extras.
+verts=[[-.5,-.5,-.5],[.5,-.5,-.5],[.5,.5,-.5],[-.5,.5,-.5],[-.5,-.5,.5],[.5,-.5,.5],[.5,.5,.5],[-.5,.5,.5]]
+faces=[[0,3,2,1],[4,5,6,7],[0,4,7,3],[1,2,6,5],[0,1,5,4],[3,7,6,2]]
+def mesh_data(v,fs):
+ pp=[];nn=[]
+ for f in fs:
+  for j in range(1,len(f)-1):
+   tri=[v[f[0]],v[f[j]],v[f[j+1]]];u=[tri[1][k]-tri[0][k] for k in range(3)];w=[tri[2][k]-tri[0][k] for k in range(3)]
+   n=[u[1]*w[2]-u[2]*w[1],u[2]*w[0]-u[0]*w[2],u[0]*w[1]-u[1]*w[0]];mag=math.sqrt(sum(t*t for t in n)) or 1;n=[t/mag for t in n]
+   for p in tri:pp+=p;nn+=n
+ return pp,nn
+blob=bytearray();views=[];access=[];meshes=[];nodes=[]
+def acc(vals):
+ off=len(blob);blob.extend(struct.pack('<'+'f'*len(vals),*vals));views.append({'buffer':0,'byteOffset':off,'byteLength':len(vals)*4,'target':34962})
+ data={'bufferView':len(views)-1,'componentType':5126,'count':len(vals)//3,'type':'VEC3','min':[min(vals[k::3]) for k in range(3)],'max':[max(vals[k::3]) for k in range(3)]};access.append(data);return len(access)-1
+matnames=list(materials)
+def mesh(v,fs,mat):
+ p,n=mesh_data(v,fs);meshes.append({'primitives':[{'attributes':{'POSITION':acc(p),'NORMAL':acc(n)},'material':matnames.index(mat)}]});return len(meshes)-1
+cubemesh={m:mesh(verts,faces,m) for m in materials}
+for o in objects:
+ node={'name':o['name'],'extras':{'floor':o['floor'],'kind':o['kind']}}
+ if 'poly' in o:
+  poly=o['poly']; N=len(poly); vv=[[p[0],o['y'],p[1]] for p in poly]+[[p[0],o['y']+o['h'],p[1]] for p in poly]
+  ff=[list(range(N)),list(range(2*N-1,N-1,-1))]+[[i,(i+1)%N,(i+1)%N+N,i+N] for i in range(N)]
+  node['mesh']=mesh(vv,ff,o['mat'])
+ else:
+  node.update(mesh=cubemesh[o['mat']],translation=o['p'],scale=o['s'])
+  if o['rot']:node['rotation']=[0,math.sin(o['rot']/2),0,math.cos(o['rot']/2)]
+ nodes.append(node)
+gltf={'asset':{'version':'2.0','generator':'Villa 002 dimension-led reconstruction'},'scene':0,'scenes':[{'nodes':list(range(len(nodes)))}],'nodes':nodes,'meshes':meshes,'materials':[{'name':m,'pbrMetallicRoughness':{'baseColorFactor':materials[m],'metallicFactor':.12 if m in ['trim','glass'] else 0,'roughnessFactor':.25 if m=='glass' else .8},'alphaMode':'BLEND' if materials[m][3]<1 else 'OPAQUE','doubleSided':True} for m in matnames],'buffers':[{'byteLength':len(blob)}],'bufferViews':views,'accessors':access,'extras':{k:v for k,v in metadata.items() if k not in ['objects','rooms','materials']}}
+j=json.dumps(gltf,separators=(',',':')).encode();j+=b' '*((-len(j))%4);blob+=b'\0'*((-len(blob))%4)
+glb=struct.pack('<III',0x46546c67,2,12+8+len(j)+8+len(blob))+struct.pack('<II',len(j),0x4e4f534a)+j+struct.pack('<II',len(blob),0x004e4942)+blob
+(OUT/'villa-002-on-villa-001.glb').write_bytes(glb)
+# Geometric checks with independent boundary distance measurements.
+actual=[math.dist(plot[i],plot[(i+1)%4]) for i in range(4)]
+assert all(abs(x-y)<1e-8 for x,y in zip(actual,[13.142,21.075,16.116,23.286]))
+assert abs(metadata['frontLeftSetback']-6.892)<.003
+assert all(all(math.isfinite(v) and v>0 for v in o['s']) for o in objects if 's' in o)
+print(json.dumps({'objects':len(objects),'rooms':len(rooms),'GLB_bytes':len(glb),'plot_edges_verified_m':actual,'front_left_setback_m':metadata['frontLeftSetback']}))

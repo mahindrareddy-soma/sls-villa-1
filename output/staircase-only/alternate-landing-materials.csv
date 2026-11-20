@@ -1,0 +1,32 @@
+section,item,quantity,cut_length_mm,centre_length_mm,total_length_m,notes
+SHS 125 x125 x6 mm,S1 lower sloping stringer,1,2214.8,2198.21,2.214799,"Geometric blank along member axis, before saw kerf or trimming; retain modeled mitre/sloped end cuts."
+SHS 125 x125 x6 mm,L1 lower 90-degree landing branch,1,985.99,969.4,0.985987,"Geometric blank along member axis, before saw kerf or trimming; retain modeled mitre/sloped end cuts."
+SHS 125 x125 x6 mm,LB P06-P07 landing iron beam P06 return,1,193.87,190.15,0.193874,"Geometric blank along member axis, before saw kerf or trimming; retain modeled mitre/sloped end cuts."
+SHS 125 x125 x6 mm,LB P06-P07 landing iron beam,1,1859.24,1858.0,1.859241,"Geometric blank along member axis, before saw kerf or trimming; retain modeled mitre/sloped end cuts."
+SHS 125 x125 x6 mm,C1 steel post,1,183.87,148.18,0.183868,"Geometric blank along member axis, before saw kerf or trimming; retain modeled mitre/sloped end cuts."
+SHS 125 x125 x6 mm,CP central steel post,1,1067.6,1067.6,1.067596,"Geometric blank along member axis, before saw kerf or trimming; retain modeled mitre/sloped end cuts."
+SHS 125 x125 x6 mm,S2 upper sloping stringer,1,3705.98,3651.03,3.705979,"Geometric blank along member axis, before saw kerf or trimming; retain modeled mitre/sloped end cuts."
+SHS 125 x125 x6 mm,L2 upper 90-degree landing branch,1,986.75,969.4,0.98675,"Geometric blank along member axis, before saw kerf or trimming; retain modeled mitre/sloped end cuts."
+SHS 125 x125 x6 mm,Upper landing raised-branch vertical link,1,169.47,169.47,0.169471,"Geometric blank along member axis, before saw kerf or trimming; retain modeled mitre/sloped end cuts."
+RHS 100 x150 x4 mm,Alternative landing lower-branch support 1,1,199.47,199.47,0.199471,"Geometric blank along member axis, before saw kerf or trimming; retain modeled mitre/sloped end cuts."
+SHS 125 x125 x6 mm,Alternative landing upper-branch standoff 1,1,30.0,30.0,0.03,"Geometric blank along member axis, before saw kerf or trimming; retain modeled mitre/sloped end cuts."
+RHS 100 x150 x4 mm,Alternative landing lower-branch support 2,1,199.47,199.47,0.199471,"Geometric blank along member axis, before saw kerf or trimming; retain modeled mitre/sloped end cuts."
+SHS 125 x125 x6 mm,Alternative landing upper-branch standoff 2,1,30.0,30.0,0.03,"Geometric blank along member axis, before saw kerf or trimming; retain modeled mitre/sloped end cuts."
+RHS 20 x40 x3 mm,All step perimeter width rails,32,1000,,32.0,Perimeter lengths are outside long-point dimensions for mitred corners; middle rails fit between perimeter rails.
+RHS 20 x40 x3 mm,First step perimeter depth rails,2,525.42,,1.05084,Perimeter lengths are outside long-point dimensions for mitred corners; middle rails fit between perimeter rails.
+RHS 20 x40 x3 mm,Steps 2–6 perimeter depth rails,10,318.16,,3.18156,Perimeter lengths are outside long-point dimensions for mitred corners; middle rails fit between perimeter rails.
+RHS 20 x40 x3 mm,Upper step perimeter depth rails,20,302.0,,6.04,Perimeter lengths are outside long-point dimensions for mitred corners; middle rails fit between perimeter rails.
+RHS 20 x40 x3 mm,Step middle width rails: two per step,32,920,,29.44,Perimeter lengths are outside long-point dimensions for mitred corners; middle rails fit between perimeter rails.
+RHS 20 x40 x3 mm,Landing short perimeter rails,2,914.4,,1.8288,Perimeter lengths are outside long-point dimensions for mitred corners; middle rails fit between perimeter rails.
+RHS 20 x40 x3 mm,Landing long perimeter rails,2,2072.0,,4.144,Perimeter lengths are outside long-point dimensions for mitred corners; middle rails fit between perimeter rails.
+RHS 20 x40 x3 mm,Landing internal rails,6,834.4,,5.0064,Perimeter lengths are outside long-point dimensions for mitred corners; middle rails fit between perimeter rails.
+RHS 100 x150 x4 mm,Lower tread support pipes,6,141.99,99.17,0.851949,"Horizontal top, sloped bottom 29.726 deg; short edge 56.34 mm; centre height 99.17 mm. 150 mm side along stringer."
+RHS 100 x150 x4 mm,Upper tread support pipes,10,155.51,110.4,1.555126,"Horizontal top, sloped bottom 31.029 deg; short edge 65.28 mm; centre height 110.40 mm. 150 mm side along stringer."
+Plate 12 mm,C1 base anchor: 250 x250 mm,1,,,,"Illustrative plate, 4 nominal 18 mm holes; engineer to confirm plate and hole pattern."
+Plate 12 mm,CP base anchor: 220 x260 mm,1,,,,"Illustrative plate, 4 nominal 18 mm holes; engineer to confirm plate and hole pattern."
+Plate 12 mm,P06 iron-beam end anchor: 230 x240 mm,1,,,,"Illustrative plate, 4 nominal 18 mm holes; engineer to confirm plate and hole pattern."
+Plate 12 mm,P07 iron-beam end anchor: 200 x240 mm,1,,,,"Illustrative plate, 4 nominal 18 mm holes; engineer to confirm plate and hole pattern."
+Plate 12 mm,A2 upper stringer RC anchor: 210 x260 mm,1,,,,"Illustrative plate, 4 nominal 18 mm holes; engineer to confirm plate and hole pattern."
+M16 anchor bolt,"5 groups, 4 per group",20,,,,160 mm modeled shank; anchor system/embedment not specified.
+M16 nut,One modeled per anchor,20,,,,Provisional; actual anchor kit may require additional hardware.
+Washer,36 mm outside diameter x4 mm modeled,24,,,,Illustrative; hole and rated washer specification not detailed.

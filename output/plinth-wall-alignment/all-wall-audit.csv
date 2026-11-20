@@ -1,0 +1,250 @@
+object_index,floor,wall,axis,local_perpendicular_coordinate_m,nearest_parallel_source_beam,signed_centreline_offset_mm,status
+14,0,Rear wall,X,0.09999999999999964,E south perimeter,-0.0,provisional centreline comparison; not support verification
+15,0,Rear wall,X,0.09999999999999964,E south perimeter,-0.0,provisional centreline comparison; not support verification
+16,0,Rear wall,X,0.09999999999999964,E south perimeter,-0.0,provisional centreline comparison; not support verification
+17,0,Rear wall,Z,2.1250000000000004,internal spine,-1350.0,provisional centreline comparison; not support verification
+18,0,Rear wall,X,0.09999999999999964,E south perimeter,-0.0,provisional centreline comparison; not support verification
+19,0,Rear wall,X,0.09999999999999964,E south perimeter,-0.0,provisional centreline comparison; not support verification
+20,0,Rear wall,X,0.09999999999999964,E south perimeter,-0.0,provisional centreline comparison; not support verification
+21,0,Rear wall,X,0.09999999999999964,E south perimeter,-0.0,provisional centreline comparison; not support verification
+22,0,Rear wall,X,0.09999999999999964,E south perimeter,-0.0,provisional centreline comparison; not support verification
+40,0,Left side wall,Z,0.10000000000000009,east perimeter,0.0,provisional centreline comparison; not support verification
+41,0,Left side wall,Z,0.10000000000000009,east perimeter,0.0,provisional centreline comparison; not support verification
+42,0,Left side wall,Z,0.10000000000000009,east perimeter,0.0,provisional centreline comparison; not support verification
+49,0,Left side wall,Z,0.10000000000000009,east perimeter,0.0,provisional centreline comparison; not support verification
+50,0,Left side wall,Z,0.10000000000000009,east perimeter,0.0,provisional centreline comparison; not support verification
+51,0,Left side wall,Z,0.10000000000000009,east perimeter,0.0,provisional centreline comparison; not support verification
+52,0,Left side wall,Z,0.10000000000000009,east perimeter,0.0,provisional centreline comparison; not support verification
+53,0,Left side wall,Z,0.10000000000000009,east perimeter,0.0,provisional centreline comparison; not support verification
+54,0,Left side wall,Z,0.10000000000000009,east perimeter,0.0,provisional centreline comparison; not support verification
+55,0,Left side wall,Z,0.10000000000000009,east perimeter,0.0,provisional centreline comparison; not support verification
+71,0,West exterior south of stair bay,Z,7.65,west perimeter,0.0,provisional centreline comparison; not support verification
+72,0,West exterior south of stair bay,Z,7.65,west perimeter,0.0,provisional centreline comparison; not support verification
+73,0,West exterior south of stair bay,Z,7.65,west perimeter,0.0,provisional centreline comparison; not support verification
+74,0,West exterior south of stair bay,X,2.4718,D transverse,-1172.2,provisional centreline comparison; not support verification
+75,0,West exterior south of stair bay,Z,7.65,west perimeter,0.0,provisional centreline comparison; not support verification
+76,0,West exterior south of stair bay,Z,7.65,west perimeter,0.0,provisional centreline comparison; not support verification
+88,0,West stair-back wall P06–P07,Z,7.65,west perimeter,0.0,provisional centreline comparison; not support verification
+89,0,West exterior north of stair bay,Z,7.65,west perimeter,0.0,provisional centreline comparison; not support verification
+90,0,West exterior north of stair bay,Z,7.65,west perimeter,0.0,provisional centreline comparison; not support verification
+91,0,West exterior north of stair bay,Z,7.65,west perimeter,0.0,provisional centreline comparison; not support verification
+92,0,West exterior north of stair bay,Z,7.65,west perimeter,0.0,provisional centreline comparison; not support verification
+93,0,West exterior north of stair bay,Z,7.65,west perimeter,0.0,provisional centreline comparison; not support verification
+94,0,West exterior north of stair bay,Z,7.65,west perimeter,0.0,provisional centreline comparison; not support verification
+105,0,Entrance wall,X,10.937000000000001,A north perimeter,0.0,provisional centreline comparison; not support verification
+106,0,Entrance wall,X,10.937000000000001,A north perimeter,0.0,provisional centreline comparison; not support verification
+107,0,Entrance wall,X,10.937000000000001,A north perimeter,0.0,provisional centreline comparison; not support verification
+108,0,Entrance wall,Z,2.0558,internal spine,-1419.2,provisional centreline comparison; not support verification
+109,0,Entrance wall,X,10.937000000000001,A north perimeter,0.0,provisional centreline comparison; not support verification
+110,0,Entrance wall,X,10.937000000000001,A north perimeter,0.0,provisional centreline comparison; not support verification
+120,1,Rear wall,X,0.09999999999999964,E south perimeter,-0.0,upper-level: floor framing required
+121,1,Rear wall,X,0.09999999999999964,E south perimeter,-0.0,upper-level: floor framing required
+122,1,Rear wall,X,0.09999999999999964,E south perimeter,-0.0,upper-level: floor framing required
+123,1,Rear wall,X,0.09999999999999964,E south perimeter,-0.0,upper-level: floor framing required
+130,1,Left side wall,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+131,1,Left side wall,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+132,1,Left side wall,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+133,1,Left side wall,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+134,1,Left side wall,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+135,1,Left side wall,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+136,1,Left side wall,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+137,1,Left side wall,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+138,1,Left side wall,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+139,1,Left side wall,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+140,1,Left side wall,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+141,1,Left side wall,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+160,1,Right side wall,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+161,1,Right side wall,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+162,1,Right side wall,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+163,1,Right side wall,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+164,1,Right side wall,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+165,1,Right side wall,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+166,1,Right side wall,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+167,1,Right side wall,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+168,1,Right side wall,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+169,1,Right side wall,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+170,1,Right side wall,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+189,1,Front glazed facade,X,10.937000000000001,A north perimeter,0.0,upper-level: floor framing required
+190,1,Front glazed facade,X,10.937000000000001,A north perimeter,0.0,upper-level: floor framing required
+191,1,Front glazed facade,X,10.937000000000001,A north perimeter,0.0,upper-level: floor framing required
+192,1,Front glazed facade,X,10.937000000000001,A north perimeter,0.0,upper-level: floor framing required
+193,1,Front glazed facade,X,10.937000000000001,A north perimeter,0.0,upper-level: floor framing required
+194,1,Front glazed facade,X,10.937000000000001,A north perimeter,0.0,upper-level: floor framing required
+209,2,Rear wall,X,0.09999999999999964,E south perimeter,-0.0,upper-level: floor framing required
+210,2,Rear wall,X,0.09999999999999964,E south perimeter,-0.0,upper-level: floor framing required
+211,2,Rear wall,X,0.09999999999999964,E south perimeter,-0.0,upper-level: floor framing required
+212,2,Rear wall,X,0.09999999999999964,E south perimeter,-0.0,upper-level: floor framing required
+219,2,Left side wall,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+220,2,Left side wall,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+221,2,Left side wall,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+222,2,Left side wall,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+223,2,Left side wall,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+224,2,Left side wall,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+225,2,Left side wall,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+226,2,Left side wall,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+227,2,Left side wall,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+228,2,Left side wall,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+229,2,Left side wall,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+230,2,Left side wall,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+249,2,Right side wall,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+250,2,Right side wall,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+251,2,Right side wall,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+252,2,Right side wall,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+253,2,Right side wall,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+254,2,Right side wall,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+255,2,Right side wall,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+256,2,Right side wall,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+269,2,Front glazed facade,X,10.937000000000001,A north perimeter,0.0,upper-level: floor framing required
+270,2,Front glazed facade,X,10.937000000000001,A north perimeter,0.0,upper-level: floor framing required
+271,2,Front glazed facade,X,10.937000000000001,A north perimeter,0.0,upper-level: floor framing required
+272,2,Front glazed facade,X,10.937000000000001,A north perimeter,0.0,upper-level: floor framing required
+273,2,Front glazed facade,X,10.937000000000001,A north perimeter,0.0,upper-level: floor framing required
+274,2,Front glazed facade,X,10.937000000000001,A north perimeter,0.0,upper-level: floor framing required
+295,0,Kitchen / guest bedroom separation,Z,3.475,internal spine,0.0,provisional centreline comparison; not support verification
+332,0,Pooja front lining,X,10.947,A north perimeter,10.0,provisional centreline comparison; not support verification
+342,1,Rear bedroom entrance,X,3.6949999999999994,D transverse,51.0,upper-level: floor framing required
+343,1,Rear bedroom entrance,X,3.6949999999999994,D transverse,51.0,upper-level: floor framing required
+344,1,Rear bedroom entrance,X,3.6949999999999994,D transverse,51.0,upper-level: floor framing required
+350,1,Rear bathroom front,X,1.9249999999999998,D transverse,-1719.0,upper-level: floor framing required
+351,1,Rear bathroom front,X,1.9249999999999998,D transverse,-1719.0,upper-level: floor framing required
+352,1,Rear bathroom front,X,1.9249999999999998,D transverse,-1719.0,upper-level: floor framing required
+358,1,Rear bathroom side,Z,3.0000000000000004,internal spine,-475.0,upper-level: floor framing required
+363,1,Sit-out room separation,Z,3.475,internal spine,0.0,upper-level: floor framing required
+365,1,Bedroom 1 south wall,X,7.512,stair north transverse,1002.0,upper-level: floor framing required
+366,1,Bedroom 1 east entrance,Z,3.475,internal spine,0.0,upper-level: floor framing required
+367,1,Bedroom 1 east entrance,Z,3.475,internal spine,0.0,upper-level: floor framing required
+373,1,Bedroom 1 toilet,Z,4.824999999999999,stair north short spine,-1303.0,upper-level: floor framing required
+374,1,Bedroom 1 toilet,Z,4.824999999999999,internal spine,1350.0,upper-level: floor framing required
+375,1,Bedroom 1 toilet,X,7.437,stair north transverse,927.0,upper-level: floor framing required
+381,1,Toilet rear wall,X,5.996999999999999,stair north transverse,-513.0,upper-level: floor framing required
+385,2,Rear bedroom entrance,X,3.6949999999999994,D transverse,51.0,upper-level: floor framing required
+386,2,Rear bedroom entrance,X,3.6949999999999994,D transverse,51.0,upper-level: floor framing required
+387,2,Rear bedroom entrance,X,3.6949999999999994,D transverse,51.0,upper-level: floor framing required
+393,2,Rear bathroom front,X,1.9249999999999998,D transverse,-1719.0,upper-level: floor framing required
+394,2,Rear bathroom front,X,1.9249999999999998,D transverse,-1719.0,upper-level: floor framing required
+395,2,Rear bathroom front,X,1.9249999999999998,D transverse,-1719.0,upper-level: floor framing required
+401,2,Rear bathroom side,Z,3.0000000000000004,internal spine,-475.0,upper-level: floor framing required
+406,2,Sit-out room separation,Z,3.475,internal spine,0.0,upper-level: floor framing required
+407,2,Sit-out room separation,Z,3.475,internal spine,0.0,upper-level: floor framing required
+408,2,Sit-out room separation,Z,3.475,internal spine,0.0,upper-level: floor framing required
+416,2,Home theatre rear,X,6.047,stair north transverse,-463.0,upper-level: floor framing required
+417,2,Home theatre entrance,Z,3.475,internal spine,0.0,upper-level: floor framing required
+418,2,Home theatre entrance,Z,3.475,internal spine,0.0,upper-level: floor framing required
+419,2,Home theatre entrance,Z,3.475,internal spine,0.0,upper-level: floor framing required
+906,0,R25 NE east low solid planter edging,,,,,outside source footprint / separate support reference required
+1014,0,R25 NE east north extension low solid planter edging,,,,,outside source footprint / separate support reference required
+1026,0,R25 NE north low solid planter edging,,,,,outside source footprint / separate support reference required
+1080,0,R25 NE entrance edge low solid planter edging,,,,,outside source footprint / separate support reference required
+1143,0,R25 South wall 5 ft high,X,-1.6522000000000006,,,outside source footprint / separate support reference required
+1144,0,R25 South wall 5 ft high,X,-1.6522000000000006,,,outside source footprint / separate support reference required
+1148,0,"R25 West wall 1 ft above deck, parallel east boundary",,,,,outside source footprint / separate support reference required
+1152,0,R25 West deck north edge low solid planter edging,X,7.289999999999998,,,outside source footprint / separate support reference required
+1519,0,R26 Bathroom south 4 inch panel,X,2.4972000000000003,,,outside source footprint / separate support reference required
+1520,0,R26 Bathroom powder shared 4 inch panel,X,5.037200000000001,,,outside source footprint / separate support reference required
+1521,0,R26 Bathroom west panel south of vent,Z,9.546149529516923,,,outside source footprint / separate support reference required
+1522,0,R26 Bathroom west panel north of vent,Z,9.546149529516923,,,outside source footprint / separate support reference required
+1523,0,R26 Bathroom west panel below vent,Z,9.546149529516923,,,outside source footprint / separate support reference required
+1524,0,R26 Bathroom west panel above vent,Z,9.546149529516923,,,outside source footprint / separate support reference required
+1531,0,R26 Powder room west panel south of vent,Z,9.546149529516923,,,outside source footprint / separate support reference required
+1532,0,R26 Powder room west panel north of vent,Z,9.546149529516923,,,outside source footprint / separate support reference required
+1533,0,R26 Powder room west panel below vent,Z,9.546149529516923,,,outside source footprint / separate support reference required
+1534,0,R26 Powder room west panel above vent,Z,9.546149529516923,,,outside source footprint / separate support reference required
+1541,0,R26 Powder north panel east jamb,Z,7.918199999999999,,,outside source footprint / separate support reference required
+1542,0,R26 Powder north panel west jamb,X,6.1992,,,outside source footprint / separate support reference required
+1543,0,R26 Powder north panel door header,X,6.1992,,,outside source footprint / separate support reference required
+1548,0,R26 Sloped 4 inch panel roof closure,Z,7.92594304248658,,,outside source footprint / separate support reference required
+1549,0,R26 Sloped 4 inch panel roof closure,Z,8.021429127459744,,,outside source footprint / separate support reference required
+1550,0,R26 Sloped 4 inch panel roof closure,Z,8.116915212432906,,,outside source footprint / separate support reference required
+1551,0,R26 Sloped 4 inch panel roof closure,Z,8.212401297406068,,,outside source footprint / separate support reference required
+1552,0,R26 Sloped 4 inch panel roof closure,Z,8.307887382379231,,,outside source footprint / separate support reference required
+1553,0,R26 Sloped 4 inch panel roof closure,Z,8.403373467352392,,,outside source footprint / separate support reference required
+1554,0,R26 Sloped 4 inch panel roof closure,Z,8.498859552325555,,,outside source footprint / separate support reference required
+1555,0,R26 Sloped 4 inch panel roof closure,Z,8.594345637298716,,,outside source footprint / separate support reference required
+1556,0,R26 Sloped 4 inch panel roof closure,Z,8.68983172227188,,,outside source footprint / separate support reference required
+1557,0,R26 Sloped 4 inch panel roof closure,Z,8.785317807245042,,,outside source footprint / separate support reference required
+1558,0,R26 Sloped 4 inch panel roof closure,Z,8.880803892218204,,,outside source footprint / separate support reference required
+1559,0,R26 Sloped 4 inch panel roof closure,Z,8.976289977191367,,,outside source footprint / separate support reference required
+1560,0,R26 Sloped 4 inch panel roof closure,Z,9.071776062164528,,,outside source footprint / separate support reference required
+1561,0,R26 Sloped 4 inch panel roof closure,Z,9.167262147137691,,,outside source footprint / separate support reference required
+1562,0,R26 Sloped 4 inch panel roof closure,Z,9.262748232110853,,,outside source footprint / separate support reference required
+1563,0,R26 Sloped 4 inch panel roof closure,Z,9.358234317084015,,,outside source footprint / separate support reference required
+1564,0,R26 Sloped 4 inch panel roof closure,Z,9.45372040205718,,,outside source footprint / separate support reference required
+1565,0,R26 Sloped 4 inch panel roof closure,Z,9.54920648703034,,,outside source footprint / separate support reference required
+1566,0,R26 Sloped 4 inch panel roof closure,Z,7.92594304248658,,,outside source footprint / separate support reference required
+1567,0,R26 Sloped 4 inch panel roof closure,Z,8.021429127459744,,,outside source footprint / separate support reference required
+1568,0,R26 Sloped 4 inch panel roof closure,Z,8.116915212432906,,,outside source footprint / separate support reference required
+1569,0,R26 Sloped 4 inch panel roof closure,Z,8.212401297406068,,,outside source footprint / separate support reference required
+1570,0,R26 Sloped 4 inch panel roof closure,Z,8.307887382379231,,,outside source footprint / separate support reference required
+1571,0,R26 Sloped 4 inch panel roof closure,Z,8.403373467352392,,,outside source footprint / separate support reference required
+1572,0,R26 Sloped 4 inch panel roof closure,Z,8.498859552325555,,,outside source footprint / separate support reference required
+1573,0,R26 Sloped 4 inch panel roof closure,Z,8.594345637298716,,,outside source footprint / separate support reference required
+1574,0,R26 Sloped 4 inch panel roof closure,Z,8.68983172227188,,,outside source footprint / separate support reference required
+1575,0,R26 Sloped 4 inch panel roof closure,Z,8.785317807245042,,,outside source footprint / separate support reference required
+1576,0,R26 Sloped 4 inch panel roof closure,Z,8.880803892218204,,,outside source footprint / separate support reference required
+1577,0,R26 Sloped 4 inch panel roof closure,Z,8.976289977191367,,,outside source footprint / separate support reference required
+1578,0,R26 Sloped 4 inch panel roof closure,Z,9.071776062164528,,,outside source footprint / separate support reference required
+1579,0,R26 Sloped 4 inch panel roof closure,Z,9.167262147137691,,,outside source footprint / separate support reference required
+1580,0,R26 Sloped 4 inch panel roof closure,Z,9.262748232110853,,,outside source footprint / separate support reference required
+1581,0,R26 Sloped 4 inch panel roof closure,Z,9.358234317084015,,,outside source footprint / separate support reference required
+1582,0,R26 Sloped 4 inch panel roof closure,Z,9.45372040205718,,,outside source footprint / separate support reference required
+1583,0,R26 Sloped 4 inch panel roof closure,Z,9.54920648703034,,,outside source footprint / separate support reference required
+1584,0,R26 Sloped 4 inch panel roof closure,Z,7.92594304248658,,,outside source footprint / separate support reference required
+1585,0,R26 Sloped 4 inch panel roof closure,Z,8.021429127459744,,,outside source footprint / separate support reference required
+1586,0,R26 Sloped 4 inch panel roof closure,Z,8.116915212432906,,,outside source footprint / separate support reference required
+1587,0,R26 Sloped 4 inch panel roof closure,Z,8.212401297406068,,,outside source footprint / separate support reference required
+1588,0,R26 Sloped 4 inch panel roof closure,Z,8.307887382379231,,,outside source footprint / separate support reference required
+1589,0,R26 Sloped 4 inch panel roof closure,Z,8.403373467352392,,,outside source footprint / separate support reference required
+1590,0,R26 Sloped 4 inch panel roof closure,Z,8.498859552325555,,,outside source footprint / separate support reference required
+1591,0,R26 Sloped 4 inch panel roof closure,Z,8.594345637298716,,,outside source footprint / separate support reference required
+1592,0,R26 Sloped 4 inch panel roof closure,Z,8.68983172227188,,,outside source footprint / separate support reference required
+1593,0,R26 Sloped 4 inch panel roof closure,Z,8.785317807245042,,,outside source footprint / separate support reference required
+1594,0,R26 Sloped 4 inch panel roof closure,Z,8.880803892218204,,,outside source footprint / separate support reference required
+1595,0,R26 Sloped 4 inch panel roof closure,Z,8.976289977191367,,,outside source footprint / separate support reference required
+1596,0,R26 Sloped 4 inch panel roof closure,Z,9.071776062164528,,,outside source footprint / separate support reference required
+1597,0,R26 Sloped 4 inch panel roof closure,Z,9.167262147137691,,,outside source footprint / separate support reference required
+1598,0,R26 Sloped 4 inch panel roof closure,Z,9.262748232110853,,,outside source footprint / separate support reference required
+1599,0,R26 Sloped 4 inch panel roof closure,Z,9.358234317084015,,,outside source footprint / separate support reference required
+1600,0,R26 Sloped 4 inch panel roof closure,Z,9.45372040205718,,,outside source footprint / separate support reference required
+1601,0,R26 Sloped 4 inch panel roof closure,Z,9.54920648703034,,,outside source footprint / separate support reference required
+1602,0,R26 West panel roof closure,Z,9.546149529516923,,,outside source footprint / separate support reference required
+1631,0,R27 North solid boundary wall,,,,,outside source footprint / separate support reference required
+1632,0,R27 North solid boundary wall,,,,,outside source footprint / separate support reference required
+1633,0,R27 North solid boundary wall,,,,,outside source footprint / separate support reference required
+1634,0,R27 Gate masonry pier,,,,,outside source footprint / separate support reference required
+1635,0,R27 Gate masonry pier,,,,,outside source footprint / separate support reference required
+1636,0,R27 Gate masonry pier,,,,,outside source footprint / separate support reference required
+1681,3,R28 South southeast open-terrace parapet,X,-0.0015999999999998238,E south perimeter,-101.6,upper-level: floor framing required
+1682,3,R28 South P02-P03 solid base,X,-0.0015999999999998238,E south perimeter,-101.6,upper-level: floor framing required
+1707,3,R28 East south open-terrace parapet,,,,,upper-level: floor framing required
+1708,3,R28 West P03-P06 solid base,,,,,upper-level: floor framing required
+1730,3,R28 East covered south of lift solid base,,,,,upper-level: floor framing required
+1744,3,R28 East covered north of lift solid base,,,,,upper-level: floor framing required
+1762,3,R28 East northeast open-terrace parapet,,,,,upper-level: floor framing required
+1763,3,R28 West covered north of headroom solid base,,,,,upper-level: floor framing required
+1779,3,R28 West north open-terrace parapet,,,,,upper-level: floor framing required
+1780,3,R28 Stairwell south shared P05-P06 solid base,X,3.745,D transverse,101.0,upper-level: floor framing required
+1801,3,R28 Stairwell north guard replacement solid base,X,6.095,stair north transverse,-415.0,upper-level: floor framing required
+1819,3,R28 Headroom east side south of arrival solid base,,,,,upper-level: floor framing required
+1902,3,R28 Stairwell north enclosure extension solid base,X,6.095,stair north transverse,-415.0,upper-level: floor framing required
+1913,3,R30 Solid west headroom sloping roof closure,,,,,upper-level: floor framing required
+3276,1,R43 West stair bay masonry,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+3277,1,R43 West stair bay masonry,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+3278,1,R43 West stair bay masonry,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+3279,1,R43 West stair bay masonry,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+3280,2,R43 West stair bay masonry,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+3281,2,R43 West stair bay masonry,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+3282,2,R43 West stair bay masonry,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+3283,2,R43 West stair bay masonry,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+3284,3,R43 West stair bay masonry,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+3285,3,R43 West stair bay masonry,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+3286,3,R43 West stair bay masonry,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+3287,3,R43 West stair bay masonry,Z,7.65,west perimeter,0.0,upper-level: floor framing required
+3591,0,Left side wall,Z,0.10000000000000009,east perimeter,0.0,provisional centreline comparison; not support verification
+3593,1,R49 Former east lift opening masonry,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+3595,2,R49 Former east lift opening masonry,Z,0.10000000000000009,east perimeter,0.0,upper-level: floor framing required
+3597,3,R28 East former lift opening closure solid base,,,,,upper-level: floor framing required
+3627,0,R25 R53 East deck added south segment low solid planter edging,,,,,outside source footprint / separate support reference required
+3649,0,R25 R53 East deck relocated south end low solid planter edging,X,3.8550000000000013,,,outside source footprint / separate support reference required
+4002,0,Guest bedroom front wall,X,3.6439999999999992,D transverse,-0.0,provisional centreline comparison; not support verification
+4003,0,Guest bedroom front wall,X,3.6439999999999992,D transverse,-0.0,provisional centreline comparison; not support verification
+4004,0,Guest bedroom front wall,X,3.6439999999999992,D transverse,-0.0,provisional centreline comparison; not support verification

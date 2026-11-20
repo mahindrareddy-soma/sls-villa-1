@@ -1,0 +1,100 @@
+{
+  "status": "passed",
+  "modelObjects": 7235,
+  "retainedExistingObjects": 7129,
+  "plumbingObjects": 105,
+  "bathrooms": {
+    "0": [
+      "Guest bathroom",
+      "Powder room"
+    ],
+    "1": [
+      "SE rear bathroom",
+      "Bedroom 1 bathroom"
+    ],
+    "2": [
+      "SE rear bathroom"
+    ]
+  },
+  "modeledGroundDoorSeparationMM": {
+    "southDropToUtilityDoor": 27.0,
+    "westDropToLivingGardenDoor": 148.0,
+    "westDropToPowderSliderPlane": 46.4,
+    "westDropToGuestBathroomDoor": 2593.0,
+    "southDropToOuterJamb": 7.0
+  },
+  "modeledP07WestFaceToPipeMM": {
+    "West soil stack beside P07": 120.0,
+    "West cold-water riser beside P07": 134.0
+  },
+  "exposedGroundFloorPipeObjects": 2,
+  "buriedPipeGeometryBelowGrade": true,
+  "GLBNodesSynchronized": true,
+  "openingPlanCounts": [
+    50,
+    45
+  ],
+  "coordination": [
+    "The concealed west drops reserve local sleeves through the nonstructural wet-room canopy and floor zone.",
+    "South drops require weathered sleeves through the utility canopy tiles and sleeves through the raised platform. Verify fittings and site jamb and canopy tolerances.",
+    "Final fittings, clearance for installation, structure, water pressure and sanitary service connections require design."
+  ],
+  "southStackAlignment": {
+    "reference": "Wall segment west of rear bathroom doors, projected onto south facade",
+    "wallLocalXMM": [
+      2000,
+      3000
+    ],
+    "pipeGroupCenterLocalXMM": 2500,
+    "pipeEnvelopeLocalXMM": {
+      "1": [
+        2387.0,
+        2613.0
+      ],
+      "2": [
+        2387.0,
+        2613.0
+      ]
+    },
+    "westP07RoutesRetained": true
+  },
+  "southGroundDrop": {
+    "modeledBendsDegrees": [
+      45,
+      45
+    ],
+    "verticalBesideDoorFromUtilityFloorMM": 624,
+    "continuationThroughPlatformToGradeMM": 0,
+    "centerlinesLocalXZMM": {
+      "soil": [
+        3007,
+        -215
+      ],
+      "water": [
+        3250,
+        -262
+      ]
+    },
+    "modeledSouthCanopySteelClear": true,
+    "verticalBendAtLocalRoofTopMM": {
+      "soil": 3471.25,
+      "water": 3457.37
+    }
+  },
+  "southUtilityDoorChajja": {
+    "widthMM": 805,
+    "projectionMM": 600,
+    "thicknessMM": 75,
+    "clearanceAboveFrameMM": 152.5,
+    "clearanceToSoilDropMM": 22,
+    "modeledCanopySteelAndWindowChajjaClear": true
+  },
+  "viewerBrowserCheck": {
+    "exteriorSegmentsVisible": 21,
+    "buriedSegmentsVisibleInDedicatedView": 39,
+    "groundFloorExteriorSegmentsVisible": 2,
+    "pageErrors": [],
+    "externalRequests": 0,
+    "vercelViewerIdentical": true
+  }
+}

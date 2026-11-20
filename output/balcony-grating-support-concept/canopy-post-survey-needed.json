@@ -1,0 +1,56 @@
+{
+  "proposedBalconyBeamLocalZ": 12.337,
+  "canopyPostsInCurrentModel": [
+    {
+      "id": "CP1",
+      "localCentreXZ": [
+        3.4772002682447165,
+        17.275843302327765
+      ],
+      "modeledRoofPostTopMM": 2914.0,
+      "offsetNorthOfBalconyBeamMM": 4938.84,
+      "sectionStatus": "100 mm visual envelope only; not actual steel specification"
+    },
+    {
+      "id": "CP2",
+      "localCentreXZ": [
+        8.99480241420244,
+        16.318729641928584
+      ],
+      "modeledRoofPostTopMM": 2981.0,
+      "offsetNorthOfBalconyBeamMM": 3981.73,
+      "sectionStatus": "100 mm visual envelope only; not actual steel specification"
+    },
+    {
+      "id": "CP3",
+      "localCentreXZ": [
+        11.105272463229616,
+        11.270199999999999
+      ],
+      "modeledRoofPostTopMM": 3334.4,
+      "offsetNorthOfBalconyBeamMM": -1066.8,
+      "sectionStatus": "100 mm visual envelope only; not actual steel specification"
+    },
+    {
+      "id": "CP4",
+      "localCentreXZ": [
+        11.105272463229616,
+        15.95263588229296
+      ],
+      "modeledRoofPostTopMM": 3006.63,
+      "offsetNorthOfBalconyBeamMM": 3615.64,
+      "sectionStatus": "100 mm visual envelope only; not actual steel specification"
+    },
+    {
+      "id": "CP5",
+      "localCentreXZ": [
+        0.34499999999999975,
+        17.81917201370274
+      ],
+      "modeledRoofPostTopMM": 2875.97,
+      "offsetNorthOfBalconyBeamMM": 5482.17,
+      "sectionStatus": "100 mm visual envelope only; not actual steel specification"
+    }
+  ],
+  "status": "Awaiting owner confirmation of intended post positions; no post locations moved or transfer system selected"
+}

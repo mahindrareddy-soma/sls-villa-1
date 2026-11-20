@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="850" viewBox="0 0 650 850">
+<rect width="650" height="850" fill="#f7f5ef"/>
+<style>text{font-family:Arial,sans-serif;fill:#27332b} .label{font-size:12px}</style>
+<text x="35" y="32" font-size="20">Villa · exterior revision 25</text>
+<text x="35" y="55" class="label">NORTH ↑ · EAST ← · WEST → · dimensions in metres</text>
+<polygon points="65.00,725.00 432.83,735.20 509.61,150.12 65.00,72.99" fill="#c9d5ba" stroke="#58664e" stroke-width="3"/>
+<polygon points="158.43,638.43 159.92,638.43 159.92,595.76 158.43,595.76" fill="#b58e64" stroke="#f6f1e7" stroke-width="1"/>
+<polygon points="159.92,638.43 260.72,638.43 260.72,631.37 159.92,631.37" fill="#b58e64" stroke="#f6f1e7" stroke-width="1"/>
+<polygon points="260.72,638.43 380.51,638.43 380.51,595.76 260.72,595.76" fill="#b58e64" stroke="#f6f1e7" stroke-width="1"/>
+<polygon points="380.51,638.43 428.63,638.43 428.63,388.75 380.51,388.75" fill="#b58e64" stroke="#f6f1e7" stroke-width="1"/>
+<polygon points="92.70,430.22 158.43,430.22 158.43,280.94 92.70,280.94" fill="#b58e64" stroke="#f6f1e7" stroke-width="1"/>
+<polygon points="92.70,280.94 215.92,280.94 215.92,127.29 92.70,105.91" fill="#b58e64" stroke="#f6f1e7" stroke-width="1"/>
+<polygon points="67.10,430.22 92.70,430.22 92.70,105.91 67.10,101.47" fill="#697b49" stroke="#f6f1e7" stroke-width="1"/>
+<polygon points="67.10,101.47 215.92,127.29 215.92,101.30 67.10,75.49" fill="#697b49" stroke="#f6f1e7" stroke-width="1"/>
+<polygon points="159.92,594.27 379.02,594.27 379.02,282.43 159.92,282.43" fill="#e6e1d5" stroke="#4a5149" stroke-width="2"/>
+<text x="269.47" y="438.3518392332269" text-anchor="middle" class="label">HOUSE</text>
+<polygon points="117.25,472.90 159.92,472.90 159.92,430.22 117.25,430.22" fill="#e6e1d5" stroke="#4a5149" stroke-width="2"/>
+<text x="138.584" y="451.5594392332269" text-anchor="middle" class="label">Lift</text>
+<text x="112.6" y="193" text-anchor="middle" class="label">Open NE deck</text>
+<text x="275.0" y="624.2" text-anchor="middle" class="label">5 ft south deck</text>
+<text x="406" y="445" text-anchor="middle" class="label">Covered west deck</text>
+<text x="143.39999999999998" y="106.19999999999993" text-anchor="middle" class="label">3 ft planting strip</text>
+<text x="35" y="765" class="label">West deck width: 1.719 m · MS/terracotta canopy over south + west</text>
+<text x="35" y="790" class="label">3 ft wall: south–north from SW plot corner, parallel to east boundary.</text>
+<text x="35" y="815" class="label">Concept model only · roof framing and P13 removal require engineering.</text>
+<line x1="430.7345868264738" x2="430.7345868264738" y1="732.9024160180633" y2="388.7498392332269" stroke="#434a42" stroke-width="4"/></svg>

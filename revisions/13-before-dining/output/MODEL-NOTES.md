@@ -1,0 +1,112 @@
+# Villa 002 on Villa 001's plot
+
+Open `villa-002-viewer.html` in a browser. It is self-contained and works offline with WebGL. Drag to orbit, scroll to zoom, or use Front / Top / Perspective. Floor buttons show individual cutaways. Download the GLB from the viewer, or open the supplied GLB in a 3D editor that supports glTF.
+
+## Revision 12 — cupboards west of the TV unit
+
+Added full-height cupboards across the remaining clear north wall between the TV console and P06: 1205 mm wide, 300 mm deep (matching the TV console), and 2400 mm tall (matching the southwest cupboards). Local bounds x=6.390–7.595 m, z=3.345–3.645 m. The retained pillar occupies the final 80 mm to the west wall. Sliding faces stay inside the cabinet depth and clear the west exterior door frame. Northwest cupboard placement is accepted in the reviewed traditional guidance: https://www.livspace.com/in/magazine/vastu-for-wardrobe-in-bedroom .
+
+## Revision 11 — guest southwest cupboards
+
+West door reduced to 762 mm (2.5 ft), north edge unchanged at z=3.310 m. West window reduced to 914.4 mm (3 ft), retaining 1500 mm height and 900 mm sill. It now spans z=1.4812–2.3956 m, retaining the 152.4 mm (0.5 ft) wall gap to the door.
+
+An L-shaped cupboard, 600 mm deep and 2400 mm tall, wraps around retained P03. The south run starts at x=6.7948 m, exactly 304.8 mm (1 ft) from the bed edge, reserving space for a side table. The west return ends at z=1.4412 m, 20 mm before the window frame. The cupboard bodies are notched around P03. Sliding faces avoid projecting into the 585 mm aisle beside the bed. Corner storage and sliding hardware are schematic and require joinery detailing.
+
+Use Guest bedroom view to inspect full-height furniture with walls hidden. This placement follows the reviewed traditional south/west/southwest preference for cupboards; previously approved TV exception remains recorded.
+
+## Revision 10 — guest-bedroom TV
+
+Added the approved north-wall TV facing south toward the bed: 1.200 × 0.700 m screen/frame, centred at local x=5.590 m, with a 1.600 × 0.300 m console below. TV centre is 1.400 m above finished floor. Console clears the existing entrance by 240 mm along the wall and leaves approximately 1.0 m beyond the foot of the bed. The user explicitly approved this Vastu exception.
+
+## Revision 09 — guest-bedroom layout
+
+South window moved into the gap between the kitchen partition at x=3.650 m and P02 at x=4.465 m: 815 mm wide × 1500 mm tall, sill 900 mm above finished floor. The west exterior door is 3 ft (914.4 mm) wide × 2100 mm high at z=2.3956–3.3100 m, 50 mm south of P06. The west window is 1200 × 1500 mm at z=1.0432–2.2432 m, 0.5 ft (152.4 mm) south of the door, retaining a 900 mm sill.
+
+The user confirmed the bed east edge at P02 centre, x=4.690 m, extending west. The 1.800 × 2.000 m bed has centre x=5.590 m, z=1.320 m. Its south headboard touches the south wall and has a recess around the 80 mm pillar projection; the pillar stays intact. The north-wall TV was subsequently approved and added in revision 10. The new exterior door is at the 600 mm plinth level; landing/steps remain to be detailed.
+
+## Revision 08 — fitted kitchen and breakfast counter
+
+Same fridge moved to the west wall beside northwest P05, facing east, with a 50 mm gap to the pillar. Full-height cupboards cover the remaining west wall (2.480 m run, 600 mm depth, 2.400 m height).
+
+The four-burner hob and chimney occupy the former east-window location, facing the cook east. The retained 1.200 × 1.000 m east window now sits immediately south of northeast P04, retaining its 1.100 m sill. The east worktop extends continuously to the 1.650 × 0.650 m breakfast counter attached to P04. Counter height is 900 mm and the breakfast underside is open. Appliance and hood detailing is indicative.
+
+User approved the south utility-only door and northeast open breakfast counter as exceptions to the previously flagged traditional Vastu guidance. This is not universal Vastu certification. The new south window is 4 × 3 ft (1.2192 × 0.9144 m), sill 1.200 m above floor, with 100 mm between opening and utility door. The user requested this size. It has slightly less area than the east window; reviewed traditional guidance specifies no fixed maximum south-window size.
+
+Use the new Kitchen view to inspect the furniture, hob and hood with walls hidden. Ground view retains the normal wall cutaway.
+
+## Revision 07 — south utility and opposite fridge
+
+Utility relocated outside the south kitchen wall. Its existing 3.600 × 1.325 m footprint is rotated to run along the south facade. A 750 mm door is centered at the previous fridge position (local x=2.550 m); the former east-side utility door is closed. The rear counter is shortened to clear the opening.
+
+The same 850 × 850 × 1900 mm fridge moves directly opposite to the north edge of the kitchen, maintaining x=2.550 m, with its centre at z=3.195 m. This is the open kitchen/dining edge; no new partition is added.
+
+## Revision 06 — corrected wall face and door beside stairs
+
+The bedroom-side face of the partition is now exactly flush with the bedroom-side end of P05 at local x=3.650 m. The 100 mm wall centre is x=3.600 m; its kitchen face is x=3.550 m. Revision 05 aligned the wrong face and is superseded.
+
+The kitchen-side door is removed. The 900 mm guest door is back on the front wall beside the stairs, immediately after the pillar (local x=3.650–4.550 m, z=3.695 m). The staircase stays in place. The approach to the door remains tight beside the retained first tread and needs circulation review; this revision does not assert a fully clear 900 mm approach.
+
+Current clear room sizes: kitchen 3.400 × 3.495 m; guest bedroom 4.025 × 3.495 m.
+
+## Revision 05 — kitchen / guest wall aligned to P05
+
+The partition moves 625 mm toward the bedroom: its centre is now local x=3.700 m. The kitchen-side face at x=3.650 m meets the bedroom-side face of P05. The pillar position is retained.
+
+The kitchen clear size is now 3.500 × 3.495 m; guest bedroom 3.925 × 3.495 m. To keep access clear of the pillar and shortened stair flight, the 900 mm bedroom door is at the stair end of this kitchen-facing partition (local z=2.645–3.545 m). The old front-wall doorway is closed. The P05 doorway conflict reported below is resolved by this revision. The P08 window conflict remains unresolved.
+
+## Revision 04 — drawing-room window
+
+The drawing-room sliding door is replaced on the same east-side wall with a 4 ft (1.2192 m) wide × 5 ft (1.524 m) high window. Its nearest edge is 3 ft (0.9144 m) toward the rear from the pooja room’s outer rear wall. The 2 ft (0.6096 m) sill is measured above the indoor finished floor, as stated during this revision. The window occupies local z=7.4542 to 8.6734 m.
+
+**Window / pillar conflict:** the traced P08 column occupies z=7.397 to 7.847 m on that wall and intersects the requested window edge by about 393 mm. The column has been retained and the requested opening depicted for review. This does not establish an unobstructed 4 ft opening; location or dimensions must be reconciled against structural drawings. The guest doorway / P05 conflict below is also unresolved.
+
+## Revision 03 — drawing room, pooja room and pillars
+
+The drawing room’s two existing internal partitions are removed. The north-east/front-left pooja room has a clear 1.2192 × 1.2192 m (4 × 4 ft) interior. An 80 mm front lining clears the front pillar projection. Its 750 mm doorway opens toward the open drawing/living area. Furniture has been moved clear of this enclosure.
+
+Twelve pillar symbols were traced in each occupied floor plan, plus the separate ground-floor portico pillar. Their positions and 230 × 450 mm indicative sections follow the displayed symbol proportions; no structural column schedule was supplied. P01–P13 are model identifiers, not original drawing labels. The terrace has projection markers only. Pillars remain visible after drawing-room walls are removed.
+
+**Doorway conflict:** pillar P05 overlaps the relocated guest-bedroom entrance. This is left visible for review; the doorway has not been moved again.
+
+The sliding-door replacement was subsequently applied in Revision 04 above.
+
+## Revision 02 — ground floor
+
+Guest toilet and powder room removed. The guest bedroom is now rear-right, dining occupies the former living area, and living occupies the former guest bedroom / toilet area. The kitchen stays rear-left and opens directly into dining. The drawing room stays at the front-left.
+
+The new guest room is 4.550 × 3.495 m, and the kitchen is 2.875 × 3.495 m. Their dividing wall is positioned to provide a 900 mm guest door beside the shortened stair start. These two widths are new layout choices, not dimensions from the original drawing.
+
+Only the first three ground-floor stair treads are removed. The remaining six lower treads keep their plan positions and are renumbered from ground level. Three fan-shaped winders replace the flat landing, using the former powder-room area. Nine return rises remain in position. All 18 risers remain 175 mm: 6 × 175 + 3 × 175 + 9 × 175 = 3150 mm. The new first tread starts 840 mm farther along the original flight (three existing 280 mm treads), rather than shifting the whole staircase.
+
+The upper-storey floor layouts and staircase geometry are unchanged. Winders are a spatial design proposal: walk-line going, narrow-end widths, headroom, handrails, and support must be resolved before construction. Earlier notes below describe the original reconstruction basis.
+
+## What is dimensioned from the drawings
+
+Source: https://autode.sk/4yC0bW4 — “LS - NORTH FACING VILLA 1 to 5 -12.06.2024.dwg”, Villa 002 architectural plans and Villa 001 site plan.
+
+- Villa 002 main footprint: 7.825 × 11.137 m, unchanged.
+- Villa 001 plot: rear 13.142 m, right 21.075 m, front 16.116 m, left 23.286 m.
+- Front-left building setback: 6.892 m, unchanged. The front is oblique, so this is not a constant setback across the facade.
+- Ground floor: +0.600 m above road; first +3.750 m; second +6.900 m; terrace +10.050 m.
+- Floor-to-floor: 3.150 m. Terrace parapet: 0.600 m. Balcony guards: 0.900 m.
+- The principal room sizes are entered from the visible metric labels and included in the JSON model data and floor views.
+
+The irregular plot was reconstructed from its four side lengths and the rear slope implied by the site setbacks. Its calculated front-left setback is 6.892018 m. All four model edge lengths match the dimension labels numerically. The original front orientation is retained; +Z in the model points toward the entrance / north elevation.
+
+## Interpretation limits
+
+This is a dimension-led visual reconstruction from the shared viewer, not an extraction of the native DWG geometry. Main dimensions and levels are verified; detailed wall junctions, opening positions, balcony/frame projections, stair treads, and some exterior detailing are interpreted. The side window bays are schematic where the visible plan and schedule could not be reconciled. The roof has an indicative open stairwell guard; a detailed roof access design is not established.
+
+The lift object represents the labelled lift-space reservation, not a specified installed lift. Furniture, neutral finishes, gate, compound walls, and driveway surfacing are illustrative. The original area's written floor-area totals have not been independently reproduced by an area takeoff. This model is for visual review, not construction or fabrication.
+
+For a more exact second revision, use the original DWG/DXF or high-resolution dimensioned PDF, particularly to resolve window placement and balcony geometry.
+
+## Files
+
+- `villa-002-viewer.html`: offline interactive viewer with embedded model and GLB download.
+- `villa-002-on-villa-001.glb`: editable standard 3D exchange file, in metres, Y-up.
+- `villa-002-model.json`: parametric geometry, room sizes, source notes, and material definitions.
+- `../build_model.py`: reproducible geometry and GLB generation source.
+- `../viewer-template.html`: editable viewer source.
+
+Validation: four plot edge lengths, retained front-left setback, finite positive mesh dimensions, GLB header/buffer structure, and browser inspection of exterior and floor controls.

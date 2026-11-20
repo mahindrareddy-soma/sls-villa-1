@@ -1,0 +1,34 @@
+Category,Description,Graphic objects,Specification,Ready to order
+columns,Lift SHS columns,13,SHS 150 × 150 × 6 mm — owner-selected candidate; engineering pending,No
+rings,Lift ring / side beams,19,RHS 200 × 150 × 6 mm (200 vertical) — candidate; engineering pending,No
+braces,Lift bracing,16,SHS 60 × 60 × 4 mm — owner-selected candidate; engineering pending,No
+arms,Balcony arms / landing outriggers,12,Section and wall thickness TBD; 100 × 150 mm visual envelope,No
+rails,Grating edge / threshold rails,33,Section and wall thickness TBD; 80 × 100 mm visual envelope,No
+b1,First-floor B1 support beam,1,RHS 200 × 150 × 6 mm (200 vertical) — B1 candidate; engineering pending,No
+posts,Canopy-post bearing reservations,2,Actual centres / count / section / footing TBD; guides only,No
+grating,Galvanized open steel grating,253,Bar section / aperture / panel cuts TBD; 40 mm visual depth,No
+transition,Flush transition covers,7,Width / thickness / bearing / movement gap TBD,No
+baseplate,Lift base plates,3,300 × 300 × 20 mm — inherited visual example; design TBD,No
+plate16,Lift end / splice / gusset plates,20,16 mm visual example; shape / thickness / steel grade TBD,No
+rccplate,Steel-to-RCC bearing / seat plates,18,Plate / stiffener / grout / anchors TBD,No
+bolt,Structural bolt graphics,128,M20 visual examples; actual sizes / count / grade TBD,No
+nut,Nut graphics,64,Match engineered bolt diameter / grade; M20 graphic only,No
+washer,Washer graphics,64,Match engineered bolt / nut assembly; graphic only,No
+anchor,Concrete anchor markers,46,System / diameter / count / embedment / edge distances TBD,No
+welding,Weld-location markers,24,Welds / consumables / procedure / inspection TBD,No
+guards,Walkway guards / rails,334,Post / rail / infill / fixings / finish TBD,No
+enclosure,Nonstructural cement-board cladding,28,Exterior finished fiber-cement/cement board on secondary steel frame; thickness/fire/weather assembly TBD; NO lift loads,No
+liftpackage,Lift doors / equipment package,24,1780 × 1500 mm clear; doors 800 × 2100 mm; supplier GA pending,No
+newrcc,New RCC pit / plinth base,13,Pit 1350 mm below landing; concrete / reinforcement / foundation TBD,No
+groundbase,Ground frame RCC bearings,0,Bearing / base extents / rebar / pit-footing interface TBD,No
+brick,Lower red-brick wall reference,3,Nonstructural location graphic only; wall thickness/openings/ties TBD,No
+cladframe,Secondary cladding frame,156,Non-lift-load secondary framing; sections/fixings/spacing and wind design TBD,No
+liftsupport,Lift-only top / guide support beam,1,Dedicated horizontal beam on S2/S3; lift vendor reactions/section/connections TBD; NO roof/cladding bearing,No
+roofsteel,Independent secondary RHS roof frame,15,Column-mounted brackets/posts and sloping RHS roof framing; roof dead/wind/uplift only; NOT lift support,No
+roofpuf,Sloping PUF sandwich roof panels,3,60 mm visual panel envelope; thickness/core/fire rating/spans/fixings and minimum slope require panel supplier,No
+weather,Flashing / drips / sealing / drainage,9,Weathering graphics; proprietary flashing/seals/gutter/downpipe/outlet design TBD,No
+guidesupport,Guide-rail bracket steel provisions,8,Steel-only bracket support reservations on main steel beams; actual rail locations/spacing/reactions from lift supplier,No
+doorsupport,Landing-door structural steel provisions,20,Separate jamb/header steel substrate fixed to primary floor steel; supplier tolerances/reactions/sections/connection design TBD,No
+hoisting,Top / hoisting anchorage provisions,2,"Dedicated top beam anchorage reservations; vendor lifting loads, lifting scheme and rated attachment design TBD",No
+waterproof,Waterproof walking covers / finish,11,Continuous supported substrate plus trafficable waterproof/slip-resistant finish; all thicknesses/falls/joints/load/threshold checks TBD,No
+drainage,Shared NE rainwater riser / floor drains,36,"Roof and ground/first/second/terrace branches to shared NE downpipe; diameters, falls, outlets, overflow/hydraulics/fixings TBD",No

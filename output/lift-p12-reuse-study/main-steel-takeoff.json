@@ -1,0 +1,200 @@
+{
+  "status": "Candidate main-steel subtotal only; dedicated vendor top beam and all added roof/cladding/guide/door/hoisting support steel excluded pending sizing.",
+  "densityKgM3": 7850,
+  "unitMassMethod": "Sharp-corner nominal hollow-section area \u00d7 density; supplier rounded-corner kg/m may differ. Coating and tolerances not included.",
+  "lengthMethod": "Modeled member centreline / vertical length; no fabrication end-cut / splice adjustment or stock optimization",
+  "excludes": [
+    "nuts",
+    "bolts",
+    "washers",
+    "anchors",
+    "plates",
+    "weld metal",
+    "coatings",
+    "cutting waste",
+    "unselected support sections",
+    "grating",
+    "guards",
+    "canopy-post guides",
+    "existing RCC"
+  ],
+  "rows": [
+    {
+      "id": "columns",
+      "sectionMM": [
+        150,
+        150,
+        6
+      ],
+      "profile": "SHS",
+      "modelPieces": 13,
+      "netCentrelineLengthM": 46.61800000000001,
+      "approxKgPerM": 27.129599999999996,
+      "approxNetMassKg": 1264.7276928,
+      "fulfills": "Terrace S1, S2/S3, S4 only up to terrace and P12 upper extension",
+      "breakdown": [
+        {
+          "category": "columns",
+          "modeledPieces": 13,
+          "lengthM": 46.61800000000001,
+          "netMassKg": 1264.7276928
+        }
+      ]
+    },
+    {
+      "id": "beams",
+      "sectionMM": [
+        200,
+        150,
+        6
+      ],
+      "profile": "RHS",
+      "modelPieces": 20,
+      "netCentrelineLengthM": 39.18500000000002,
+      "approxKgPerM": 31.839599999999997,
+      "approxNetMassKg": 1247.6347260000002,
+      "fulfills": "Remaining candidate ring/side members, four east landing ring extensions, top south tie and B1; dedicated vendor top beam excluded/TBD",
+      "breakdown": [
+        {
+          "category": "rings",
+          "modeledPieces": 19,
+          "lengthM": 35.08000000000001,
+          "netMassKg": 1116.9331680000003
+        },
+        {
+          "category": "b1",
+          "modeledPieces": 1,
+          "lengthM": 4.105,
+          "netMassKg": 130.701558
+        }
+      ]
+    },
+    {
+      "id": "braces",
+      "sectionMM": [
+        60,
+        60,
+        4
+      ],
+      "profile": "SHS",
+      "modelPieces": 16,
+      "netCentrelineLengthM": 55.63889503869924,
+      "approxKgPerM": 7.0336,
+      "approxNetMassKg": 391.34173214419496,
+      "fulfills": "North and west X bracing across all four storeys",
+      "breakdown": [
+        {
+          "category": "braces",
+          "modeledPieces": 16,
+          "lengthM": 55.63889503869924,
+          "netMassKg": 391.34173214419496
+        }
+      ]
+    }
+  ],
+  "knownSectionsSubtotalKg": 2903.704150944195,
+  "pendingMainItems": [
+    {
+      "category": "arms",
+      "section": "TBD / not selected",
+      "weightKg": null,
+      "reason": "Illustrative envelopes / bar patterns cannot be used as selected steel specification",
+      "netLineLengthM": 22.040000000000006,
+      "quantityStatus": "Model guide post count and grating bar graphics are not order quantities"
+    },
+    {
+      "category": "rails",
+      "section": "TBD / not selected",
+      "weightKg": null,
+      "reason": "Illustrative envelopes / bar patterns cannot be used as selected steel specification",
+      "netLineLengthM": 31.751087872817898,
+      "quantityStatus": "Model guide post count and grating bar graphics are not order quantities"
+    },
+    {
+      "category": "posts",
+      "section": "TBD / not selected",
+      "weightKg": null,
+      "reason": "Illustrative envelopes / bar patterns cannot be used as selected steel specification",
+      "netLineLengthM": null,
+      "quantityStatus": "Model guide post count and grating bar graphics are not order quantities"
+    },
+    {
+      "category": "grating",
+      "section": "TBD / not selected",
+      "weightKg": null,
+      "reason": "Illustrative envelopes / bar patterns cannot be used as selected steel specification",
+      "netLineLengthM": null,
+      "quantityStatus": "Model guide post count and grating bar graphics are not order quantities"
+    },
+    {
+      "category": "guards",
+      "section": "TBD / not selected",
+      "weightKg": null,
+      "reason": "Illustrative envelopes / bar patterns cannot be used as selected steel specification",
+      "netLineLengthM": null,
+      "quantityStatus": "Model guide post count and grating bar graphics are not order quantities"
+    },
+    {
+      "category": "cladframe",
+      "section": "TBD / vendor-engineer design",
+      "weightKg": null,
+      "reason": "Non-lift-load secondary framing; sections/fixings/spacing and wind design TBD"
+    },
+    {
+      "category": "liftsupport",
+      "section": "TBD / vendor-engineer design",
+      "weightKg": null,
+      "reason": "Dedicated horizontal beam on S2/S3; lift vendor reactions/section/connections TBD; NO roof/cladding bearing"
+    },
+    {
+      "category": "roofsteel",
+      "section": "TBD / vendor-engineer design",
+      "weightKg": null,
+      "reason": "Column-mounted brackets/posts and sloping RHS roof framing; roof dead/wind/uplift only; NOT lift support"
+    },
+    {
+      "category": "roofpuf",
+      "section": "TBD / vendor-engineer design",
+      "weightKg": null,
+      "reason": "60 mm visual panel envelope; thickness/core/fire rating/spans/fixings and minimum slope require panel supplier"
+    },
+    {
+      "category": "weather",
+      "section": "TBD / vendor-engineer design",
+      "weightKg": null,
+      "reason": "Weathering graphics; proprietary flashing/seals/gutter/downpipe/outlet design TBD"
+    },
+    {
+      "category": "guidesupport",
+      "section": "TBD / vendor-engineer design",
+      "weightKg": null,
+      "reason": "Steel-only bracket support reservations on main steel beams; actual rail locations/spacing/reactions from lift supplier"
+    },
+    {
+      "category": "doorsupport",
+      "section": "TBD / vendor-engineer design",
+      "weightKg": null,
+      "reason": "Separate jamb/header steel substrate fixed to primary floor steel; supplier tolerances/reactions/sections/connection design TBD"
+    },
+    {
+      "category": "hoisting",
+      "section": "TBD / vendor-engineer design",
+      "weightKg": null,
+      "reason": "Dedicated top beam anchorage reservations; vendor lifting loads, lifting scheme and rated attachment design TBD"
+    },
+    {
+      "category": "waterproof",
+      "section": "TBD",
+      "weightKg": null,
+      "reason": "Added system not included in existing candidate steel subtotal"
+    },
+    {
+      "category": "drainage",
+      "section": "TBD",
+      "weightKg": null,
+      "reason": "Added system not included in existing candidate steel subtotal"
+    }
+  ],
+  "completeAssemblyWeightAvailable": false,
+  "Vastu": "Same axes, finished levels and approved location; no new directional exception identified."
+}

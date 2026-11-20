@@ -1,0 +1,234 @@
+id,member_a,member_b,type,quantity,detail
+L01-J1,L01-A,L01-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L01-J2,L01-A,L01-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L01-J3,L01-B,L01-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L01-J4,L01-B,L01-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L01-J5,L01-M1,L01-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L01-J6,L01-M1,L01-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L01-J7,L01-M2,L01-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L01-J8,L01-M2,L01-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L01-J9,L01-P,L01-M1,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+L01-J10,L01-P,L01-M2,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+L01-J11,L01-P,S01,pipe-to-stringer,1,Sloped bottom 29.726°; level top. Weld detail pending.
+L02-J1,L02-A,L02-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L02-J2,L02-A,L02-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L02-J3,L02-B,L02-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L02-J4,L02-B,L02-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L02-J5,L02-M1,L02-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L02-J6,L02-M1,L02-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L02-J7,L02-M2,L02-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L02-J8,L02-M2,L02-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L02-J9,L02-P,L02-M1,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+L02-J10,L02-P,L02-M2,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+L02-J11,L02-P,S01,pipe-to-stringer,1,Sloped bottom 29.726°; level top. Weld detail pending.
+L03-J1,L03-A,L03-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L03-J2,L03-A,L03-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L03-J3,L03-B,L03-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L03-J4,L03-B,L03-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L03-J5,L03-M1,L03-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L03-J6,L03-M1,L03-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L03-J7,L03-M2,L03-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L03-J8,L03-M2,L03-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L03-J9,L03-P,L03-M1,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+L03-J10,L03-P,L03-M2,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+L03-J11,L03-P,S01,pipe-to-stringer,1,Sloped bottom 29.726°; level top. Weld detail pending.
+L04-J1,L04-A,L04-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L04-J2,L04-A,L04-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L04-J3,L04-B,L04-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L04-J4,L04-B,L04-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L04-J5,L04-M1,L04-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L04-J6,L04-M1,L04-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L04-J7,L04-M2,L04-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L04-J8,L04-M2,L04-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L04-J9,L04-P,L04-M1,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+L04-J10,L04-P,L04-M2,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+L04-J11,L04-P,S01,pipe-to-stringer,1,Sloped bottom 29.726°; level top. Weld detail pending.
+L05-J1,L05-A,L05-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L05-J2,L05-A,L05-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L05-J3,L05-B,L05-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L05-J4,L05-B,L05-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L05-J5,L05-M1,L05-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L05-J6,L05-M1,L05-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L05-J7,L05-M2,L05-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L05-J8,L05-M2,L05-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L05-J9,L05-P,L05-M1,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+L05-J10,L05-P,L05-M2,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+L05-J11,L05-P,S01,pipe-to-stringer,1,Sloped bottom 29.726°; level top. Weld detail pending.
+L06-J1,L06-A,L06-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L06-J2,L06-A,L06-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L06-J3,L06-B,L06-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L06-J4,L06-B,L06-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L06-J5,L06-M1,L06-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L06-J6,L06-M1,L06-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L06-J7,L06-M2,L06-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L06-J8,L06-M2,L06-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+L06-J9,L06-P,L06-M1,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+L06-J10,L06-P,L06-M2,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+L06-J11,L06-P,S01,pipe-to-stringer,1,Sloped bottom 29.726°; level top. Weld detail pending.
+U01-J1,U01-A,U01-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U01-J2,U01-A,U01-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U01-J3,U01-B,U01-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U01-J4,U01-B,U01-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U01-J5,U01-M1,U01-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U01-J6,U01-M1,U01-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U01-J7,U01-M2,U01-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U01-J8,U01-M2,U01-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U01-J9,U01-P,U01-M1,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+U01-J10,U01-P,U01-M2,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+U01-J11,U01-P,S07,pipe-to-stringer,1,Sloped bottom 31.029°; level top. Weld detail pending.
+U02-J1,U02-A,U02-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U02-J2,U02-A,U02-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U02-J3,U02-B,U02-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U02-J4,U02-B,U02-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U02-J5,U02-M1,U02-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U02-J6,U02-M1,U02-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U02-J7,U02-M2,U02-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U02-J8,U02-M2,U02-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U02-J9,U02-P,U02-M1,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+U02-J10,U02-P,U02-M2,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+U02-J11,U02-P,S07,pipe-to-stringer,1,Sloped bottom 31.029°; level top. Weld detail pending.
+U03-J1,U03-A,U03-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U03-J2,U03-A,U03-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U03-J3,U03-B,U03-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U03-J4,U03-B,U03-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U03-J5,U03-M1,U03-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U03-J6,U03-M1,U03-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U03-J7,U03-M2,U03-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U03-J8,U03-M2,U03-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U03-J9,U03-P,U03-M1,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+U03-J10,U03-P,U03-M2,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+U03-J11,U03-P,S07,pipe-to-stringer,1,Sloped bottom 31.029°; level top. Weld detail pending.
+U04-J1,U04-A,U04-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U04-J2,U04-A,U04-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U04-J3,U04-B,U04-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U04-J4,U04-B,U04-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U04-J5,U04-M1,U04-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U04-J6,U04-M1,U04-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U04-J7,U04-M2,U04-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U04-J8,U04-M2,U04-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U04-J9,U04-P,U04-M1,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+U04-J10,U04-P,U04-M2,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+U04-J11,U04-P,S07,pipe-to-stringer,1,Sloped bottom 31.029°; level top. Weld detail pending.
+U05-J1,U05-A,U05-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U05-J2,U05-A,U05-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U05-J3,U05-B,U05-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U05-J4,U05-B,U05-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U05-J5,U05-M1,U05-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U05-J6,U05-M1,U05-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U05-J7,U05-M2,U05-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U05-J8,U05-M2,U05-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U05-J9,U05-P,U05-M1,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+U05-J10,U05-P,U05-M2,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+U05-J11,U05-P,S07,pipe-to-stringer,1,Sloped bottom 31.029°; level top. Weld detail pending.
+U06-J1,U06-A,U06-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U06-J2,U06-A,U06-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U06-J3,U06-B,U06-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U06-J4,U06-B,U06-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U06-J5,U06-M1,U06-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U06-J6,U06-M1,U06-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U06-J7,U06-M2,U06-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U06-J8,U06-M2,U06-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U06-J9,U06-P,U06-M1,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+U06-J10,U06-P,U06-M2,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+U06-J11,U06-P,S07,pipe-to-stringer,1,Sloped bottom 31.029°; level top. Weld detail pending.
+U07-J1,U07-A,U07-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U07-J2,U07-A,U07-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U07-J3,U07-B,U07-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U07-J4,U07-B,U07-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U07-J5,U07-M1,U07-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U07-J6,U07-M1,U07-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U07-J7,U07-M2,U07-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U07-J8,U07-M2,U07-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U07-J9,U07-P,U07-M1,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+U07-J10,U07-P,U07-M2,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+U07-J11,U07-P,S07,pipe-to-stringer,1,Sloped bottom 31.029°; level top. Weld detail pending.
+U08-J1,U08-A,U08-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U08-J2,U08-A,U08-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U08-J3,U08-B,U08-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U08-J4,U08-B,U08-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U08-J5,U08-M1,U08-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U08-J6,U08-M1,U08-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U08-J7,U08-M2,U08-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U08-J8,U08-M2,U08-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U08-J9,U08-P,U08-M1,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+U08-J10,U08-P,U08-M2,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+U08-J11,U08-P,S07,pipe-to-stringer,1,Sloped bottom 31.029°; level top. Weld detail pending.
+U09-J1,U09-A,U09-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U09-J2,U09-A,U09-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U09-J3,U09-B,U09-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U09-J4,U09-B,U09-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U09-J5,U09-M1,U09-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U09-J6,U09-M1,U09-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U09-J7,U09-M2,U09-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U09-J8,U09-M2,U09-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U09-J9,U09-P,U09-M1,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+U09-J10,U09-P,U09-M2,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+U09-J11,U09-P,S07,pipe-to-stringer,1,Sloped bottom 31.029°; level top. Weld detail pending.
+U10-J1,U10-A,U10-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U10-J2,U10-A,U10-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U10-J3,U10-B,U10-C,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U10-J4,U10-B,U10-D,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U10-J5,U10-M1,U10-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U10-J6,U10-M1,U10-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U10-J7,U10-M2,U10-A,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U10-J8,U10-M2,U10-B,frame joint,1,Perimeter corner: mitred; middle rail: end to side. Weld size/preparation pending.
+U10-J9,U10-P,U10-M1,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+U10-J10,U10-P,U10-M2,support-to-frame,1,Two middle rails intersect pipe top; final fastening/weld detail pending.
+U10-J11,U10-P,S07,pipe-to-stringer,1,Sloped bottom 31.029°; level top. Weld detail pending.
+LA-J1,LA-A,LA-C,frame corner,1,Mitred corner; weld detail pending.
+LA-J2,LA-A,LA-D,frame corner,1,Mitred corner; weld detail pending.
+LA-J3,LA-B,LA-C,frame corner,1,Mitred corner; weld detail pending.
+LA-J4,LA-B,LA-D,frame corner,1,Mitred corner; weld detail pending.
+LA-M1-C,LA-M1,LA-C,middle rail end,1,834.4 mm rail meets inside face of perimeter; weld detail pending.
+LA-M1-D,LA-M1,LA-D,middle rail end,1,834.4 mm rail meets inside face of perimeter; weld detail pending.
+LA-M2-C,LA-M2,LA-C,middle rail end,1,834.4 mm rail meets inside face of perimeter; weld detail pending.
+LA-M2-D,LA-M2,LA-D,middle rail end,1,834.4 mm rail meets inside face of perimeter; weld detail pending.
+LA-M3-C,LA-M3,LA-C,middle rail end,1,834.4 mm rail meets inside face of perimeter; weld detail pending.
+LA-M3-D,LA-M3,LA-D,middle rail end,1,834.4 mm rail meets inside face of perimeter; weld detail pending.
+LA-M4-C,LA-M4,LA-C,middle rail end,1,834.4 mm rail meets inside face of perimeter; weld detail pending.
+LA-M4-D,LA-M4,LA-D,middle rail end,1,834.4 mm rail meets inside face of perimeter; weld detail pending.
+LA-M5-C,LA-M5,LA-C,middle rail end,1,834.4 mm rail meets inside face of perimeter; weld detail pending.
+LA-M5-D,LA-M5,LA-D,middle rail end,1,834.4 mm rail meets inside face of perimeter; weld detail pending.
+LA-M6-C,LA-M6,LA-C,middle rail end,1,834.4 mm rail meets inside face of perimeter; weld detail pending.
+LA-M6-D,LA-M6,LA-D,middle rail end,1,834.4 mm rail meets inside face of perimeter; weld detail pending.
+S10-BOTTOM,S10,S02,standoff bearing joint,1,Support footprint: see section in member row; connection pending.
+S10-TOP,S10,LA-C,standoff-to-frame,1,20 ×40 frame bears at support head; interface/fastening design pending.
+S11-BOTTOM,S11,S08,standoff bearing joint,1,Support footprint: see section in member row; connection pending.
+S11-TOP,S11,LA-C,standoff-to-frame,1,20 ×40 frame bears at support head; interface/fastening design pending.
+S12-BOTTOM,S12,S02,standoff bearing joint,1,Support footprint: see section in member row; connection pending.
+S12-TOP,S12,LA-D,standoff-to-frame,1,20 ×40 frame bears at support head; interface/fastening design pending.
+S13-BOTTOM,S13,S08,standoff bearing joint,1,Support footprint: see section in member row; connection pending.
+S13-TOP,S13,LA-D,standoff-to-frame,1,20 ×40 frame bears at support head; interface/fastening design pending.
+CJ01,S01,S02,shared mitre,1,SHS125 ×125 ×6 member ends; mitre and weld reinforcement pending.
+CJ02,S07,S08,shared mitre,1,SHS125 ×125 ×6 member ends; mitre and weld reinforcement pending.
+CJ03,S02,S04,90 degree branch,1,SHS125 ×125 ×6 member ends; mitre and weld reinforcement pending.
+CJ04,S08,S09,upper branch/link,1,SHS125 ×125 ×6 member ends; mitre and weld reinforcement pending.
+CJ05,S09,S04,link/beam,1,SHS125 ×125 ×6 member ends; mitre and weld reinforcement pending.
+CJ06,S04,S03,local return mitre; design pending,1,SHS125 ×125 ×6 member ends; mitre and weld reinforcement pending.
+POST1-HEAD,S05,S01,post head,1,"Sloped for C1, level for CP; weld/bearing pending."
+POST1-BASE,S05,AP01,post base,1,Post-to-plate weld pending; anchor items listed separately.
+POST2-HEAD,S06,S04,post head,1,"Sloped for C1, level for CP; weld/bearing pending."
+POST2-BASE,S06,AP02,post base,1,Post-to-plate weld pending; anchor items listed separately.
+AP01-J1,AP01,AP01-B1,bolted anchorage,1,Plate to concrete; anchor type/embedment/edge distances pending.
+AP01-J2,AP01,AP01-B2,bolted anchorage,1,Plate to concrete; anchor type/embedment/edge distances pending.
+AP01-J3,AP01,AP01-B3,bolted anchorage,1,Plate to concrete; anchor type/embedment/edge distances pending.
+AP01-J4,AP01,AP01-B4,bolted anchorage,1,Plate to concrete; anchor type/embedment/edge distances pending.
+AP02-J1,AP02,AP02-B1,bolted anchorage,1,Plate to concrete; anchor type/embedment/edge distances pending.
+AP02-J2,AP02,AP02-B2,bolted anchorage,1,Plate to concrete; anchor type/embedment/edge distances pending.
+AP02-J3,AP02,AP02-B3,bolted anchorage,1,Plate to concrete; anchor type/embedment/edge distances pending.
+AP02-J4,AP02,AP02-B4,bolted anchorage,1,Plate to concrete; anchor type/embedment/edge distances pending.
+AP03-J1,AP03,AP03-B1,bolted anchorage,1,Plate to concrete; anchor type/embedment/edge distances pending.
+AP03-J2,AP03,AP03-B2,bolted anchorage,1,Plate to concrete; anchor type/embedment/edge distances pending.
+AP03-J3,AP03,AP03-B3,bolted anchorage,1,Plate to concrete; anchor type/embedment/edge distances pending.
+AP03-J4,AP03,AP03-B4,bolted anchorage,1,Plate to concrete; anchor type/embedment/edge distances pending.
+AP03-WELD,S03,AP03,member-to-anchor-plate,1,"Eccentricity, weld and bearing detail pending."
+AP04-J1,AP04,AP04-B1,bolted anchorage,1,Plate to concrete; anchor type/embedment/edge distances pending.
+AP04-J2,AP04,AP04-B2,bolted anchorage,1,Plate to concrete; anchor type/embedment/edge distances pending.
+AP04-J3,AP04,AP04-B3,bolted anchorage,1,Plate to concrete; anchor type/embedment/edge distances pending.
+AP04-J4,AP04,AP04-B4,bolted anchorage,1,Plate to concrete; anchor type/embedment/edge distances pending.
+AP04-WELD,S04,AP04,member-to-anchor-plate,1,"Eccentricity, weld and bearing detail pending."
+AP05-J1,AP05,AP05-B1,bolted anchorage,1,Plate to concrete; anchor type/embedment/edge distances pending.
+AP05-J2,AP05,AP05-B2,bolted anchorage,1,Plate to concrete; anchor type/embedment/edge distances pending.
+AP05-J3,AP05,AP05-B3,bolted anchorage,1,Plate to concrete; anchor type/embedment/edge distances pending.
+AP05-J4,AP05,AP05-B4,bolted anchorage,1,Plate to concrete; anchor type/embedment/edge distances pending.
+AP05-WELD,S07,AP05,member-to-anchor-plate,1,"Eccentricity, weld and bearing detail pending."

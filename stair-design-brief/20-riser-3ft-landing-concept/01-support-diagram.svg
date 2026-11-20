@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+<rect x="0" y="0" width="1600" height="1200" fill="#f4f7fa" stroke="#ced8df" stroke-dasharray=""/>
+<text x="45" y="56.0" font-family="Arial,sans-serif" font-size="32" fill="#193047" font-weight="bold">20-RISER STAIR / ONE STEP BETWEEN LANDINGS</text>
+<text x="45" y="91.0" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">3270 mm rise • 163.5 mm equal risers • 280 mm treads • two MS posts and two anchoring zones</text>
+<text x="45" y="1170.0" font-family="Arial,sans-serif" font-size="16" fill="#193047" font-weight="normal">MOKILA, HYDERABAD  •  13 SEP 2026  |  Concept only — member sizes, connections and geometry require engineering.</text>
+<rect x="35" y="120" width="1000" height="865" fill="#fff" stroke="#ced8df" stroke-dasharray=""/>
+<rect x="1055" y="120" width="510" height="865" fill="#fff" stroke="#ced8df" stroke-dasharray=""/>
+<line x1="718.2" y1="862.74" x2="456.00000000000006" y2="760.14" stroke="#baa990" stroke-width="24" stroke-dasharray=""/>
+<line x1="670.3" y1="758.14" x2="210.396" y2="830.0" stroke="#baa990" stroke-width="24" stroke-dasharray=""/>
+<polygon points="561.4,869.0 419.0,891.25 419.0,615.25 561.4,593.0" fill="#e2e7ec" stroke="#53697a" stroke-width="1"/>
+<polygon points="875.0,800.38 830.2,807.38 715.2,762.38 760.0,755.38" fill="#b9cad5" stroke="#53697a" stroke-width="1"/>
+<polygon points="830.2,787.76 785.4,794.76 670.4,749.76 715.2,742.76" fill="#b9cad5" stroke="#53697a" stroke-width="1"/>
+<polygon points="785.4,775.14 740.6,782.14 625.6,737.14 670.4,730.14" fill="#b9cad5" stroke="#53697a" stroke-width="1"/>
+<polygon points="740.6,762.52 695.8,769.52 580.8,724.52 625.6,717.52" fill="#b9cad5" stroke="#53697a" stroke-width="1"/>
+<polygon points="695.8,749.9 651.0,756.9 536.0,711.9 580.8,704.9" fill="#b9cad5" stroke="#53697a" stroke-width="1"/>
+<polygon points="651.0,737.28 606.2,744.28 491.20000000000005,699.28 536.0,692.28" fill="#b9cad5" stroke="#53697a" stroke-width="1"/>
+<polygon points="606.2,724.66 561.4,731.66 446.4,686.66 491.20000000000005,679.66" fill="#b9cad5" stroke="#53697a" stroke-width="1"/>
+<polygon points="561.4,712.04 415.096,734.9 300.096,689.9 446.4,667.04" fill="#87bdcd" stroke="#53697a" stroke-width="1"/>
+<polygon points="446.4,647.4200000000001 300.096,670.28 267.89599999999996,657.6800000000001 414.19999999999993,634.8199999999999" fill="#d9edf1" stroke="#53697a" stroke-width="1"/>
+<polygon points="414.19999999999993,615.2 267.89599999999996,638.06 152.89600000000002,593.06 299.2,570.2" fill="#87bdcd" stroke="#53697a" stroke-width="1"/>
+<polygon points="459.0,588.5799999999999 414.19999999999993,595.5799999999999 299.2,550.5799999999999 344.00000000000006,543.5799999999999" fill="#b9cad5" stroke="#53697a" stroke-width="1"/>
+<polygon points="503.79999999999995,561.96 459.0,568.96 344.00000000000006,523.96 388.8,516.96" fill="#b9cad5" stroke="#53697a" stroke-width="1"/>
+<polygon points="548.5999999999999,535.3399999999999 503.79999999999995,542.3399999999999 388.8,497.34 433.59999999999997,490.34" fill="#b9cad5" stroke="#53697a" stroke-width="1"/>
+<polygon points="593.4,508.71999999999997 548.5999999999999,515.72 433.59999999999997,470.71999999999997 478.40000000000003,463.71999999999997" fill="#b9cad5" stroke="#53697a" stroke-width="1"/>
+<polygon points="638.1999999999999,482.09999999999997 593.4,489.09999999999997 478.40000000000003,444.09999999999997 523.2,437.09999999999997" fill="#b9cad5" stroke="#53697a" stroke-width="1"/>
+<polygon points="683.0,455.47999999999996 638.1999999999999,462.47999999999996 523.2,417.47999999999996 568.0,410.47999999999996" fill="#b9cad5" stroke="#53697a" stroke-width="1"/>
+<polygon points="727.8,428.86 683.0,435.86 568.0,390.86 612.8,383.86" fill="#b9cad5" stroke="#53697a" stroke-width="1"/>
+<polygon points="772.5999999999999,402.24 727.8,409.24 612.8,364.24 657.5999999999999,357.24" fill="#b9cad5" stroke="#53697a" stroke-width="1"/>
+<polygon points="817.4,375.62 772.5999999999999,382.62 657.5999999999999,337.62 702.4000000000001,330.62" fill="#b9cad5" stroke="#53697a" stroke-width="1"/>
+<polygon points="903.8,342.5 817.4,356.0 702.4000000000001,311.0 788.8,297.5" fill="#d5dde3" stroke="#53697a" stroke-width="1"/>
+<line x1="795.1" y1="795.78" x2="481.5" y2="707.44" stroke="#263e50" stroke-width="9" stroke-dasharray=""/>
+<line x1="481.5" y1="707.44" x2="430.74800000000005" y2="715.3699999999999" stroke="#263e50" stroke-width="9" stroke-dasharray=""/>
+<line x1="430.74800000000005" y1="715.3699999999999" x2="283.548" y2="618.53" stroke="#c97530" stroke-width="12" stroke-dasharray=""/>
+<line x1="283.548" y1="618.53" x2="759.9" y2="347.9" stroke="#263e50" stroke-width="9" stroke-dasharray=""/>
+<line x1="660.7" y1="840.288" x2="660.7" y2="757.92" stroke="#dc7138" stroke-width="17" stroke-dasharray=""/>
+<line x1="283.548" y1="818.6179999999999" x2="283.548" y2="618.53" stroke="#dc7138" stroke-width="17" stroke-dasharray=""/>
+<line x1="488.24800000000005" y1="737.8699999999999" x2="430.74800000000005" y2="715.3699999999999" stroke="#7d51aa" stroke-width="11" stroke-dasharray=""/>
+<line x1="760.0" y1="635.38" x2="446.4" y2="547.04" stroke="#7b909e" stroke-width="3" stroke-dasharray=""/>
+<line x1="446.4" y1="547.04" x2="414.19999999999993" y2="495.2" stroke="#7b909e" stroke-width="3" stroke-dasharray=""/>
+<line x1="414.19999999999993" y1="495.2" x2="817.4" y2="236.0" stroke="#7b909e" stroke-width="3" stroke-dasharray=""/>
+<line x1="760.0" y1="755.38" x2="760.0" y2="635.38" stroke="#7b909e" stroke-width="2" stroke-dasharray=""/>
+<line x1="446.4" y1="667.04" x2="446.4" y2="547.04" stroke="#7b909e" stroke-width="2" stroke-dasharray=""/>
+<line x1="414.19999999999993" y1="615.2" x2="414.19999999999993" y2="495.2" stroke="#7b909e" stroke-width="2" stroke-dasharray=""/>
+<line x1="817.4" y1="356.0" x2="817.4" y2="236.0" stroke="#7b909e" stroke-width="2" stroke-dasharray=""/>
+<text x="65" y="157.0" font-family="Arial,sans-serif" font-size="22" fill="#193047" font-weight="bold">01  SUPPORT AXONOMETRIC</text>
+<text x="65" y="190.0" font-family="Arial,sans-serif" font-size="17" fill="#193047" font-weight="normal">Landings: 914.4 E–W × 1000 N–S. Length fits; see width check.</text>
+<line x1="660.7" y1="768.0" x2="660" y2="980" stroke="#8c9aa5" stroke-width="1.5" stroke-dasharray=""/>
+<text x="660" y="971.0" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="bold">C1 • post at tread 4</text>
+<line x1="488.24800000000005" y1="757.55" x2="66" y2="850" stroke="#8c9aa5" stroke-width="1.5" stroke-dasharray=""/>
+<text x="66" y="841.0" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="bold">A1 • guest-wall anchoring</text>
+<line x1="283.548" y1="644.3299999999999" x2="70" y2="620" stroke="#8c9aa5" stroke-width="1.5" stroke-dasharray=""/>
+<text x="70" y="611.0" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="bold">C2 • second platform post</text>
+<line x1="759.9" y1="333.5" x2="540" y2="255" stroke="#8c9aa5" stroke-width="1.5" stroke-dasharray=""/>
+<text x="540" y="246.0" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="bold">A2 • first-floor RC beam</text>
+<text x="430" y="735.0" font-family="Arial,sans-serif" font-size="20" fill="#087f8c" font-weight="bold">L1 / rise 8</text>
+<text x="150" y="515.0" font-family="Arial,sans-serif" font-size="20" fill="#087f8c" font-weight="bold">L2 / rise 10</text>
+<text x="755" y="899.0" font-family="Arial,sans-serif" font-size="21" fill="#087f8c" font-weight="bold">START</text>
+<text x="713" y="927.0" font-family="Arial,sans-serif" font-size="17" fill="#193047" font-weight="normal">First tread clear</text>
+<text x="713" y="949.95" font-family="Arial,sans-serif" font-size="17" fill="#193047" font-weight="normal">of floor</text>
+<text x="65" y="1020.0" font-family="Arial,sans-serif" font-size="21" fill="#193047" font-weight="bold">READING THE PROPOSAL</text>
+<text x="65" y="1055.0" font-family="Arial,sans-serif" font-size="21" fill="#193047" font-weight="normal">7 lower treads → L1 → one tread → L2 → 9 upper treads → first floor.</text>
+<text x="65" y="1093.0" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">L1 +1308 mm • connecting tread +1471.5 mm • L2 +1635 mm • first-floor arrival +3270 mm</text>
+<text x="1080" y="162.0" font-family="Arial,sans-serif" font-size="23" fill="#193047" font-weight="bold">02  FOUR SUPPORT ZONES</text>
+<text x="1080" y="208.0" font-family="Arial,sans-serif" font-size="20" fill="#087f8c" font-weight="bold">C1  /  EAST PLINTH BEAM</text>
+<text x="1080" y="240.0" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">MS post below tread 4 (tread 3 optional).</text>
+<text x="1080" y="264.3" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">Lower spine cantilevers back to tread 1.</text>
+<text x="1080" y="288.6" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">Exact post axis follows the beam survey.</text>
+<text x="1080" y="359.0" font-family="Arial,sans-serif" font-size="20" fill="#087f8c" font-weight="bold">A1  /  GUEST-BEDROOM SIDE</text>
+<text x="1080" y="391.0" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">Anchor the first turning platform to a</text>
+<text x="1080" y="415.3" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">verified RC support / designed connection.</text>
+<text x="1080" y="439.6" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">Do not rely on the 100 mm masonry wall.</text>
+<text x="1080" y="510.0" font-family="Arial,sans-serif" font-size="20" fill="#087f8c" font-weight="bold">C2  /  NORTH PLINTH BEAM</text>
+<text x="1080" y="542.0" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">MS post beneath the second platform.</text>
+<text x="1080" y="566.3" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">Receives the rising turn beam and</text>
+<text x="1080" y="590.6" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">the start of the upper-flight spine.</text>
+<text x="1080" y="661.0" font-family="Arial,sans-serif" font-size="20" fill="#087f8c" font-weight="bold">A2  /  FIRST-FLOOR BEAM</text>
+<text x="1080" y="693.0" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">Upper spine anchored to verified RC beam.</text>
+<text x="1080" y="717.3" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">Connection location and arrival landing</text>
+<text x="1080" y="741.6" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">must be resolved with the slab opening.</text>
+<text x="1080" y="831.0" font-family="Arial,sans-serif" font-size="19" fill="#193047" font-weight="bold">BURIED RC BEAMS</text>
+<text x="1080" y="863.0" font-family="Arial,sans-serif" font-size="17" fill="#193047" font-weight="normal">225 wide × 609.6 deep (owner data)</text>
+<text x="1080" y="885.95" font-family="Arial,sans-serif" font-size="17" fill="#193047" font-weight="normal">Top −152.4 / bottom −762 below GF.</text>
+<text x="1080" y="908.9" font-family="Arial,sans-serif" font-size="17" fill="#193047" font-weight="normal">Tan paths show beam roles only;</text>
+<text x="1080" y="931.85" font-family="Arial,sans-serif" font-size="17" fill="#193047" font-weight="normal">their plan positions are not surveyed.</text>
+</svg>

@@ -1,0 +1,37 @@
+Generate one exceptionally readable portrait specification sheet image for a steel trader. Pure white background, black/dark navy typography, restrained blue headings, clean ruled tables. NO weight or cost columns, NO prices, NO weights anywhere. No pictures of stairs necessary. Exact text and generous spacing. Title "STAIRCASE — RAW STEEL SPECIFICATIONS". Subtitle "Q03 • Site cutting and fabrication • Base steel only".
+First heading "COMMON STOCK — required with either landing option".
+Table with exactly 4 columns "Ref" / "Steel section or plate blank (mm)" / "Supply quantity" / "Parts made from stock".
+Rows EXACT:
+"S1" | "RHS 250 × 150 × 8" | "2 lengths × 6 m" | "01 • Mono-stringers"
+"S2" | "SHS 150 × 150 × 8" | "1 length × 6 m" | "02 • Posts C1 and C2"
+"S4" | "RHS 80 × 40 × 4" | "11 lengths × 6 m" | "04R + 06R • 16 main tread frames + 1 turn frame"
+"S5" | "RHS 250 × 150 × 6" | "1 length × 6 m" | "08R • Tread and landing pedestals"
+"P1" | "12 mm plate • 1000 × 600" | "1 rectangular blank" | "09 • First-step tapered side webs"
+"P2" | "8 mm plate • 1000 × 400" | "1 rectangular blank" | "10 • First-step nose flanges"
+"P3" | "20 mm plate • 650 × 350" | "1 rectangular blank" | "11 • Post base plates"
+"P4" | "16 mm plate • 800 × 550" | "1 rectangular blank" | "12 • Cap / end plates"
+"P5" | "10 mm plate • 850 × 500" | "1 rectangular blank" | "13 • Joint stiffeners"
+"P6" | "6 mm plate • 500 × 500" | "1 rectangular blank" | "14 • End closures / shims"
+Small note below table "Use suitable P2 / P5 offcuts for item 14. First-step frame is included in S4."
+Prominent next heading "LANDING OPTIONS — ADD ONLY ONE OPTION".
+Two separate boxes:
+"OPTION A • Larger landing frames"
+"RHS 150 × 75 × 6 mm — 2 lengths × 6 m"
+"Makes item 03: both landing frames and internal supports."
+"Landing pedestal stock already included in S5."
+Second:
+"OPTION B • Smaller frames + two pedestals per landing"
+"RHS 80 × 40 × 4 mm — 2 additional lengths × 6 m"
+"12 mm plate, 1050 × 550 mm — 1 additional rectangular blank"
+"Plate allowance: two approximately 500 × 500 mm distribution plates."
+"Four landing pedestals cut from common S5 stock; no extra tube counted."
+"If B is selected: total RHS 80 × 40 × 4 = 13 lengths × 6 m."
+"Do not order the Option A tube when choosing B."
+Bottom notes concise:
+"RHS = rectangular hollow section • SHS = square hollow section."
+"Tube dimensions: outside depth × width × wall thickness, in mm."
+"Plate blanks are rectangular stock / remnants, not full mill sheets."
+"Timber forms tread and landing surfaces; no solid steel deck sheets or railing included."
+"PROVISIONAL — FOR QUOTATION, NOT FABRICATION"
+"Sections, pedestal cut lengths, distribution plates and connections require structural verification. Option B plate size is an allowance, not a confirmed design. Ask trader to state grade, manufacturer and actual thickness."
+No weights or costs anywhere. Ensure every row and both options visible, no cropped text. Professional procurement sheet, highly legible typography, wide enough columns to avoid cramped text.

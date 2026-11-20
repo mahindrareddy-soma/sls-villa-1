@@ -1,0 +1,48 @@
+{
+  "status": "passed-browser-layout",
+  "sourceSHA256": "b5ccc630e84adb33504a396425e1490414f9bd12316fe81a81f6d1e3574c586a",
+  "source": "output/opening-plans/Villa-Opening-Plans.html",
+  "paper": "A2 landscape",
+  "planScale": "1:50 at100%",
+  "openingCount": 45,
+  "pages": [
+    {
+      "floor": 0,
+      "rows": 14,
+      "pageHeight": 1587.390625,
+      "ledgerBottom": 1458.875,
+      "notesBottom": 1236.28125,
+      "footerTop": 1501.578125,
+      "planInside": true
+    },
+    {
+      "floor": 1,
+      "rows": 17,
+      "pageHeight": 1587.390625,
+      "ledgerBottom": 1458.875,
+      "notesBottom": 1441.015625,
+      "footerTop": 1501.578125,
+      "planInside": true
+    },
+    {
+      "floor": 2,
+      "rows": 12,
+      "pageHeight": 1587.390625,
+      "ledgerBottom": 1458.875,
+      "notesBottom": 1176.71875,
+      "footerTop": 1501.578125,
+      "planInside": true
+    },
+    {
+      "floor": 3,
+      "rows": 2,
+      "pageHeight": 1587.390625,
+      "ledgerBottom": 1458.875,
+      "notesBottom": 601.96875,
+      "footerTop": 1501.578125,
+      "planInside": true
+    }
+  ],
+  "errors": [],
+  "remoteRequests": []
+}

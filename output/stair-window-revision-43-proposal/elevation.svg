@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1340" viewBox="0 0 1100 1340"><rect width="1100" height="1340" fill="#f5f3ee"/>
+<style>text{font-family:Arial,sans-serif;fill:#263f3c}.small{font-size:16px}.label{font-size:20px}</style>
+<text x="45" y="50" font-size="30">P06–P07 WEST STAIR WINDOWS</text>
+<text x="45" y="85" class="label">Revision 43 proposal · all openings 4 ft / 1219.2 mm wide</text>
+<rect x="280" y="161.60000000000014" width="270" height="1058.3999999999999" fill="#ded9cc"/>
+<rect x="260" y="1173.94" width="310" height="29.4" fill="#717b7b"/><text x="35" y="1192.94" class="small">Beam top +3.870 m</text>
+<rect x="260" y="1019.5899999999999" width="310" height="29.4" fill="#717b7b"/><text x="35" y="1038.59" class="small">Beam top +5.445 m</text>
+<rect x="260" y="710.89" width="310" height="29.4" fill="#717b7b"/><text x="35" y="729.89" class="small">Beam top +8.595 m</text>
+<rect x="260" y="556.5400000000001" width="310" height="29.4" fill="#717b7b"/><text x="35" y="575.5400000000001" class="small">Beam top +10.170 m</text>
+<rect x="335" y="1058.79" width="160" height="105.35" fill="#97cbd0" stroke="#334c50" stroke-width="4"/><line x1="415" x2="415" y1="1058.79" y2="1164.1399999999999" stroke="#334c50" stroke-width="3"/>
+<text x="610" y="1099.465" class="label">W1 · 1219.2 × 1075 mm</text><text x="610" y="1129.465" class="small">Sill +3.970 / head +5.045 m</text>
+<rect x="335" y="750.09" width="160" height="259.7" fill="#97cbd0" stroke="#334c50" stroke-width="4"/><line x1="415" x2="415" y1="750.09" y2="1009.79" stroke="#334c50" stroke-width="3"/>
+<text x="610" y="867.94" class="label">W2 · 1219.2 × 2650 mm</text><text x="610" y="897.94" class="small">Sill +5.545 / head +8.195 m</text>
+<rect x="335" y="595.7400000000001" width="160" height="105.35" fill="#97cbd0" stroke="#334c50" stroke-width="4"/><line x1="415" x2="415" y1="595.7400000000001" y2="701.0900000000001" stroke="#334c50" stroke-width="3"/>
+<text x="610" y="636.4150000000001" class="label">W3 · 1219.2 × 1075 mm</text><text x="610" y="666.4150000000001" class="small">Sill +8.695 / head +9.770 m</text>
+<rect x="335" y="203.74000000000012" width="160" height="343.0" fill="#97cbd0" stroke="#334c50" stroke-width="4"/><line x1="415" x2="415" y1="203.74000000000012" y2="546.7400000000001" stroke="#334c50" stroke-width="3"/>
+<text x="610" y="363.2400000000001" class="label">W4 · 1219.2 × 3500 mm</text><text x="610" y="393.2400000000001" class="small">Sill +10.270 / head +13.770 m</text>
+<text x="45" y="1280" class="small">300 mm beams; 100 mm nominal separation above/below beams.</text>
+<text x="45" y="1310" class="small">Larger west glazing awaits Vastu exception approval. Frame, guarding and support design remains conceptual.</text></svg>

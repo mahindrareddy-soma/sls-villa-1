@@ -1,0 +1,119 @@
+{
+  "source": "source-structure/plinth-beams/Villa no.01 LS North PB.pdf",
+  "drawing": "SD-4",
+  "revision": "R0",
+  "drawingDate": "30-11-2025",
+  "project": "LS NORTH FACING VILLA - 01",
+  "beamSectionLabelMm": [
+    200,
+    300
+  ],
+  "visualClearDimensionsMm": {
+    "E_east": 3175,
+    "E_west": 3975,
+    "D_east": 3175,
+    "A_east": 3176,
+    "A_west": 3975,
+    "E_D": 3344,
+    "D_B": 3917,
+    "B_A": 2976,
+    "D_stairSouth": 1372,
+    "betweenStairTransverse": 1094,
+    "stairNorth_A": 4202,
+    "stairShortSouth_west": 2363,
+    "stairShortNorth_east": 2453,
+    "stairShortNorth_west": 1297
+  },
+  "registration": "PROVISIONAL: source exterior east/south beam corner registered to house local (0,0), E south / A north inferred from pillar pattern; SD-4 has no explicit north arrow. Not confirmed site coordinates.",
+  "closureIssuesMm": {
+    "eastBayWidth": 1,
+    "northSouthChain": 25,
+    "shortNorthSpineWidthChain": 25
+  },
+  "beamRectanglesProvisionalMetres": [
+    [
+      "E south perimeter",
+      0,
+      0,
+      7.75,
+      0.2
+    ],
+    [
+      "A north perimeter",
+      0,
+      10.837,
+      7.75,
+      11.037
+    ],
+    [
+      "east perimeter",
+      0,
+      0,
+      0.2,
+      11.037
+    ],
+    [
+      "west perimeter",
+      7.55,
+      0,
+      7.75,
+      11.037
+    ],
+    [
+      "internal spine",
+      3.375,
+      0.2,
+      3.575,
+      10.837
+    ],
+    [
+      "D transverse",
+      0.2,
+      3.544,
+      7.55,
+      3.744
+    ],
+    [
+      "B east bay",
+      0.2,
+      7.661,
+      3.375,
+      7.861
+    ],
+    [
+      "stair south transverse",
+      3.575,
+      5.116,
+      7.55,
+      5.316
+    ],
+    [
+      "stair north transverse",
+      3.575,
+      6.41,
+      7.55,
+      6.61
+    ],
+    [
+      "stair south short spine",
+      4.987,
+      3.744,
+      5.187,
+      5.116
+    ],
+    [
+      "stair north short spine",
+      6.028,
+      5.316,
+      6.228,
+      6.41
+    ]
+  ],
+  "limitations": [
+    "Clear-face interpretation inferred visually. Column positions not dimensioned completely.",
+    "PB1 width/depth are source labels only, not a new engineering selection.",
+    "New external baths, utility, decks, boundary walls and lift foundations are outside this source plan.",
+    "Upper-floor walls require upper-floor framing/slab drawings; plinth projection alone does not establish support.",
+    "Owner confirmed Villa 01 as governing source; primary wall planes have been coordinated; full support verification remains incomplete."
+  ]
+}

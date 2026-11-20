@@ -1,0 +1,14 @@
+{
+  "finishedClearReferenceMM": [
+    1780,
+    1500
+  ],
+  "modeledAssemblyClearBoxIntersections": 0,
+  "unchangedGeometryKinds": [
+    "furniture",
+    "stairs",
+    "parking-canopy"
+  ],
+  "newObjects": 6728,
+  "manufacturerAndStructuralApproval": false
+}

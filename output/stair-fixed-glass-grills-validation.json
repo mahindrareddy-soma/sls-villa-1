@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "fixedGlassPanels": 4,
+  "blackMSGrillAssemblies": 4,
+  "grillGraphicMembers": 60,
+  "removedChajjas": [
+    "R46 West chajja 11",
+    "R46 West chajja 15",
+    "R46 West chajja 21",
+    "R46 West chajja 22"
+  ],
+  "openingSizesPositionsAndLevelsRetained": true,
+  "allOtherOriginalObjectsRetained": true,
+  "modelObjectCount": 6981,
+  "grillMemberSizes": "Visual envelopes only, not fabrication design"
+}

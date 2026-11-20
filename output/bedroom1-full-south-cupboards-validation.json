@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "cupboardSizeMM": [
+    2900,
+    457.2,
+    2400
+  ],
+  "wallExtensionRemovedMM": 270.6,
+  "clearBedGapMM": 457.2,
+  "clearBedroomPassageMM": 1185,
+  "bedShiftSouthMM": 152.4,
+  "totalObjects": 7088,
+  "allOtherObjectsExactlyRetained": true,
+  "studyChairsWindowsDoorsRCCColumnsLiftStairsAndOtherFloorsUnchanged": true,
+  "htmlPassageUpdated": true,
+  "idempotent": true,
+  "glbNodeCount": 7088
+}

@@ -1,0 +1,5 @@
+# Revision 52 — continuous ground-east chajja
+
+Ground east chajja revision 52: owner requested removal of the Drawing-window chajja and a continuous P04–P10 chajja at the pooja vent height. Implemented at the former pooja-vent chajja underside +3.5225 m (100 mm above vent head-frame top), matching its existing height. Span is 7.217 m between pillar centrelines at local z=3.805–11.022 m. Projection retains approved 600 mm east dimension, thickness 75 mm, outward fall 1:50, 30 mm root embed. Separate dining, Drawing and vent chajjas replaced; kitchen and all upper/other shades retained. Previous east/northeast shading exception covers this treatment; no new traditional Vastu exception identified. Long shade support/anchorage, joints, flashing and drip require engineering; pillar names identify span, not certified supports.
+
+Validation: `scripts/check_revision52.py` confirms span, matched height, projection, thickness/fall, removal of the three previous shades and preservation of all remaining geometry.

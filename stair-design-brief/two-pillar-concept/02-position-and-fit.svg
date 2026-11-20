@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+<rect x="0" y="0" width="1600" height="1200" fill="#f4f7fa" stroke="#ced8df" stroke-dasharray=""/>
+<text x="45" y="56.0" font-family="Arial,sans-serif" font-size="32" fill="#193047" font-weight="bold">MODEL POSITION &amp; FIT CHECK</text>
+<text x="45" y="91.0" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">North up • west is LEFT (+X) • east is RIGHT (−X) • millimetres • current start retained</text>
+<text x="45" y="1170.0" font-family="Arial,sans-serif" font-size="16" fill="#193047" font-weight="normal">MOKILA, HYDERABAD  •  13 SEP 2026  |  Concept only — member sizes, connections and geometry require engineering.</text>
+<rect x="35" y="130" width="930" height="820" fill="#fff" stroke="#ced8df" stroke-dasharray=""/>
+<rect x="990" y="130" width="575" height="820" fill="#fff" stroke="#ced8df" stroke-dasharray=""/>
+<text x="65" y="169.0" font-family="Arial,sans-serif" font-size="23" fill="#193047" font-weight="bold">03  CURRENT MODEL REFERENCE PLAN</text>
+<rect x="327.5" y="420.49999999999994" width="552.5" height="399.50000000000006" fill="#eaf5fa" stroke="#1686ad" stroke-dasharray="8 5"/>
+<rect x="157.5" y="437.15999999999997" width="170.0" height="382.84000000000003" fill="#fbe6dd" stroke="#cb755d" stroke-dasharray=""/>
+<rect x="157.5" y="820.0" width="531.25" height="17.0" fill="#a6b3bd" stroke="#738594" stroke-dasharray=""/>
+<rect x="157.5" y="420.15999999999997" width="705.5" height="17.0" fill="#a6b3bd" stroke="#738594" stroke-dasharray=""/>
+<rect x="689.6" y="650.0" width="47.6" height="170.0" fill="#c8dce5" stroke="#738594" stroke-dasharray=""/>
+<rect x="642.0" y="650.0" width="47.6" height="170.0" fill="#c8dce5" stroke="#738594" stroke-dasharray=""/>
+<rect x="594.4" y="650.0" width="47.6" height="170.0" fill="#c8dce5" stroke="#738594" stroke-dasharray=""/>
+<rect x="546.8" y="650.0" width="47.6" height="170.0" fill="#c8dce5" stroke="#738594" stroke-dasharray=""/>
+<rect x="499.2" y="650.0" width="47.6" height="170.0" fill="#c8dce5" stroke="#738594" stroke-dasharray=""/>
+<rect x="451.59999999999997" y="650.0" width="47.6" height="170.0" fill="#c8dce5" stroke="#738594" stroke-dasharray=""/>
+<rect x="856.2" y="437.5" width="47.6" height="170.0" fill="#c8dce5" stroke="#738594" stroke-dasharray=""/>
+<rect x="808.6" y="437.5" width="47.6" height="170.0" fill="#c8dce5" stroke="#738594" stroke-dasharray=""/>
+<rect x="761.0" y="437.5" width="47.6" height="170.0" fill="#c8dce5" stroke="#738594" stroke-dasharray=""/>
+<rect x="713.4" y="437.5" width="47.6" height="170.0" fill="#c8dce5" stroke="#738594" stroke-dasharray=""/>
+<rect x="665.8" y="437.5" width="47.6" height="170.0" fill="#c8dce5" stroke="#738594" stroke-dasharray=""/>
+<rect x="618.2" y="437.5" width="47.6" height="170.0" fill="#c8dce5" stroke="#738594" stroke-dasharray=""/>
+<rect x="570.5999999999999" y="437.5" width="47.6" height="170.0" fill="#c8dce5" stroke="#738594" stroke-dasharray=""/>
+<rect x="523.0" y="437.5" width="47.6" height="170.0" fill="#c8dce5" stroke="#738594" stroke-dasharray=""/>
+<rect x="475.4" y="437.5" width="47.6" height="170.0" fill="#c8dce5" stroke="#738594" stroke-dasharray=""/>
+<rect x="166.0" y="437.5" width="285.6" height="382.5" fill="none" stroke="#da723c" stroke-dasharray="6 4"/>
+<rect x="841.75" y="808.95" width="76.5" height="39.1" fill="#344c60" stroke="#738594" stroke-dasharray=""/>
+<text x="862.0" y="798.5" font-family="Arial,sans-serif" font-size="16" fill="#193047" font-weight="bold">P05</text>
+<rect x="132.0" y="808.95" width="39.1" height="76.5" fill="#344c60" stroke="#738594" stroke-dasharray=""/>
+<text x="133.54999999999995" y="817.2" font-family="Arial,sans-serif" font-size="16" fill="#193047" font-weight="bold">P06</text>
+<rect x="132.0" y="417.60999999999996" width="76.5" height="39.1" fill="#344c60" stroke="#738594" stroke-dasharray=""/>
+<text x="152.25" y="407.15999999999997" font-family="Arial,sans-serif" font-size="16" fill="#193047" font-weight="bold">P07</text>
+<line x1="697.25" y1="735.0" x2="493.25" y2="735.0" stroke="#087f8c" stroke-width="4" stroke-dasharray=""/>
+<polygon points="493.25,735.0 508.90803689804903,728.3798881807529 508.90803689804903,741.6201118192471" fill="#087f8c" stroke="#087f8c" stroke-width="1"/>
+<line x1="357.25" y1="734.15" x2="357.25" y2="522.5" stroke="#087f8c" stroke-width="4" stroke-dasharray=""/>
+<polygon points="357.25,522.5 363.87011181924703,538.1580368980491 350.6298881807529,538.1580368980491" fill="#087f8c" stroke="#087f8c" stroke-width="1"/>
+<line x1="493.25" y1="522.5" x2="782.25" y2="522.5" stroke="#087f8c" stroke-width="4" stroke-dasharray=""/>
+<polygon points="782.25,522.5 766.5919631019509,529.1201118192471 766.5919631019509,515.8798881807529" fill="#087f8c" stroke="#087f8c" stroke-width="1"/>
+<text x="402" y="602.0" font-family="Arial,sans-serif" font-size="19" fill="#087f8c" font-weight="bold">CLOCKWISE</text>
+<text x="75" y="256.0" font-family="Arial,sans-serif" font-size="27" fill="#193047" font-weight="bold">N ↑</text>
+<text x="75" y="295.0" font-family="Arial,sans-serif" font-size="19" fill="#193047" font-weight="normal">W ← → E</text>
+<text x="470" y="388.0" font-family="Arial,sans-serif" font-size="17" fill="#193047" font-weight="normal">Living partition: south face Z=5997</text>
+<text x="160" y="440.0" font-family="Arial,sans-serif" font-size="16" fill="#ac492b" font-weight="normal">P07 clashes with</text>
+<text x="160" y="461.6" font-family="Arial,sans-serif" font-size="16" fill="#ac492b" font-weight="normal">old turn envelope</text>
+<text x="660" y="880.0" font-family="Arial,sans-serif" font-size="17" fill="#087f8c" font-weight="bold">START X=4265</text>
+<text x="660" y="902.95" font-family="Arial,sans-serif" font-size="17" fill="#087f8c" font-weight="bold">Z=3745–4745</text>
+<line x1="737.2" y1="820.0" x2="690" y2="847" stroke="#087f8c" stroke-width="2" stroke-dasharray=""/>
+<text x="596" y="930.0" font-family="Arial,sans-serif" font-size="16" fill="#193047" font-weight="normal">Guest doorway X=3650–4550</text>
+<text x="125" y="915.0" font-family="Arial,sans-serif" font-size="17" fill="#193047" font-weight="normal">Guest-bedroom north wall</text>
+<text x="125" y="937.95" font-family="Arial,sans-serif" font-size="17" fill="#193047" font-weight="normal">A1 is on this side of the stair</text>
+<text x="480" y="470.0" font-family="Arial,sans-serif" font-size="17" fill="#1686ad" font-weight="normal">Opening: 3250 E–W × 2350 N–S</text>
+<text x="1015" y="170.0" font-family="Arial,sans-serif" font-size="23" fill="#193047" font-weight="bold">04  WHAT DOES NOT YET FIT</text>
+<text x="1015" y="214.0" font-family="Arial,sans-serif" font-size="19" fill="#ac492b" font-weight="bold">Two full platforms + three straight treads</text>
+<text x="1015" y="247.0" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">At 1000 mm platform depth and 250 going:</text>
+<text x="1015" y="271.3" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">1000 + 3 × 250 + 1000 = 2750 N–S.</text>
+<text x="1015" y="295.6" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">Ground zone is only 2252 before deductions.</text>
+<text x="1015" y="319.9" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">Shortfall = 498 mm, before rails / tolerances.</text>
+<text x="1015" y="344.2" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">Three winders would need a different turn</text>
+<text x="1015" y="368.5" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">and verified walking-line geometry.</text>
+<text x="1015" y="429.0" font-family="Arial,sans-serif" font-size="19" fill="#ac492b" font-weight="bold">Slab headroom is unresolved</text>
+<text x="1015" y="462.0" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">Current turn reaches X=7625; opening</text>
+<text x="1015" y="486.3" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">stops at X=6675 (950 mm overlap).</text>
+<text x="1015" y="510.6" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">Using the illustrative schedule below:</text>
+<text x="1015" y="534.9" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">soffit 3070 − L1 1144.5 = 1925.5;</text>
+<text x="1015" y="559.2" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">soffit 3070 − L2 1798.5 = 1271.5.</text>
+<text x="1015" y="583.5" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">These are inadequate where slab remains.</text>
+<text x="1015" y="644.0" font-family="Arial,sans-serif" font-size="19" fill="#193047" font-weight="bold">Anchoring and clearances</text>
+<text x="1015" y="677.0" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">“West bedroom wall” is interpreted as the</text>
+<text x="1015" y="701.3" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">guest wall beside the west turn. In the model</text>
+<text x="1015" y="725.6" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">that is the guest bedroom’s NORTH wall.</text>
+<text x="1015" y="749.9" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">Survey A1’s RC support, C1/C2 beam axes,</text>
+<text x="1015" y="774.2" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">guest door swing, rails, upper stair clearance</text>
+<text x="1015" y="798.5" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">and A2’s beam. No changes applied.</text>
+<text x="65" y="994.0" font-family="Arial,sans-serif" font-size="21" fill="#193047" font-weight="bold">ILLUSTRATIVE LEVEL COUNT — FOR SUPPORT EXPLANATION ONLY</text>
+<text x="65" y="1030.0" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">20 rises × 163.5 = 3270. Six lower treads → L1 at rise 7 (+1144.5); three connector treads → L2 at rise 11 (+1798.5);</text>
+<text x="65" y="1061.0" font-family="Arial,sans-serif" font-size="18" fill="#193047" font-weight="normal">eight upper treads → floor at rise 20 (+3270). This is 17 treads + 2 platforms + floor arrival, not a validated stair layout.</text>
+<text x="65" y="1105.0" font-family="Arial,sans-serif" font-size="17" fill="#193047" font-weight="normal">BLUE DASH = slab opening  |  ORANGE = existing turn / slab conflict  |  GREY = retained structure  |  TEAL = ascent</text>
+</svg>

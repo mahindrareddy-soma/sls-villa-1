@@ -1,0 +1,65 @@
+{
+  "requiredFinishedClearMM": [
+    1780,
+    1500
+  ],
+  "axes": "W north\u2013south across east-facing entrance; D east\u2013west",
+  "currentClearLocalBounds": [
+    6.075,
+    11.437,
+    7.575,
+    13.217
+  ],
+  "bareMemberFaceGapMM": [
+    2130,
+    1600
+  ],
+  "bareGapDefinition": "Typical member faces before linings/hardware: RCC beam north face to north-column south face; between east/west column inner faces. Not guaranteed clear throughout.",
+  "steelEnvelopeMM": [
+    2545,
+    2000
+  ],
+  "includingP12EnvelopeMM": [
+    2560,
+    2000
+  ],
+  "exteriorLiningEnvelopeMM": [
+    2365,
+    2085
+  ],
+  "liningDefinition": "Illustrative lining panels only; excludes rear support projecting onto house and roof/plates. Not a final exterior size.",
+  "doorDrawingCorrectionMM": {
+    "jamb": 8,
+    "header": 14
+  },
+  "possibleCompactComparison": {
+    "notApplied": true,
+    "moveNorthPostsSouthMM": 250,
+    "clearLocalBounds": [
+      6.075,
+      11.187,
+      7.575,
+      12.967
+    ],
+    "steelEnvelopeMM": [
+      2295,
+      2000
+    ],
+    "includingP12EnvelopeMM": [
+      2310,
+      2000
+    ],
+    "northProjectionFromRCCBeamFaceMM": 2080,
+    "doorCentreLocalZ": 12.077,
+    "assumption": "Retains arbitrary50 mm coordination space between clear rectangle and RCC/column faces. Supplier GA must approve; whole frame/door/lining/pit/access design must be coordinated."
+  },
+  "structuralOrManufacturerApproval": false,
+  "measuredSteelLocalBounds": [
+    5.824999999999999,
+    10.922,
+    7.824999999999999,
+    13.467000000000002
+  ],
+  "clearBoxPositiveVolumeIntersections": [],
+  "clearBoxCheckLimits": "Bounding-volume check against modeled parts only; does not verify supplier rails/counterweight/machine/doors, movements, construction tolerances, fire lining or actual RCC dimensions."
+}

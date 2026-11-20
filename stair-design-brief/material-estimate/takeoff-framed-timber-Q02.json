@@ -1,0 +1,143 @@
+{
+  "status": "Q02 provisional quote takeoff, not engineered or fabrication release",
+  "rows": [
+    {
+      "ref": "01",
+      "item": "Mono-stringers",
+      "size": "RHS 250x150x8",
+      "quantity": "8.3 m",
+      "kg": 400.31232,
+      "rate_low": 80,
+      "rate_high": 105,
+      "cost_low": 32024.9856,
+      "cost_high": 42032.7936
+    },
+    {
+      "ref": "02",
+      "item": "Main posts",
+      "size": "SHS 150x150x8",
+      "quantity": "2 posts; 2.8 m stock allowance",
+      "kg": 99.87711999999998,
+      "rate_low": 80,
+      "rate_high": 105,
+      "cost_low": 7990.169599999998,
+      "cost_high": 10487.097599999997
+    },
+    {
+      "ref": "03",
+      "item": "Landing frame/ties",
+      "size": "RHS 150x75x6",
+      "quantity": "11.5 m",
+      "kg": 230.7429,
+      "rate_low": 75,
+      "rate_high": 100,
+      "cost_low": 17305.7175,
+      "cost_high": 23074.29
+    },
+    {
+      "ref": "04R",
+      "item": "Main tread frames",
+      "size": "RHS 80 x 40 x 4",
+      "quantity": "16 frames; 54.400 m",
+      "kg": 382.62784,
+      "rate_low": 75,
+      "rate_high": 100,
+      "cost_low": 28697.088,
+      "cost_high": 38262.784
+    },
+    {
+      "ref": "06R",
+      "item": "Turn tread frame",
+      "size": "RHS 80 x 40 x 4",
+      "quantity": "1 frame; 3.1432 m",
+      "kg": 22.10801152,
+      "rate_low": 75,
+      "rate_high": 100,
+      "cost_low": 1658.1008640000002,
+      "cost_high": 2210.801152
+    },
+    {
+      "ref": "08R",
+      "item": "Hollow pedestals",
+      "size": "RHS 250 x 150 x 6",
+      "quantity": "18 blank allowances x 250 mm = 4.500 m",
+      "kg": 164.4732,
+      "rate_low": 80,
+      "rate_high": 105,
+      "cost_low": 13157.856,
+      "cost_high": 17269.685999999998
+    },
+    {
+      "ref": "09",
+      "item": "Tapered nose webs",
+      "size": "840 long; avg160 deep;12 plate",
+      "quantity": "2",
+      "kg": 25.32096,
+      "rate_low": 65,
+      "rate_high": 85,
+      "cost_low": 1645.8624,
+      "cost_high": 2152.2816
+    },
+    {
+      "ref": "10",
+      "item": "Nose flanges",
+      "size": "840x150x8 allowance",
+      "quantity": "2",
+      "kg": 15.825599999999998,
+      "rate_low": 65,
+      "rate_high": 85,
+      "cost_low": 1028.6639999999998,
+      "cost_high": 1345.176
+    },
+    {
+      "ref": "11",
+      "item": "Base plate stock",
+      "size": "300x300x20",
+      "quantity": "2",
+      "kg": 28.259999999999998,
+      "rate_low": 65,
+      "rate_high": 85,
+      "cost_low": 1836.8999999999999,
+      "cost_high": 2402.1
+    },
+    {
+      "ref": "12",
+      "item": "Caps/end plate stock",
+      "size": "250x250x16",
+      "quantity": "6",
+      "kg": 47.099999999999994,
+      "rate_low": 65,
+      "rate_high": 85,
+      "cost_low": 3061.4999999999995,
+      "cost_high": 4003.4999999999995
+    },
+    {
+      "ref": "13",
+      "item": "Joint stiffeners",
+      "size": "200x150x10",
+      "quantity": "12",
+      "kg": 28.259999999999998,
+      "rate_low": 65,
+      "rate_high": 85,
+      "cost_low": 1836.8999999999999,
+      "cost_high": 2402.1
+    },
+    {
+      "ref": "14",
+      "item": "End closures/shims",
+      "size": "6-10 plate allowance",
+      "quantity": "assorted",
+      "kg": 10,
+      "rate_low": 65,
+      "rate_high": 85,
+      "cost_low": 650,
+      "cost_high": 850
+    }
+  ],
+  "net_kg": 1454.9079515199996,
+  "with_10_percent_kg": 1600.3987466719998,
+  "cost_low": 110893.743964,
+  "cost_high": 146492.609952,
+  "cost_with_10_percent_low": 121983.1183604,
+  "cost_with_10_percent_high": 161141.87094720002
+}

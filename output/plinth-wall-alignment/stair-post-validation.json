@@ -1,0 +1,10 @@
+{
+  "modifiedObjects": 93,
+  "objectCount": 6921,
+  "allWalkingGeometryAndRisersUnchanged": true,
+  "stringersUnchanged": true,
+  "liftAndRCCUnchanged": true,
+  "C1HeadFollowsExistingStringer": true,
+  "CPAndLandingBeamAligned": true,
+  "idempotent": true
+}

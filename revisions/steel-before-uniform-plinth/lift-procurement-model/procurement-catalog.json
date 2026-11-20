@@ -1,0 +1,251 @@
+[
+  {
+    "id": "columns",
+    "title": "Lift SHS columns",
+    "color": "#1976d2",
+    "specification": "SHS 150 \u00d7 150 \u00d7 6 mm \u2014 owner-selected candidate; engineering pending",
+    "status": "Owner-selected candidate; not structurally verified",
+    "readyToOrder": false,
+    "modeledObjectCount": 13,
+    "quantityStatus": "Graphic object count only; not purchase quantity / bolt count / fabrication takeoff",
+    "sectionMM": [
+      150,
+      150,
+      6
+    ]
+  },
+  {
+    "id": "rings",
+    "title": "Lift ring / side beams",
+    "color": "#1b8a5a",
+    "specification": "RHS 200 \u00d7 150 \u00d7 6 mm (200 vertical) \u2014 candidate; engineering pending",
+    "status": "Owner-selected candidate; not structurally verified",
+    "readyToOrder": false,
+    "modeledObjectCount": 20,
+    "quantityStatus": "Graphic object count only; not purchase quantity / bolt count / fabrication takeoff",
+    "sectionMM": [
+      200,
+      150,
+      6
+    ]
+  },
+  {
+    "id": "braces",
+    "title": "Lift bracing",
+    "color": "#df7d19",
+    "specification": "SHS 60 \u00d7 60 \u00d7 4 mm \u2014 owner-selected candidate; engineering pending",
+    "status": "Owner-selected candidate; not structurally verified",
+    "readyToOrder": false,
+    "modeledObjectCount": 16,
+    "quantityStatus": "Graphic object count only; not purchase quantity / bolt count / fabrication takeoff",
+    "sectionMM": [
+      60,
+      60,
+      4
+    ]
+  },
+  {
+    "id": "arms",
+    "title": "Balcony arms / landing outriggers",
+    "color": "#17546c",
+    "specification": "Section and wall thickness TBD; 100 \u00d7 150 mm visual envelope",
+    "status": "UNCALCULATED \u2014 verify before ordering",
+    "readyToOrder": false,
+    "modeledObjectCount": 12,
+    "quantityStatus": "Graphic object count only; not purchase quantity / bolt count / fabrication takeoff"
+  },
+  {
+    "id": "rails",
+    "title": "Grating edge / threshold rails",
+    "color": "#84a52c",
+    "specification": "Section and wall thickness TBD; 80 \u00d7 100 mm visual envelope",
+    "status": "UNCALCULATED \u2014 verify before ordering",
+    "readyToOrder": false,
+    "modeledObjectCount": 33,
+    "quantityStatus": "Graphic object count only; not purchase quantity / bolt count / fabrication takeoff"
+  },
+  {
+    "id": "b1",
+    "title": "First-floor B1 support beam",
+    "color": "#1b8a5a",
+    "specification": "RHS 200 \u00d7 150 \u00d7 6 mm (200 vertical) \u2014 B1 candidate; engineering pending",
+    "status": "Owner-selected candidate; not structurally verified",
+    "readyToOrder": false,
+    "modeledObjectCount": 1,
+    "quantityStatus": "Graphic object count only; not purchase quantity / bolt count / fabrication takeoff",
+    "sectionMM": [
+      200,
+      150,
+      6
+    ]
+  },
+  {
+    "id": "posts",
+    "title": "Canopy-post bearing reservations",
+    "color": "#d678a5",
+    "specification": "Actual centres / count / section / footing TBD; guides only",
+    "status": "UNCALCULATED \u2014 verify before ordering",
+    "readyToOrder": false,
+    "modeledObjectCount": 2,
+    "quantityStatus": "Graphic object count only; not purchase quantity / bolt count / fabrication takeoff"
+  },
+  {
+    "id": "grating",
+    "title": "Galvanized open steel grating",
+    "color": "#edba20",
+    "specification": "Bar section / aperture / panel cuts TBD; 40 mm visual depth",
+    "status": "UNCALCULATED \u2014 verify before ordering",
+    "readyToOrder": false,
+    "modeledObjectCount": 253,
+    "quantityStatus": "Graphic object count only; not purchase quantity / bolt count / fabrication takeoff"
+  },
+  {
+    "id": "transition",
+    "title": "Flush transition covers",
+    "color": "#d23764",
+    "specification": "Width / thickness / bearing / movement gap TBD",
+    "status": "UNCALCULATED \u2014 verify before ordering",
+    "readyToOrder": false,
+    "modeledObjectCount": 7,
+    "quantityStatus": "Graphic object count only; not purchase quantity / bolt count / fabrication takeoff"
+  },
+  {
+    "id": "baseplate",
+    "title": "Lift base plates",
+    "color": "#7b5145",
+    "specification": "300 \u00d7 300 \u00d7 20 mm \u2014 inherited visual example; design TBD",
+    "status": "UNCALCULATED \u2014 verify before ordering",
+    "readyToOrder": false,
+    "modeledObjectCount": 3,
+    "quantityStatus": "Graphic object count only; not purchase quantity / bolt count / fabrication takeoff"
+  },
+  {
+    "id": "plate16",
+    "title": "Lift end / splice / gusset plates",
+    "color": "#a58e4b",
+    "specification": "16 mm visual example; shape / thickness / steel grade TBD",
+    "status": "UNCALCULATED \u2014 verify before ordering",
+    "readyToOrder": false,
+    "modeledObjectCount": 20,
+    "quantityStatus": "Graphic object count only; not purchase quantity / bolt count / fabrication takeoff"
+  },
+  {
+    "id": "rccplate",
+    "title": "Steel-to-RCC bearing / seat plates",
+    "color": "#677eaa",
+    "specification": "Plate / stiffener / grout / anchors TBD",
+    "status": "UNCALCULATED \u2014 verify before ordering",
+    "readyToOrder": false,
+    "modeledObjectCount": 18,
+    "quantityStatus": "Graphic object count only; not purchase quantity / bolt count / fabrication takeoff"
+  },
+  {
+    "id": "bolt",
+    "title": "Structural bolt graphics",
+    "color": "#a34727",
+    "specification": "M20 visual examples; actual sizes / count / grade TBD",
+    "status": "UNCALCULATED \u2014 verify before ordering",
+    "readyToOrder": false,
+    "modeledObjectCount": 128,
+    "quantityStatus": "Graphic object count only; not purchase quantity / bolt count / fabrication takeoff"
+  },
+  {
+    "id": "nut",
+    "title": "Nut graphics",
+    "color": "#654ab0",
+    "specification": "Match engineered bolt diameter / grade; M20 graphic only",
+    "status": "UNCALCULATED \u2014 verify before ordering",
+    "readyToOrder": false,
+    "modeledObjectCount": 64,
+    "quantityStatus": "Graphic object count only; not purchase quantity / bolt count / fabrication takeoff"
+  },
+  {
+    "id": "washer",
+    "title": "Washer graphics",
+    "color": "#51a2bf",
+    "specification": "Match engineered bolt / nut assembly; graphic only",
+    "status": "UNCALCULATED \u2014 verify before ordering",
+    "readyToOrder": false,
+    "modeledObjectCount": 64,
+    "quantityStatus": "Graphic object count only; not purchase quantity / bolt count / fabrication takeoff"
+  },
+  {
+    "id": "anchor",
+    "title": "Concrete anchor markers",
+    "color": "#c73428",
+    "specification": "System / diameter / count / embedment / edge distances TBD",
+    "status": "UNCALCULATED \u2014 verify before ordering",
+    "readyToOrder": false,
+    "modeledObjectCount": 46,
+    "quantityStatus": "Graphic object count only; not purchase quantity / bolt count / fabrication takeoff"
+  },
+  {
+    "id": "welding",
+    "title": "Weld-location markers",
+    "color": "#323d49",
+    "specification": "Welds / consumables / procedure / inspection TBD",
+    "status": "UNCALCULATED \u2014 verify before ordering",
+    "readyToOrder": false,
+    "modeledObjectCount": 24,
+    "quantityStatus": "Graphic object count only; not purchase quantity / bolt count / fabrication takeoff"
+  },
+  {
+    "id": "guards",
+    "title": "Walkway guards / rails",
+    "color": "#277b8c",
+    "specification": "Post / rail / infill / fixings / finish TBD",
+    "status": "UNCALCULATED \u2014 verify before ordering",
+    "readyToOrder": false,
+    "modeledObjectCount": 334,
+    "quantityStatus": "Graphic object count only; not purchase quantity / bolt count / fabrication takeoff"
+  },
+  {
+    "id": "enclosure",
+    "title": "Shaft enclosure / cap",
+    "color": "#68c5c8",
+    "specification": "Cladding / fire performance / frame / fixings TBD",
+    "status": "UNCALCULATED \u2014 verify before ordering",
+    "readyToOrder": false,
+    "modeledObjectCount": 21,
+    "quantityStatus": "Graphic object count only; not purchase quantity / bolt count / fabrication takeoff"
+  },
+  {
+    "id": "liftpackage",
+    "title": "Lift doors / equipment package",
+    "color": "#577caa",
+    "specification": "1780 \u00d7 1500 mm clear; doors 800 \u00d7 2100 mm; supplier GA pending",
+    "status": "UNCALCULATED \u2014 verify before ordering",
+    "readyToOrder": false,
+    "modeledObjectCount": 28,
+    "quantityStatus": "Graphic object count only; not purchase quantity / bolt count / fabrication takeoff"
+  },
+  {
+    "id": "newrcc",
+    "title": "New RCC pit / plinth base",
+    "color": "#95907d",
+    "specification": "Pit 1350 mm below landing; concrete / reinforcement / foundation TBD",
+    "status": "UNCALCULATED \u2014 verify before ordering",
+    "readyToOrder": false,
+    "modeledObjectCount": 16,
+    "quantityStatus": "Graphic object count only; not purchase quantity / bolt count / fabrication takeoff"
+  },
+  {
+    "id": "groundbase",
+    "title": "Ground frame RCC bearings",
+    "color": "#be9474",
+    "specification": "Bearing / base extents / rebar / pit-footing interface TBD",
+    "status": "UNCALCULATED \u2014 verify before ordering",
+    "readyToOrder": false,
+    "modeledObjectCount": 0,
+    "quantityStatus": "Graphic object count only; not purchase quantity / bolt count / fabrication takeoff"
+  },
+  {
+    "id": "brick",
+    "title": "Lower red-brick wall reference",
+    "color": "#b03d24",
+    "specification": "Nonstructural location graphic only; wall thickness/openings/ties TBD",
+    "status": "Wall is not steel support",
+    "readyToOrder": false,
+    "modeledObjectCount": 3
+  }
+]

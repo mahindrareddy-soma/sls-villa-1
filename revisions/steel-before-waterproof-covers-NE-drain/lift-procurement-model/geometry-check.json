@@ -1,0 +1,13 @@
+{
+  "status": "MODEL COORDINATION CHECK ONLY; NOT ENGINEERING",
+  "objects": 1205,
+  "S1": "one terrace-only segment; no lower S1",
+  "existingBeamDepthMM": 900,
+  "directRCCConnectionMarkers": 6,
+  "brickLocationReferences": 3,
+  "redBrickStructuralSupport": false,
+  "newConnectionMarkersOutsideClearBox": true,
+  "JSONGLBNodesMatch": true,
+  "mainVillaModified": false,
+  "structuralOrManufacturerValidation": false
+}

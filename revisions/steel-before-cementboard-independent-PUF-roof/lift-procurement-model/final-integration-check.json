@@ -1,0 +1,13 @@
+{
+  "villaObjects": 6658,
+  "isolatedLiftObjects": 1143,
+  "integratedLiftObjects": 1140,
+  "omittedDuplicateWallLocationPlanes": 3,
+  "unchangedNonLiftObjectsExceptWallSpecs": 5518,
+  "redBrickWallSpecs": 249,
+  "wallGeometryAndColorsRetained": true,
+  "GLBNodeParity": true,
+  "browserStartupErrors": [],
+  "steelGroupToggleChecks": "passed",
+  "steelFloorFilterCheck": "passed"
+}

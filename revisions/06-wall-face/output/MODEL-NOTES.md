@@ -1,0 +1,74 @@
+# Villa 002 on Villa 001's plot
+
+Open `villa-002-viewer.html` in a browser. It is self-contained and works offline with WebGL. Drag to orbit, scroll to zoom, or use Front / Top / Perspective. Floor buttons show individual cutaways. Download the GLB from the viewer, or open the supplied GLB in a 3D editor that supports glTF.
+
+## Revision 06 — corrected wall face and door beside stairs
+
+The bedroom-side face of the partition is now exactly flush with the bedroom-side end of P05 at local x=3.650 m. The 100 mm wall centre is x=3.600 m; its kitchen face is x=3.550 m. Revision 05 aligned the wrong face and is superseded.
+
+The kitchen-side door is removed. The 900 mm guest door is back on the front wall beside the stairs, immediately after the pillar (local x=3.650–4.550 m, z=3.695 m). The staircase stays in place. The approach to the door remains tight beside the retained first tread and needs circulation review; this revision does not assert a fully clear 900 mm approach.
+
+Current clear room sizes: kitchen 3.400 × 3.495 m; guest bedroom 4.025 × 3.495 m.
+
+## Revision 05 — kitchen / guest wall aligned to P05
+
+The partition moves 625 mm toward the bedroom: its centre is now local x=3.700 m. The kitchen-side face at x=3.650 m meets the bedroom-side face of P05. The pillar position is retained.
+
+The kitchen clear size is now 3.500 × 3.495 m; guest bedroom 3.925 × 3.495 m. To keep access clear of the pillar and shortened stair flight, the 900 mm bedroom door is at the stair end of this kitchen-facing partition (local z=2.645–3.545 m). The old front-wall doorway is closed. The P05 doorway conflict reported below is resolved by this revision. The P08 window conflict remains unresolved.
+
+## Revision 04 — drawing-room window
+
+The drawing-room sliding door is replaced on the same east-side wall with a 4 ft (1.2192 m) wide × 5 ft (1.524 m) high window. Its nearest edge is 3 ft (0.9144 m) toward the rear from the pooja room’s outer rear wall. The 2 ft (0.6096 m) sill is measured above the indoor finished floor, as stated during this revision. The window occupies local z=7.4542 to 8.6734 m.
+
+**Window / pillar conflict:** the traced P08 column occupies z=7.397 to 7.847 m on that wall and intersects the requested window edge by about 393 mm. The column has been retained and the requested opening depicted for review. This does not establish an unobstructed 4 ft opening; location or dimensions must be reconciled against structural drawings. The guest doorway / P05 conflict below is also unresolved.
+
+## Revision 03 — drawing room, pooja room and pillars
+
+The drawing room’s two existing internal partitions are removed. The north-east/front-left pooja room has a clear 1.2192 × 1.2192 m (4 × 4 ft) interior. An 80 mm front lining clears the front pillar projection. Its 750 mm doorway opens toward the open drawing/living area. Furniture has been moved clear of this enclosure.
+
+Twelve pillar symbols were traced in each occupied floor plan, plus the separate ground-floor portico pillar. Their positions and 230 × 450 mm indicative sections follow the displayed symbol proportions; no structural column schedule was supplied. P01–P13 are model identifiers, not original drawing labels. The terrace has projection markers only. Pillars remain visible after drawing-room walls are removed.
+
+**Doorway conflict:** pillar P05 overlaps the relocated guest-bedroom entrance. This is left visible for review; the doorway has not been moved again.
+
+The sliding-door replacement was subsequently applied in Revision 04 above.
+
+## Revision 02 — ground floor
+
+Guest toilet and powder room removed. The guest bedroom is now rear-right, dining occupies the former living area, and living occupies the former guest bedroom / toilet area. The kitchen stays rear-left and opens directly into dining. The drawing room stays at the front-left.
+
+The new guest room is 4.550 × 3.495 m, and the kitchen is 2.875 × 3.495 m. Their dividing wall is positioned to provide a 900 mm guest door beside the shortened stair start. These two widths are new layout choices, not dimensions from the original drawing.
+
+Only the first three ground-floor stair treads are removed. The remaining six lower treads keep their plan positions and are renumbered from ground level. Three fan-shaped winders replace the flat landing, using the former powder-room area. Nine return rises remain in position. All 18 risers remain 175 mm: 6 × 175 + 3 × 175 + 9 × 175 = 3150 mm. The new first tread starts 840 mm farther along the original flight (three existing 280 mm treads), rather than shifting the whole staircase.
+
+The upper-storey floor layouts and staircase geometry are unchanged. Winders are a spatial design proposal: walk-line going, narrow-end widths, headroom, handrails, and support must be resolved before construction. Earlier notes below describe the original reconstruction basis.
+
+## What is dimensioned from the drawings
+
+Source: https://autode.sk/4yC0bW4 — “LS - NORTH FACING VILLA 1 to 5 -12.06.2024.dwg”, Villa 002 architectural plans and Villa 001 site plan.
+
+- Villa 002 main footprint: 7.825 × 11.137 m, unchanged.
+- Villa 001 plot: rear 13.142 m, right 21.075 m, front 16.116 m, left 23.286 m.
+- Front-left building setback: 6.892 m, unchanged. The front is oblique, so this is not a constant setback across the facade.
+- Ground floor: +0.600 m above road; first +3.750 m; second +6.900 m; terrace +10.050 m.
+- Floor-to-floor: 3.150 m. Terrace parapet: 0.600 m. Balcony guards: 0.900 m.
+- The principal room sizes are entered from the visible metric labels and included in the JSON model data and floor views.
+
+The irregular plot was reconstructed from its four side lengths and the rear slope implied by the site setbacks. Its calculated front-left setback is 6.892018 m. All four model edge lengths match the dimension labels numerically. The original front orientation is retained; +Z in the model points toward the entrance / north elevation.
+
+## Interpretation limits
+
+This is a dimension-led visual reconstruction from the shared viewer, not an extraction of the native DWG geometry. Main dimensions and levels are verified; detailed wall junctions, opening positions, balcony/frame projections, stair treads, and some exterior detailing are interpreted. The side window bays are schematic where the visible plan and schedule could not be reconciled. The roof has an indicative open stairwell guard; a detailed roof access design is not established.
+
+The lift object represents the labelled lift-space reservation, not a specified installed lift. Furniture, neutral finishes, gate, compound walls, and driveway surfacing are illustrative. The original area's written floor-area totals have not been independently reproduced by an area takeoff. This model is for visual review, not construction or fabrication.
+
+For a more exact second revision, use the original DWG/DXF or high-resolution dimensioned PDF, particularly to resolve window placement and balcony geometry.
+
+## Files
+
+- `villa-002-viewer.html`: offline interactive viewer with embedded model and GLB download.
+- `villa-002-on-villa-001.glb`: editable standard 3D exchange file, in metres, Y-up.
+- `villa-002-model.json`: parametric geometry, room sizes, source notes, and material definitions.
+- `../build_model.py`: reproducible geometry and GLB generation source.
+- `../viewer-template.html`: editable viewer source.
+
+Validation: four plot edge lengths, retained front-left setback, finite positive mesh dimensions, GLB header/buffer structure, and browser inspection of exterior and floor controls.

@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "totalObjects": 7087,
+  "unchangedOutOfScopeObjects": 7060,
+  "allWallsOpeningsStorageOtherRoomsFloorsExactlyRetained": true,
+  "bedDirections": [
+    "NW:south",
+    "north:west"
+  ],
+  "northBedMovedToNorthWall": true,
+  "bedPlatformsMeetWithoutOverlap": true,
+  "clearancesMM": {
+    "cupboardToNWBed": 756.2,
+    "cupboardToNorthBed": 1896.2,
+    "eastStudyFrontToNorthBedFoot": 763.4,
+    "eastChairUseReservation": 700,
+    "NWBedToNorthWall": 20,
+    "NWBedToWestWall": 20,
+    "northBedToNorthWall": 20,
+    "entryPassage": 1185
+  },
+  "idempotent": true,
+  "glbSynchronized": true,
+  "staticRouteCheck": "750 mm disc on20 mm grid reaches bed approaches and study approach from vestibule; occupied chair use is not through circulation",
+  "reachableGridPoints": 6592,
+  "fanOverCentralOpenFloor": true,
+  "limitations": [
+    "Window safeguards/escape/cordless coverings and joined-bed gap/fixing details pending.",
+    "Ages/product selection and actual fan airflow unknown."
+  ],
+  "viewerBrowserCheck": {
+    "pageErrors": [],
+    "canvasCount": 1,
+    "bedroomModeRenders": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "pages": 4,
+  "oneFloorPerPage": true,
+  "pageSize": "A2 landscape",
+  "printScale": "1:50 at 100%",
+  "wallRuns": 56,
+  "openings": 48,
+  "graniteOpenings": 33,
+  "secondFloorMatchingWindowsVerified": true,
+  "kitchenSillsVerified": true,
+  "modelUnchanged": true,
+  "sourceSHA256": "4d6a163d5c80738dbcb1a10cdefb6b7d6118a70f30705c12bd4294114f30dc92",
+  "visualReview": "Four pages rendered and reviewed; rotated terrace walls and passage extracted in world coordinates"
+}

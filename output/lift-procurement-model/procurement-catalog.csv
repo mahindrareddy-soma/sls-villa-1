@@ -1,0 +1,23 @@
+Category,Color,Specification / model reference,Status,Ready to order,Graphic object count (NOT order quantity)
+Lift SHS columns,#1976d2,SHS 150 × 150 × 6 mm — owner-selected candidate; engineering pending,Owner-selected candidate; not structurally verified,False,13
+Lift ring / side beams,#1b8a5a,RHS 200 × 150 × 6 mm (200 vertical) — candidate; engineering pending,Owner-selected candidate; not structurally verified,False,16
+Lift bracing,#df7d19,SHS 60 × 60 × 4 mm — owner-selected candidate; engineering pending,Owner-selected candidate; not structurally verified,False,16
+Balcony arms / landing outriggers,#17546c,Section and wall thickness TBD; 100 × 150 mm visual envelope,UNCALCULATED — verify before ordering,False,24
+Grating edge / threshold rails,#84a52c,Section and wall thickness TBD; 80 × 100 mm visual envelope,UNCALCULATED — verify before ordering,False,58
+First-floor B1 support beam,#1b8a5a,RHS 200 × 150 × 6 mm (200 vertical) — B1 candidate; engineering pending,Owner-selected candidate; not structurally verified,False,1
+Canopy-post bearing reservations,#d678a5,Actual centres / count / section / footing TBD; guides only,UNCALCULATED — verify before ordering,False,2
+Galvanized open steel grating,#edba20,Bar section / aperture / panel cuts TBD; 40 mm visual depth,UNCALCULATED — verify before ordering,False,307
+Flush transition covers,#d23764,Width / thickness / bearing / movement gap TBD,UNCALCULATED — verify before ordering,False,9
+Lift base plates,#7b5145,300 × 300 × 20 mm — inherited visual example; design TBD,UNCALCULATED — verify before ordering,False,2
+Lift end / splice / gusset plates,#a58e4b,16 mm visual example; shape / thickness / steel grade TBD,UNCALCULATED — verify before ordering,False,20
+Steel-to-RCC bearing / seat plates,#677eaa,Plate / stiffener / grout / anchors TBD,UNCALCULATED — verify before ordering,False,18
+Structural bolt graphics,#a34727,M20 visual examples; actual sizes / count / grade TBD,UNCALCULATED — verify before ordering,False,128
+Nut graphics,#654ab0,Match engineered bolt diameter / grade; M20 graphic only,UNCALCULATED — verify before ordering,False,64
+Washer graphics,#51a2bf,Match engineered bolt / nut assembly; graphic only,UNCALCULATED — verify before ordering,False,64
+Concrete anchor markers,#c73428,System / diameter / count / embedment / edge distances TBD,UNCALCULATED — verify before ordering,False,34
+Weld-location markers,#323d49,Welds / consumables / procedure / inspection TBD,UNCALCULATED — verify before ordering,False,14
+Walkway guards / rails,#277b8c,Post / rail / infill / fixings / finish TBD,UNCALCULATED — verify before ordering,False,334
+Shaft enclosure / cap,#68c5c8,Cladding / fire performance / frame / fixings TBD,UNCALCULATED — verify before ordering,False,21
+Lift doors / equipment package,#577caa,1780 × 1500 mm clear; doors 800 × 2100 mm; supplier GA pending,UNCALCULATED — verify before ordering,False,28
+New RCC pit / plinth base,#95907d,Pit 1350 mm below landing; concrete / reinforcement / foundation TBD,UNCALCULATED — verify before ordering,False,15
+Ground frame RCC bearings,#be9474,Bearing / base extents / rebar / pit-footing interface TBD,UNCALCULATED — verify before ordering,False,2

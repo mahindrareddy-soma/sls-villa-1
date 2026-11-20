@@ -1,0 +1,36 @@
+{
+  "sourceSHA256": "b5ccc630e84adb33504a396425e1490414f9bd12316fe81a81f6d1e3574c586a",
+  "floors": [
+    {
+      "floor": 1,
+      "rearDoorP05GapMM": 228.6,
+      "cupboardWidthMM": 1791.4,
+      "cupboardDoorGapMM": 50.0,
+      "sitoutWindowWidthMM": 1236.4,
+      "P10GapMM": 228.6
+    },
+    {
+      "floor": 2,
+      "rearDoorP05GapMM": 228.6,
+      "cupboardWidthMM": 1791.4,
+      "cupboardDoorGapMM": 50.0,
+      "sitoutWindowWidthMM": 1236.4,
+      "P10GapMM": 228.6
+    }
+  ],
+  "bedroom1BathroomNorthReturnMM": 228.6,
+  "bedroom1BathroomDoorShiftSouthMM": 178.6,
+  "masterSouthWidthMM": 1186.4,
+  "masterSouthOppositePinMM": 0,
+  "masterSouthP02PinMM": 228.6,
+  "masterWestWidthMM": 1486.4,
+  "masterWestP06PinMM": 228.6,
+  "apertureClashes": [],
+  "viewerBrowser": "passed",
+  "drawingSourceHashes": "current",
+  "pdfPages": [
+    4,
+    4,
+    25
+  ]
+}

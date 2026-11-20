@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "northSizeMM": [
+    1524,
+    1524
+  ],
+  "westSizeMM": [
+    914.4,
+    1524
+  ],
+  "sillAboveFFLMM": 900,
+  "northHeadAboveFFLMM": 2424,
+  "eastJambRetained": true,
+  "expandedWestMM": 304.8,
+  "clearMasonryAndPaintAperture": true,
+  "graniteUpdated": true,
+  "P11GraniteClearanceMM": 20.0,
+  "changedGraphics": 15,
+  "allOtherObjectsExactlyRetained": true,
+  "totalObjects": 7088,
+  "glbNodeCount": 7088
+}

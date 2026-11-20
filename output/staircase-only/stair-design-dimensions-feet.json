@@ -1,0 +1,18 @@
+{
+  "riserFeet": 0.5960192475940507,
+  "totalRiseFeet": 10.728346456692911,
+  "firstTreadGoingFeet": 1.7238188976377995,
+  "firstTreadP05GapFeet": 3.0,
+  "lowerGoingFeet": 1.0438188976377951,
+  "upperGoingFeet": 0.9908136482939631,
+  "landingFeet": [
+    3.0,
+    6.797900262467191
+  ],
+  "footprintFeet": [
+    13.681102362204724,
+    7.017716535433071
+  ],
+  "source": "output/villa-002-model.json",
+  "modelEdited": false
+}

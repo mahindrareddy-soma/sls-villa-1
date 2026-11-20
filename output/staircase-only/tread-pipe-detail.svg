@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="950" viewBox="0 0 1500 950"><rect width="1500" height="950" fill="#f5f7f9"/>
+<text x="40" y="50" font-family="Arial,sans-serif" font-size="28" fill="#213747">CUT TREAD-SUPPORT RHS | STEEL ONLY</text>
+<text x="40" y="88" font-family="Arial,sans-serif" font-size="20" fill="#213747">150 mm along stringer × 100 mm across stair · 4 mm wall · level top / sloped bottom</text>
+<polygon points="100,713.5424131558103 235.0,636.4575868441897 235.0,585.7500000000002 100,585.7500000000002" fill="#8cabbc" stroke="#29495d" stroke-width="3"/>
+<line x1="40" y1="738.209557575529" x2="350" y2="610.7626447403161" stroke="#253e4e" stroke-width="28"/>
+<rect x="24.32980000000002" y="567.7500000000002" width="36.0" height="18.0" fill="#7795a7" stroke="#314e60"/><rect x="27.02980000000002" y="570.4500000000003" width="30.6" height="12.6" fill="#f5f7f9"/>
+<rect x="274.67019999999997" y="567.7500000000002" width="36.0" height="18.0" fill="#7795a7" stroke="#314e60"/><rect x="277.37019999999995" y="570.4500000000003" width="30.6" height="12.6" fill="#f5f7f9"/>
+<text x="100" y="145" font-family="Arial,sans-serif" font-size="22" fill="#213747">LOWER STRINGER</text>
+<text x="100" y="190" font-family="Arial,sans-serif" font-size="20" fill="#213747">Slope cut: 29.73°</text>
+<text x="100" y="230" font-family="Arial,sans-serif" font-size="20" fill="#213747">Top cut horizontal</text>
+<text x="100" y="275" font-family="Arial,sans-serif" font-size="17" fill="#213747">Pipe axis upright; hollow 4 mm walls</text>
+<text x="100" y="325" font-family="Arial,sans-serif" font-size="16" fill="#213747">Support heights vary to meet fixed riser levels.</text>
+<rect x="420" y="455" width="195.0" height="130.0" fill="#647f91"/><rect x="425.2" y="460.2" width="184.6" height="119.60000000000001" fill="#f5f7f9"/>
+<text x="420" y="620" font-family="Arial,sans-serif" font-size="16" fill="#213747">150 mm along stringer</text>
+<text x="420" y="649" font-family="Arial,sans-serif" font-size="16" fill="#213747">100 mm across stair</text>
+<text x="100" y="805" font-family="Arial,sans-serif" font-size="18" fill="#213747">Open RHS frame only; no tread board.</text>
+<polygon points="800,634.3956953642385 935.0,715.6043046357615 935.0,575.6429713750078 800,575.6429713750078" fill="#8cabbc" stroke="#29495d" stroke-width="3"/>
+<line x1="740" y1="608.408940397351" x2="1050" y2="742.6738410596026" stroke="#253e4e" stroke-width="28"/>
+<rect x="731.6" y="557.6429713750078" width="36.0" height="18.0" fill="#7795a7" stroke="#314e60"/><rect x="734.3000000000001" y="560.3429713750079" width="30.6" height="12.6" fill="#f5f7f9"/>
+<rect x="967.4" y="557.6429713750078" width="36.0" height="18.0" fill="#7795a7" stroke="#314e60"/><rect x="970.1" y="560.3429713750079" width="30.6" height="12.6" fill="#f5f7f9"/>
+<text x="800" y="145" font-family="Arial,sans-serif" font-size="22" fill="#213747">UPPER STRINGER</text>
+<text x="800" y="190" font-family="Arial,sans-serif" font-size="20" fill="#213747">Slope cut: 31.03°</text>
+<text x="800" y="230" font-family="Arial,sans-serif" font-size="20" fill="#213747">Top cut horizontal</text>
+<text x="800" y="275" font-family="Arial,sans-serif" font-size="17" fill="#213747">Pipe axis upright; hollow 4 mm walls</text>
+<text x="800" y="325" font-family="Arial,sans-serif" font-size="16" fill="#213747">Support heights vary to meet fixed riser levels.</text>
+<rect x="1120" y="455" width="195.0" height="130.0" fill="#647f91"/><rect x="1125.2" y="460.2" width="184.6" height="119.60000000000001" fill="#f5f7f9"/>
+<text x="1120" y="620" font-family="Arial,sans-serif" font-size="16" fill="#213747">150 mm along stringer</text>
+<text x="1120" y="649" font-family="Arial,sans-serif" font-size="16" fill="#213747">100 mm across stair</text>
+<text x="800" y="805" font-family="Arial,sans-serif" font-size="18" fill="#213747">Open RHS frame only; no tread board.</text>
+<text x="40" y="912" font-family="Arial,sans-serif" font-size="17" fill="#213747">Angles generated from current member endpoints. Tube lengths, weld prep and joint reinforcement are not released fabrication details.</text>
+</svg>

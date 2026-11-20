@@ -1,0 +1,93 @@
+{
+  "status": "passed",
+  "sourceSHA256": "a7b04d89dd5b49a9aca4df8f249a185c6329106c44b11689cdb6bec4b4dbc4ab",
+  "modelObjects": 7288,
+  "rearBathroomLayout": [
+    {
+      "floor": 1,
+      "roomBoundsLocal": [
+        0.2016,
+        2.9500000000000006,
+        0.2016,
+        1.875
+      ],
+      "toiletBayLocalX": [
+        2.0356000000000005,
+        2.9500000000000006
+      ],
+      "toiletOutletLocal": [
+        2.492800000000001,
+        4.095,
+        0.2016
+      ],
+      "handwashLocalX": 1.6250000000000004,
+      "handwashDrainLocalZ": 0.4396,
+      "showerLocalX": [
+        0.2016,
+        1.12
+      ],
+      "showerNorthEntryWidth": 0.75,
+      "showerEntryLocalZ": [
+        1.125,
+        1.875
+      ],
+      "showerTapLocalX": 0.6608,
+      "showerDrainLocalXZ": [
+        0.6608,
+        0.7416
+      ]
+    },
+    {
+      "floor": 2,
+      "roomBoundsLocal": [
+        0.2016,
+        2.9500000000000006,
+        0.2016,
+        1.875
+      ],
+      "toiletBayLocalX": [
+        2.0356000000000005,
+        2.9500000000000006
+      ],
+      "toiletOutletLocal": [
+        2.492800000000001,
+        7.244999999999999,
+        0.2016
+      ],
+      "handwashLocalX": 1.6250000000000004,
+      "handwashDrainLocalZ": 0.4396,
+      "showerLocalX": [
+        0.2016,
+        1.12
+      ],
+      "showerNorthEntryWidth": 0.75,
+      "showerEntryLocalZ": [
+        1.125,
+        1.875
+      ],
+      "showerTapLocalX": 0.6608,
+      "showerDrainLocalXZ": [
+        0.6608,
+        0.7416
+      ]
+    }
+  ],
+  "toiletOutletsAndStacksAligned": true,
+  "separateSoilAndGreywaterNetworksConnected": true,
+  "closestRevisedPipeToOtherSystemMM": 21.0,
+  "closestSouthPipeToShadeSteelOrParapetMM": 11.8,
+  "siteCoordination": [
+    "Wall-hung carrier and outlet fitting",
+    "Pipe sleeves, traps and vent connections",
+    "Shower waterproofing and glass hardware"
+  ],
+  "GLBSynchronized": true,
+  "viewerBrowserCheck": {
+    "rearBathroomViews": [
+      1,
+      2
+    ],
+    "exposedSoilOffsetVisible": true,
+    "separateBuriedGreywaterVisible": true
+  }
+}

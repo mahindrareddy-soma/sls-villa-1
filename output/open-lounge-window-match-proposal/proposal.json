@@ -1,0 +1,78 @@
+{
+  "status": "IMPLEMENTED \u2014 owner selected opposite 2109.6 x 1200 mm window and explicitly approved equal-size west-window Vastu exception",
+  "currentWest": {
+    "name": "Open lounge west window \u2022 0.914 \u00d7 1.524 m",
+    "p": [
+      11.040000000000001,
+      8.681999999999999,
+      14.968734313099041
+    ],
+    "s": [
+      0.04,
+      1.524,
+      0.9144
+    ],
+    "mat": "glass",
+    "floor": 2,
+    "kind": "opening",
+    "rot": 0,
+    "plinthAlignmentReference": "Villa 01 SD-4 R0; plan coordination only"
+  },
+  "options": [
+    {
+      "reference": "Sit-out east window \u2022 2.110 \u00d7 1.200 m",
+      "widthMM": 2109.6,
+      "heightMM": 1200.0,
+      "sillAboveFFLMM": 900,
+      "targetWestPanePosition": [
+        11.040000000000001,
+        8.52,
+        13.831534313099041
+      ],
+      "targetWestPaneSize": [
+        0.04,
+        1.2,
+        2.1096
+      ],
+      "localNorthSouthInterval": [
+        8.107800000000001,
+        10.217400000000001
+      ],
+      "requiredCoordination": [
+        "Masonry and painted-finish opening moved/resized",
+        "Six glass/frame graphics follow reference geometry",
+        "Four granite lining pieces follow",
+        "Individual west chajja follows revised span/head; existing projection retained"
+      ]
+    },
+    {
+      "reference": "Lounge 2 east window \u2022 1.500 \u00d7 1.200 m",
+      "widthMM": 1500.0,
+      "heightMM": 1200.0,
+      "sillAboveFFLMM": 900,
+      "targetWestPanePosition": [
+        11.040000000000001,
+        8.52,
+        11.29593431309904
+      ],
+      "targetWestPaneSize": [
+        0.04,
+        1.2,
+        1.5
+      ],
+      "localNorthSouthInterval": [
+        5.877,
+        7.377
+      ],
+      "requiredCoordination": [
+        "Masonry and painted-finish opening moved/resized",
+        "Six glass/frame graphics follow reference geometry",
+        "Four granite lining pieces follow",
+        "Individual west chajja follows revised span/head; existing projection retained"
+      ]
+    }
+  ],
+  "vastu": "Equal-size west/east windows depart from traditional smaller-west-window preference. AGENTS.md requires explicit approval before applying a new exception. Traditional belief, not scientific certification.",
+  "source": "https://www.livevaastu.com/vastu-for-windows",
+  "selectedOption": 0
+}

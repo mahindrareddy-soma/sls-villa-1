@@ -1,0 +1,21 @@
+# Steel option — lower S1 omitted, terrace S1 retained
+
+{
+  "lowerS1RemovedFloors": [
+    0,
+    1,
+    2
+  ],
+  "S1RetainedFloor": 3,
+  "existingBeamDepthMM": 900,
+  "lowerWall": "Red brick infill; location reference only, no support reactions assigned",
+  "support": "Lower east side steel beams connect directly to existing RCC beams; all reactions/connections unverified",
+  "removedS1LengthM": 8.546,
+  "netSelectedSteelSubtotalKg": 2536.4703493441953,
+  "mainVillaModified": false,
+  "vastu": "Approved shaft location/directions retained; no new traditional directional exception. Not scientific structural evidence."
+}
+
+Existing RCC beams now show owner-confirmed900 mm depth;230 mm width remains provisional. Lower steel beams require engineered direct RCC connections (moment/shear/uplift/lateral restraint and RCC torsion); red-brick wall is not structural support. Terrace S1 still requires designed bearing/force transfer on its terrace RCC beam. No anchorage, weld or foundation design provided. Ground steel top+624 mm versus RCC top+600 mm remains a junction to resolve. Existing P12 and all other shaft/balcony members retained; main villa unchanged.
+
+Selected main steel estimate now 2536.5 kg; incomplete and unverified. Reconcile supplier GA/reactions, frame stability, P12/beam/foundation capacities, pit/footing interface, first B1 post locations and inherited car/landing clash. Wall is a20 mm symbolic location plane, not prescribed masonry thickness.

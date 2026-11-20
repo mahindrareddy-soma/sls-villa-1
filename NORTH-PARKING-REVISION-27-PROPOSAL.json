@@ -1,0 +1,125 @@
+{
+  "status": "implemented",
+  "northWall": {
+    "height": 0.6,
+    "thickness": 0.15
+  },
+  "pedestrianGate": {
+    "clearWidth": 1.2,
+    "centreX": 6.1775,
+    "xInterval": [
+      5.5863283415045295,
+      6.768671658495471
+    ],
+    "alignment": "exact main-entrance centreline"
+  },
+  "vehicleGate": {
+    "clearWidthAlongBoundary": 8.1,
+    "xInterval": [
+      6.9657288779939615,
+      14.946546267682812
+    ],
+    "position": "west of pedestrian gate",
+    "operation": "six folding leaves shown closed; hardware and stack travel require design"
+  },
+  "bays": [
+    {
+      "number": 1,
+      "bounds": [
+        6.9657288779939615,
+        16.966220785227215,
+        9.626001341223578,
+        21.466220785227215
+      ],
+      "clearSize": [
+        2.6602724632296164,
+        4.5
+      ],
+      "carSize": [
+        1.75,
+        4.2
+      ],
+      "facing": "north",
+      "rearGapToHouseNorth": 1.1070864721281737
+    },
+    {
+      "number": 2,
+      "bounds": [
+        9.626001341223578,
+        16.504755270391893,
+        12.286273804453195,
+        21.004755270391893
+      ],
+      "clearSize": [
+        2.6602724632296173,
+        4.5
+      ],
+      "carSize": [
+        1.75,
+        4.2
+      ],
+      "facing": "north",
+      "rearGapToHouseNorth": 0.6456209572928522
+    },
+    {
+      "number": 3,
+      "bounds": [
+        12.286273804453195,
+        16.043289755556575,
+        14.946546267682812,
+        20.543289755556575
+      ],
+      "clearSize": [
+        2.6602724632296173,
+        4.5
+      ],
+      "carSize": [
+        1.75,
+        4.2
+      ],
+      "facing": "north",
+      "rearGapToHouseNorth": null
+    }
+  ],
+  "parkingAtPlotEdge": true,
+  "utility": {
+    "shoeStorageBounds": [
+      7.085728877993962,
+      15.909134313099042,
+      8.515728877993961,
+      16.209134313099042
+    ],
+    "evCycleProvisionBounds": [
+      11.4482,
+      14.20913431309904,
+      14.746546267682813,
+      15.893289755556575
+    ],
+    "continuousStrip": false,
+    "minimumStripBesideHouse": 0.6456209572928522
+  },
+  "canopy": {
+    "attachment": "house north facade below first-floor slab; independent west perimeter support",
+    "xInterval": [
+      6.845728877993961,
+      15.066546267682812
+    ],
+    "southZ": 15.859134313099041,
+    "coversVehicleGate": true,
+    "material": "lightweight roof on conceptual steel",
+    "houseEdgeHeight": 3.5,
+    "gateEdgeHeightRange": [
+      3.0639442506435155,
+      3.1637662292970132
+    ]
+  },
+  "vastuExceptionsApproved": [
+    "attached north parking canopy extending over boundary vehicle gate"
+  ],
+  "limitations": [
+    "Three compact cars illustrated at 1750 \u00d7 4200 mm; larger vehicles require a new fit check.",
+    "Middle-bay rear strip is approximately 646 mm, not a continuous generous passage; utility provision is concentrated near entrance and beyond northwest corner.",
+    "Gate folding travel, road manoeuvring, canopy wind loads, drainage, supports and attachments require detailed design.",
+    "EV and cycle area is reserved space, not an installed charger or a fourth car bay."
+  ]
+}

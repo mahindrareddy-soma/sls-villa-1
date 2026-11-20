@@ -1,0 +1,27 @@
+# Villa design preferences
+
+For all current and future design changes, review alignment with traditional Vastu guidance before applying changes. Alert the user to any conflict or uncertain compliance and obtain explicit approval before implementing that exception. This requirement was explicitly requested by the user. Distinguish traditional guidance from scientifically established effects; do not claim universal Vastu certification. Preserve previously approved exceptions and do not re-request approval for them.
+
+Model orientation: +Z is north (entrance), -Z south, -X east, +X west. Kitchen east boundary is x=0.15; west boundary is x=3.55. P04 is at its northeast/dining corner; P05 is at its northwest/guest-bedroom corner.
+
+## Approved exceptions and clarification
+
+The user confirmed the relocated east window belongs immediately south of the northeast pillar P04. The user approved retaining the south door because it serves only the utility, and accepted the northeast breakfast counter with open underside. Do not ask for those approvals again. The user requested a 4 × 3 ft south window. It is modeled as 1219.2 × 914.4 mm with 1200 mm sill, 100 mm beside the utility door. Its area is slightly smaller than the east window. Reviewed guidance specifies smaller south windows but no fixed numeric maximum; do not present the chosen dimensions as prescribed Vastu measurements.
+
+The user explicitly approved the guest-bedroom north-wall TV facing the bed as a Vastu exception. Implemented with a console below, centred on the bed. Do not request this approval again.
+
+The user explicitly approved the east-side external lift Vastu uncertainty for dining revision 13. Maximum overall lift enclosure is 5 × 5 ft (1524 mm square), with a 1 ft clear gap north of P04's north face and entrance into dining. Preserve this approval; do not request it again.
+
+Drawing/pooja revision 14: the user clarified that the pooja entrance was already on its west side. Preserve that existing entry direction; replacing its wall with full-side paired hinged doors is a change to the existing entrance, not a newly relocated west entry. Do not re-request approval merely for retaining it.
+
+Living revision 15: user approved north-wall TV, no north window, south/west L sofa with clear passage behind the north-facing south sofa and east-facing return against the west wall, and explicitly authorized the remaining large-west-window and west-garden-door Vastu uncertainties. Preserve this approval and do not ask again. Revision 16 correction: passage runs across south wall, 1150 mm clear to preserve the full garden doorway; west window north edge is 609.6 mm from northwest internal corner.
+
+
+First-floor Lounge 1 revision 20: the user explicitly approved the sofa with its back toward the relocated east window and the swing directly beneath the P08–P09 beam as traditional Vastu exceptions. Preserve these approvals and do not ask again. Swing platform is 6 × 3 ft (1828.8 × 914.4 mm), its nearest/east edge 2 ft (609.6 mm) from P08 west face, and its top 3 ft (914.4 mm) above first-floor finished level. Beam and suspension are indicative and require structural design.
+
+Lounge 1 revision 21 replaces the approved east-backed sofa with a smaller east single chair facing west, back flush with the east wall just north of the lift, and an opposing west single chair facing east with walking space behind it. This retains the prior east-backed seating exception; do not re-request it. The table is centred between the chairs and aligned with the unchanged swing centreline.
+
+First-floor master bedroom revision 24: the user explicitly approved the north-wall TV directly opposite the bed and adjoining cupboards toward the west as Vastu exceptions. Preserve this approval and do not ask again. TV is centred on bed at x=5365 mm; console width 1600 mm, depth 300 mm. North cupboards extend west from x=6165 to 7595 mm, 300 mm deep and 2400 mm high.
+
+
+Exterior revision 25: user approved the suggested lighter northeast treatment (uncovered deck, low solid planter edging and open guards, low planting) and retaining the south/west MS-frame terracotta canopy as a traditional Vastu exception. Do not request this approval again. South deck depth only is 5 ft; west deck uses space between house and new wall. User finally CORRECTED wall direction: SOUTH TO NORTH from PLOT southwest corner, parallel to EAST boundary. This supersedes earlier north-wall-parallel requests. The 150 mm wall is placed just inside the plot, ending beyond the living garden doorway; top 3 ft above deck, continuous over backyard.

@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "totalObjects": 7087,
+  "unchangedOutOfScopeObjects": 7051,
+  "constructionOpeningsVestibuleStorageOtherRoomsAndFloorsExactlyRetained": true,
+  "clearancesMM": {
+    "southCupboardToWestBed": 750,
+    "cupboardFrontToEastBedHead": 736.2,
+    "betweenBedEndsAndSide": 1053.4,
+    "deskFrontToWestBed": 706.2,
+    "deskChairUseReservation": 700,
+    "eastBedFootToNorthWall": 30,
+    "westBedToWestWindowSouthGranite": 153.4,
+    "entryPassage": 1185
+  },
+  "routeTest": "750 mm diameter disc reaches both beds and desk approach from vestibule on 20 mm grid; static furniture only",
+  "routeGridReachedPoints": 3478,
+  "fanPointWithinWestBedPlan": true,
+  "idempotent": true,
+  "glbGeometrySynchronized": true,
+  "limitations": [
+    "Ages unknown; not infant sleep furniture.",
+    "North window protection pending; east bed foot only 30 mm from north wall.",
+    "Fan airflow, product safety, fixing design and chair fit not certified."
+  ],
+  "viewerBrowserCheck": {
+    "pageErrors": [],
+    "canvasCount": 1,
+    "bedroomModeRenders": true
+  }
+}

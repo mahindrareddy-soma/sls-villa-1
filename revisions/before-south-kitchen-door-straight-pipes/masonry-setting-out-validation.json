@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "pages": 4,
+  "oneFloorPerPage": true,
+  "pageSize": "A2 landscape",
+  "printScale": "1:50 at 100%",
+  "directDimensions": true,
+  "idLabels": false,
+  "schedules": false,
+  "groundFloorNonBrickPoojaAndExternalWetRoomWallsExcluded": true,
+  "directions": "N up, E right, S down, W left",
+  "presentationMirrored": true,
+  "sourceModelUnchanged": true,
+  "sourceSHA256": "4d6a163d5c80738dbcb1a10cdefb6b7d6118a70f30705c12bd4294114f30dc92",
+  "wallRuns": 50,
+  "openings": 44,
+  "visualReview": "All four latest rendered pages inspected; annotation backgrounds avoid masonry"
+}
