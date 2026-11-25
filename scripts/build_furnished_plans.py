@@ -85,6 +85,8 @@ def build(proposal=True):
         m, proposal_notes = apply(m)
     ox, oz = m['buildingOrigin']
     levels = m['levels']
+    from scripts.bathroom_survey_beam_overlay import load as load_bathroom_beams
+    bathroom_beams,beam_audit=load_bathroom_beams() if proposal else ({},{})
     names = ['Ground floor', 'First floor', 'Second floor', 'Terrace']
     geometry_cache = [geometry(o) for o in m['objects']]
     cards, audit = [], []
@@ -104,7 +106,7 @@ def build(proposal=True):
         x,y=point(x,z)
         return f'<text class="room-label" x="{x}" y="{y}" text-anchor="middle" font-size="{size}">{html.escape(name)}</text>'
     for f,title in enumerate(names):
-        layers = {k:[] for k in ('base','edge','furniture','walls','openings','stairs','columns','labels')}
+        layers = {k:[] for k in ('base','edge','bathroom-beams','furniture','walls','openings','stairs','columns','labels')}
         counts = {k:0 for k in layers}
         furniture = []
         for i,o in enumerate(m['objects']):
@@ -173,9 +175,20 @@ def build(proposal=True):
             layers['labels'].append(label(5.7,4.835,'50 mm flight gap',9))
             x,y=point(4.619264+.1143,3.6957)
             layers['labels'].append(f'<g><circle cx="{x}" cy="{y}" r="14" fill="none" stroke="#aa632e" stroke-width="1.3"/><text x="{x-18}" y="{y-20}" text-anchor="end" font-size="10" fill="#aa632e">9 × 9 inch door joint</text></g>')
-        content=''.join(f'<g data-layer="{k}">{"".join(layers[k])}</g>' for k in ('base','edge','furniture','walls','openings','stairs','columns','labels'))
+        for beam in bathroom_beams.get(f,[]):
+            ref=' · UNCONFIRMED SECOND-FLOOR REFERENCE' if beam['reference_only'] else ' · first-floor survey reference'
+            title_text=f"{beam['beam']} · {beam['bathroom']} · 241.3 mm wide{ref} · exact provisional survey position"
+            points=[(x/1000,z/1000) for x,z in beam['polygon_mm']]
+            layers['bathroom-beams'].append(shape(points,'#c5c8cd','#737b83',title_text,'survey-beam',beam['reference_only']))
+            counts['bathroom-beams']+=1
+            x,y=point(*beam['label_local_m'])
+            layers['labels'].append(f'<text class="room-label survey-beam-label" x="{x}" y="{y+2.5}" text-anchor="middle" font-size="8">{beam["beam"]}</text>')
+        content=''.join(f'<g data-layer="{k}">{"".join(layers[k])}</g>' for k in ('base','edge','bathroom-beams','furniture','walls','openings','stairs','columns','labels'))
         svg=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 960" role="img" aria-label="{title} furnished plan"><rect width="720" height="960" fill="#fffef9"/>{content}<g fill="#344b40"><path d="M650 100v-45m0 0-7 14m7-14 7 14" fill="none" stroke="#344b40" stroke-width="1.8"/><text x="650" y="43" text-anchor="middle" font-size="13">N</text><text x="677" y="81" font-size="10">E</text></g><path d="M55 920h180m-180-5v10m60-10v10m60-10v10m60-10v10" stroke="#344b40"/><g font-size="11" fill="#607364"><text x="55" y="944">0</text><text x="115" y="944">1</text><text x="175" y="944">2</text><text x="235" y="944">3 m</text></g></svg>'
         detail = '<div class="proposal-details"><b>Ground-floor proposal dimensions</b><br>Bedroom north wall: north face Z3810; body 100 mm; inside offset retained.<br>Opposite bedroom-door jamb: 228.6 × 228.6 mm; remaining north-wall run 100 mm thick. P05 stub retained at 225 × 100 mm.<br>Divider: bedroom face X3650; thickness 100 mm; offset on kitchen side.<br>Utility door: X1807–2721.4, aperture 914.4 mm; 228.6 mm to west cupboard body (176.6 mm to its handle).<br>Kitchen south window: X727.2–1578.4, width 851.2 mm; wall to door 228.6 mm.<br>TV unit: width 1542.136 mm, against the thickened jamb and bedroom wall. West kitchen cupboards: backs flush to divider; south counter stops 50 mm before door.<br>Lower stair flight starts at bedroom wall face Z3810 without overlap; flight gap reduced to 50 mm. Landing west edge meets wall X7596.4.<br>Guest south window: X3650–4187.6, reduced width 537.6 mm; other jamb retained. Divider/window junction resolved.</div>' if proposal_notes and f==0 else ''
+        if f in bathroom_beams:
+            status='First floor: surveyed slab-level beam references.' if f==1 else 'Second floor: dashed ST1 reference only; beams at this slab are unconfirmed.'
+            detail += '<div class="proposal-details beam-notes"><b>Grey bathroom beams</b><br>'+status+' Width 241.3 mm. Survey positions retained, so offsets from existing 4-inch partitions remain visible. B1/B2/B3 at 9-inch external walls are omitted. Display layer only; wall/opening sizes unchanged.</div>'
         cards.append(f'<article data-floor="{f}"><div class="sheet-head"><h2>{title}</h2><span>FFL +{levels[f]:.3f} m</span></div><div class="drawing">{svg}</div><div class="sheet-foot">North up · East right <span>{counts["furniture"]} furniture parts</span></div>{detail}</article>')
         audit.append(dict(floor=f,name=title,counts=counts))
     xs, ys = zip(*projected_points)
@@ -190,6 +203,8 @@ def build(proposal=True):
         out=out.replace('Current modeled layout ·','Proposed wall and door revision ·')
         out=out.replace('Projected directly from the current villa model. Furniture and fittings retain their modeled positions and sizes.','2D wall/door proposal derived from the current villa model. Specified column sizes, adjoining masonry ends, ground-floor furniture, kitchen openings and stair surfaces have been adjusted for review; other furniture retains its existing location.')
         (ROOT/'output/furnished-wall-proposal-validation.json').write_text(json.dumps(proposal_notes,indent=2))
+    if proposal:
+        (ROOT/'output/bathroom-survey-beam-overlay-validation.json').write_text(json.dumps(beam_audit,indent=2)+'\n')
     path=ROOT/'output/Villa-Furnished-Plans.html';path.write_text(out)
     (ROOT/'output/furnished-plans-validation.json').write_text(json.dumps(dict(sourceSHA256=digest,modelObjects=len(approved_model['objects']),projectedObjects=len(m['objects']),proposal=bool(proposal_notes),floors=audit),indent=2))
     assert hashlib.sha256(source.read_bytes()).hexdigest()==digest

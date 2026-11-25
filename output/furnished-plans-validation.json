@@ -10,6 +10,7 @@
       "counts": {
         "base": 36,
         "edge": 45,
+        "bathroom-beams": 0,
         "furniture": 146,
         "walls": 143,
         "openings": 98,
@@ -24,6 +25,7 @@
       "counts": {
         "base": 16,
         "edge": 92,
+        "bathroom-beams": 5,
         "furniture": 104,
         "walls": 112,
         "openings": 124,
@@ -38,6 +40,7 @@
       "counts": {
         "base": 17,
         "edge": 100,
+        "bathroom-beams": 2,
         "furniture": 79,
         "walls": 94,
         "openings": 87,
@@ -52,6 +55,7 @@
       "counts": {
         "base": 259,
         "edge": 428,
+        "bathroom-beams": 0,
         "furniture": 0,
         "walls": 10,
         "openings": 21,

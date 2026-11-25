@@ -24,3 +24,7 @@ Validation: `output/furnished-wall-proposal-validation.json` records numeric geo
 ## Survey column-size correction, 25 November 2026
 
 Owner authorized per-dimension survey corrections only where deviation exceeds 25.4 mm, with adjoining wall coordination. Ten columns / ten dimensions corrected; P5/P9 and every dimension within tolerance retained. Column centers fixed. West stair-back wall south endpoint extends 34.5 mm to revised P6 north face; 24 other wall strips already covered behind reduced columns. Private 2D proposal only; canonical JSON/GLB, 3D and issued drawings remain held. See [COLUMN-SIZES-2D-SURVEY.md](COLUMN-SIZES-2D-SURVEY.md) and `output/column-sizes-2d-survey-validation.json`. New hook `scripts/furnished_survey_columns.py` runs after existing furniture/stair refinements; column footprints paint over walls.
+
+## Grey bathroom survey-beam overlay, 25 November 2026
+
+Grey 241.3 mm survey-position beam footprints added as an SVG-only layer at internal 4-inch bathroom partitions. First floor: B9/B10 around rear ST1 and B7/B8/B11 around western ST2; B1/B2/B3 omitted at 9-inch exterior walls. Second-floor rear repeats only ST1 B9/B10 as dashed unconfirmed slab references. Bathroom beams checkbox and identifying tooltips added; exact survey offsets remain visible. Architectural and survey geometry, 3D and issued drawings unchanged. See BATHROOM-SURVEY-BEAM-OVERLAY.md and output/bathroom-survey-beam-overlay-validation.json.

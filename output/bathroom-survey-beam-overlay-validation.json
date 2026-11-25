@@ -1,0 +1,210 @@
+{
+  "source": "output/structural-survey-2026-11-25/structural-geometry.json",
+  "sourceSHA256": "4bb8c318fa78b8c15d2dede09b3b8da0a77c287ad4c12bd30ce07544b8af6793",
+  "scope": "SVG overlay only; no model geometry mutation",
+  "units": "mm",
+  "beamWidthMM": 241.3,
+  "registration": "Exact survey coordinates, same SE origin; no movement to fit bathroom walls. Cropped only along run length at bay junctions.",
+  "omittedExteriorWallBeams": [
+    "B1",
+    "B2",
+    "B3"
+  ],
+  "floors": {
+    "1": [
+      {
+        "beam": "B9",
+        "bathroom": "Rear bathroom / ST1",
+        "polygon_mm": [
+          [
+            2730.5,
+            1968.5
+          ],
+          [
+            2730.5,
+            0
+          ],
+          [
+            2971.8,
+            0
+          ],
+          [
+            2971.8,
+            1968.5
+          ]
+        ],
+        "label_local_m": [
+          2.85115,
+          1.15
+        ],
+        "reference_only": false
+      },
+      {
+        "beam": "B10",
+        "bathroom": "Rear bathroom / ST1",
+        "polygon_mm": [
+          [
+            0,
+            1727.2
+          ],
+          [
+            2971.8,
+            1727.2
+          ],
+          [
+            2971.8,
+            1968.5
+          ],
+          [
+            0,
+            1968.5
+          ]
+        ],
+        "label_local_m": [
+          1.55,
+          1.84785
+        ],
+        "reference_only": false
+      },
+      {
+        "beam": "B7",
+        "bathroom": "Bedroom 1 bathroom / ST2",
+        "polygon_mm": [
+          [
+            4749.800000000001,
+            7162.8
+          ],
+          [
+            7785.1,
+            7162.8
+          ],
+          [
+            7785.1,
+            7404.1
+          ],
+          [
+            4749.800000000001,
+            7404.1
+          ]
+        ],
+        "label_local_m": [
+          6.2,
+          7.28345
+        ],
+        "reference_only": false
+      },
+      {
+        "beam": "B8",
+        "bathroom": "Bedroom 1 bathroom / ST2",
+        "polygon_mm": [
+          [
+            4749.800000000001,
+            5886.450000000001
+          ],
+          [
+            7785.100000000001,
+            5886.450000000001
+          ],
+          [
+            7785.100000000001,
+            6127.750000000001
+          ],
+          [
+            4749.800000000001,
+            6127.750000000001
+          ]
+        ],
+        "label_local_m": [
+          6.2,
+          6.0071
+        ],
+        "reference_only": false
+      },
+      {
+        "beam": "B11",
+        "bathroom": "Bedroom 1 bathroom / ST2",
+        "polygon_mm": [
+          [
+            4749.8,
+            5886.45
+          ],
+          [
+            4991.1,
+            5886.45
+          ],
+          [
+            4991.1,
+            7404.1
+          ],
+          [
+            4749.8,
+            7404.1
+          ]
+        ],
+        "label_local_m": [
+          4.87045,
+          6.6
+        ],
+        "reference_only": false
+      }
+    ],
+    "2": [
+      {
+        "beam": "B9",
+        "bathroom": "Rear bathroom / ST1",
+        "polygon_mm": [
+          [
+            2730.5,
+            1968.5
+          ],
+          [
+            2730.5,
+            0
+          ],
+          [
+            2971.8,
+            0
+          ],
+          [
+            2971.8,
+            1968.5
+          ]
+        ],
+        "label_local_m": [
+          2.85115,
+          1.15
+        ],
+        "reference_only": true
+      },
+      {
+        "beam": "B10",
+        "bathroom": "Rear bathroom / ST1",
+        "polygon_mm": [
+          [
+            0,
+            1727.2
+          ],
+          [
+            2971.8,
+            1727.2
+          ],
+          [
+            2971.8,
+            1968.5
+          ],
+          [
+            0,
+            1968.5
+          ]
+        ],
+        "label_local_m": [
+          1.55,
+          1.84785
+        ],
+        "reference_only": true
+      }
+    ]
+  },
+  "firstFloorStatus": "Survey reference at ground roof / first-floor floor structure; unresolved survey closure retained.",
+  "secondFloorStatus": "Repeated ST1 reference only; presence at this slab not survey-confirmed. Dashed outlines distinguish reference. ST2 omitted because no corresponding second-floor bathroom exists."
+}

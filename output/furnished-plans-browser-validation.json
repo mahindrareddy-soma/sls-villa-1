@@ -23,7 +23,16 @@
       "svg": "0.00 -32.02 787.04 1060.65"
     }
   ],
+  "beamCounts": [
+    0,
+    5,
+    2,
+    0
+  ],
   "checks": [
+    "bathroom beam counts 0/5/2/0",
+    "beam/beam-label visibility toggle",
+    "second-floor beams dashed/unconfirmed",
     "four-floor selection",
     "furniture toggle",
     "labels toggle",
