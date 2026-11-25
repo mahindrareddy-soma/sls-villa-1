@@ -5,10 +5,10 @@
 ## References and registration
 
 - Canonical model: `output/villa-002-model.json`, SHA-256 `e9315bbc0279580f362c7ce8ae8cb067821bf4e7598368dc60397136872ac79f`.
-- Current furnished-plan 2D proposal is applied to a private copy using the same existing exporter functions. Its columns match the canonical model exactly; ground, first and second floor column footprints also match.
+- Current furnished-plan 2D proposal is applied to a private copy using the same existing exporter functions. Its column dimensions include the owner-authorized per-dimension 25.4 mm tolerance correction; canonical 3D remains held. Ground, first and second floor corrected column footprints match one another.
 - Origin is the same SE external corner. North is up/east right; +X west/+Y north. Only world-origin subtraction and meters-to-mm conversion are used; no rescaling, alignment shift, rotation or best-fit registration.
 - House-beam comparison is at the ground-floor roof / first-floor floor structure. Architectural context can show GF or first-floor wall sections at FFL +1200 mm. No upper or stair half-landing beam is substituted for the surveyed slab level.
-- Column sizes in the villa model are explicitly tagged **indicative**, not site measurements. The survey is provisional with known perimeter/beam conflicts. This comparison locates differences; neither input is treated as a corrected final record.
+- Canonical column sizes are tagged **indicative**. The current 2D proposal uses survey sizes where each plan dimension differed by more than 25.4 mm, preserving all centers and dimensions within tolerance. The survey is provisional with known perimeter/beam conflicts. This comparison locates differences; neither input is treated as a corrected final record.
 
 ## Overall footprint
 
@@ -44,18 +44,18 @@ Positive ΔX = model farther west; positive ΔY = model farther north. Center of
 
 | Column | Survey E–W × N–S mm | Model E–W × N–S mm | Δ E–W mm | Δ N–S mm |
 |---|---|---|---:|---:|
-| P1 | 228.6 × 381 | 230 × 450 | +1.4 | +69 |
-| P2 | 381 × 241.3 | 450 × 230 | +69 | -11.3 |
-| P3 | 241.3 × 381 | 230 × 450 | -11.3 | +69 |
-| P4 | 228.6 × 381 | 230 × 450 | +1.4 | +69 |
+| P1 | 228.6 × 381 | 230 × 381 | +1.4 | +0 |
+| P2 | 381 × 241.3 | 381 × 230 | +0 | -11.3 |
+| P3 | 241.3 × 381 | 230 × 381 | -11.3 | +0 |
+| P4 | 228.6 × 381 | 230 × 381 | +1.4 | +0 |
 | P5 | 457.2 × 241.3 | 450 × 230 | -7.2 | -11.3 |
-| P6 | 254 × 381 | 230 × 450 | -24 | +69 |
-| P7 | 381 × 228.6 | 450 × 230 | +69 | +1.4 |
-| P8 | 241.3 × 381 | 230 × 450 | -11.3 | +69 |
+| P6 | 254 × 381 | 230 × 381 | -24 | +0 |
+| P7 | 381 × 228.6 | 381 × 230 | +0 | +1.4 |
+| P8 | 241.3 × 381 | 230 × 381 | -11.3 | +0 |
 | P9 | 228.6 × 457.2 | 230 × 450 | +1.4 | -7.2 |
-| P10 | 381 × 228.6 | 450 × 230 | +69 | +1.4 |
-| P11 | 393.7 × 228.6 | 450 × 230 | +56.3 | +1.4 |
-| P12 | 393.7 × 228.6 | 450 × 230 | +56.3 | +1.4 |
+| P10 | 381 × 228.6 | 381 × 230 | +0 | +1.4 |
+| P11 | 393.7 × 228.6 | 393.7 × 230 | +0 | +1.4 |
+| P12 | 393.7 × 228.6 | 393.7 × 230 | +0 | +1.4 |
 
 ## Each measured clear gap
 
@@ -63,16 +63,16 @@ The main delta compares the model to the **raw supplied measurement**, not to a 
 
 | Pair / direction | Raw survey mm | Plotted survey mm | Model mm | Δ raw mm | Δ raw inches |
 |---|---:|---:|---:|---:|---:|
-| P1–P2 west | 4241.8 | 4241.8 | 4235 | -6.8 | -0.2677 |
-| P2–P3 west | 2692.4 | 2692.4 | 2680 | -12.4 | -0.4882 |
-| P1–P4 north | 3048 | 3048 | 3130 | +82 | +3.2283 |
-| P4–P8 north | 3352.8 | 3352.8 | 3367 | +14.2 | +0.5591 |
-| P8–P10 north | 2743.2 | 2743.2 | 3060 | +316.8 | +12.4724 |
-| P10–P11 west | 2717.8 | 2717.8 | 2615 | -102.8 | -4.0472 |
-| P11–P12 west | 3632.2 | 3558.9 | 3565 | -67.2 | -2.6457 |
+| P1–P2 west | 4241.8 | 4241.8 | 4269.5 | +27.7 | +1.0906 |
+| P2–P3 west | 2692.4 | 2692.4 | 2714.5 | +22.1 | +0.8701 |
+| P1–P4 north | 3048 | 3048 | 3199 | +151 | +5.9449 |
+| P4–P8 north | 3352.8 | 3352.8 | 3436 | +83.2 | +3.2756 |
+| P8–P10 north | 2743.2 | 2743.2 | 3094.5 | +351.3 | +13.8307 |
+| P10–P11 west | 2717.8 | 2717.8 | 2677.65 | -40.15 | -1.5807 |
+| P11–P12 west | 3632.2 | 3558.9 | 3621.3 | -10.9 | -0.4291 |
 | P12–P7 south | 4572 | 4572 | 4795 | +223 | +8.7795 |
-| P7–P6 south | 2082.8 | 2082.8 | 2072 | -10.8 | -0.4252 |
-| P6–P3 south | 3048 | 3048 | 2910 | -138 | -5.4331 |
+| P7–P6 south | 2082.8 | 2082.8 | 2106.5 | +23.7 | +0.9331 |
+| P6–P3 south | 3048 | 3048 | 2979 | -69 | -2.7165 |
 | P4–P5 west | 2743.2 | 2743.2 | 2970 | +226.8 | +8.9291 |
 | P5–P6 west | 3962.4 | 4102.1 | 3945 | -17.4 | -0.6850 |
 | P8–P9 west | 3048 | 3048 | 3130 | +82 | +3.2283 |

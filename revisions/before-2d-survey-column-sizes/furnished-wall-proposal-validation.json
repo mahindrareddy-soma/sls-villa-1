@@ -1,0 +1,1762 @@
+{
+  "status": "2D PROPOSAL \u2014 awaiting owner confirmation",
+  "thicknessMM": 228.6,
+  "outerPlanesMM": {
+    "eastX": 0,
+    "westX": 7825,
+    "southZ": 0,
+    "northZ": 11137
+  },
+  "bedroomNorthWall": {
+    "northFaceMM": 3810,
+    "bodyThicknessMM": 100,
+    "shortDoorStubLengthMM": 225,
+    "shortDoorStubThicknessMM": 100,
+    "oppositeJambLengthMM": 228.6,
+    "oppositeJambThicknessMM": 228.6
+  },
+  "kitchenDivider": {
+    "bedroomFaceXMM": 3650,
+    "thicknessMM": 100
+  },
+  "utilityDoor": {
+    "widthMM": 914.4,
+    "startXMM": 1807.0,
+    "endXMM": 2721.4,
+    "shiftWestMM": 101.2,
+    "cupboardBodyGapMM": 228.6,
+    "nearestHandleGapMM": 176.6
+  },
+  "southKitchenWindow": {
+    "widthMM": 851.2,
+    "startXMM": 727.2,
+    "endXMM": 1578.4,
+    "doorGapMM": 228.6
+  },
+  "guestSouthWindow": {
+    "widthMM": 537.6,
+    "startXMM": 3650,
+    "endXMM": 4187.6
+  },
+  "retained": [
+    "Canonical 3D model",
+    "Columns",
+    "3D stair steel meshes",
+    "Furniture outside specified ground-floor groups",
+    "Opening drawings",
+    "Separate wet-room panels and terrace parapets"
+  ],
+  "ownerClarifications": [
+    "Opposite bedroom-door jamb thickened to 228.6 x 228.6 mm",
+    "Separate wet-room panels retained",
+    "Guest south window reduced to 537.6 mm, west jamb retained"
+  ],
+  "exteriorWallChanges": [
+    {
+      "name": "Rear wall",
+      "floor": 0,
+      "axis": 2,
+      "before": [
+        -0.001600000000000712,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Rear wall",
+      "floor": 0,
+      "axis": 2,
+      "before": [
+        -0.001600000000000712,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Rear wall",
+      "floor": 0,
+      "axis": 2,
+      "before": [
+        -0.001600000000000712,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Rear wall",
+      "floor": 0,
+      "axis": 2,
+      "before": [
+        -0.001600000000000712,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Rear wall",
+      "floor": 0,
+      "axis": 2,
+      "before": [
+        -0.001600000000000712,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Rear wall",
+      "floor": 0,
+      "axis": 2,
+      "before": [
+        -0.001600000000000712,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Rear wall",
+      "floor": 0,
+      "axis": 2,
+      "before": [
+        -0.001600000000000712,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Rear wall",
+      "floor": 0,
+      "axis": 2,
+      "before": [
+        -0.001600000000000712,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Rear wall",
+      "floor": 0,
+      "axis": 2,
+      "before": [
+        -0.001600000000000712,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "West exterior south of stair bay",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "West exterior south of stair bay",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "West exterior south of stair bay",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "West exterior south of stair bay",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "West exterior south of stair bay",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "West exterior south of stair bay",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "West stair-back wall P06\u2013P07",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        7.5992,
+        7.700800000000001
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "West exterior north of stair bay",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "West exterior north of stair bay",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "West exterior north of stair bay",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "West exterior north of stair bay",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "West exterior north of stair bay",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "West exterior north of stair bay",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "Entrance wall",
+      "floor": 0,
+      "axis": 2,
+      "before": [
+        10.835400000000003,
+        11.038600000000002
+      ],
+      "after": [
+        10.9084,
+        11.137
+      ]
+    },
+    {
+      "name": "Entrance wall",
+      "floor": 0,
+      "axis": 2,
+      "before": [
+        10.835400000000003,
+        11.038600000000002
+      ],
+      "after": [
+        10.9084,
+        11.137
+      ]
+    },
+    {
+      "name": "Entrance wall",
+      "floor": 0,
+      "axis": 2,
+      "before": [
+        10.835400000000003,
+        11.038600000000002
+      ],
+      "after": [
+        10.9084,
+        11.137
+      ]
+    },
+    {
+      "name": "Entrance wall",
+      "floor": 0,
+      "axis": 2,
+      "before": [
+        10.835400000000003,
+        11.038600000000002
+      ],
+      "after": [
+        10.9084,
+        11.137
+      ]
+    },
+    {
+      "name": "Entrance wall",
+      "floor": 0,
+      "axis": 2,
+      "before": [
+        10.835400000000003,
+        11.038600000000002
+      ],
+      "after": [
+        10.9084,
+        11.137
+      ]
+    },
+    {
+      "name": "Entrance wall",
+      "floor": 0,
+      "axis": 2,
+      "before": [
+        10.835400000000003,
+        11.038600000000002
+      ],
+      "after": [
+        10.9084,
+        11.137
+      ]
+    },
+    {
+      "name": "Rear wall",
+      "floor": 1,
+      "axis": 2,
+      "before": [
+        -0.001600000000000712,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Rear wall",
+      "floor": 1,
+      "axis": 2,
+      "before": [
+        -0.001600000000000712,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Rear wall",
+      "floor": 1,
+      "axis": 2,
+      "before": [
+        -0.001600000000000712,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Rear wall",
+      "floor": 1,
+      "axis": 2,
+      "before": [
+        -0.001600000000000712,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Right side wall",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "Right side wall",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "Right side wall",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "Right side wall",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "Right side wall",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "Right side wall",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "Right side wall",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "Right side wall",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "Right side wall",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "Right side wall",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "Right side wall",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "Front glazed facade",
+      "floor": 1,
+      "axis": 2,
+      "before": [
+        10.835400000000003,
+        11.038600000000002
+      ],
+      "after": [
+        10.9084,
+        11.137
+      ]
+    },
+    {
+      "name": "Front glazed facade",
+      "floor": 1,
+      "axis": 2,
+      "before": [
+        10.835400000000003,
+        11.038600000000002
+      ],
+      "after": [
+        10.9084,
+        11.137
+      ]
+    },
+    {
+      "name": "Front glazed facade",
+      "floor": 1,
+      "axis": 2,
+      "before": [
+        10.835400000000003,
+        11.038600000000002
+      ],
+      "after": [
+        10.9084,
+        11.137
+      ]
+    },
+    {
+      "name": "Front glazed facade",
+      "floor": 1,
+      "axis": 2,
+      "before": [
+        10.835400000000003,
+        11.038600000000002
+      ],
+      "after": [
+        10.9084,
+        11.137
+      ]
+    },
+    {
+      "name": "Front glazed facade",
+      "floor": 1,
+      "axis": 2,
+      "before": [
+        10.835400000000003,
+        11.038600000000002
+      ],
+      "after": [
+        10.9084,
+        11.137
+      ]
+    },
+    {
+      "name": "Front glazed facade",
+      "floor": 1,
+      "axis": 2,
+      "before": [
+        10.835400000000003,
+        11.038600000000002
+      ],
+      "after": [
+        10.9084,
+        11.137
+      ]
+    },
+    {
+      "name": "Rear wall",
+      "floor": 2,
+      "axis": 2,
+      "before": [
+        -0.001600000000000712,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Rear wall",
+      "floor": 2,
+      "axis": 2,
+      "before": [
+        -0.001600000000000712,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Rear wall",
+      "floor": 2,
+      "axis": 2,
+      "before": [
+        -0.001600000000000712,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Rear wall",
+      "floor": 2,
+      "axis": 2,
+      "before": [
+        -0.001600000000000712,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 2,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 2,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 2,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 2,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 2,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 2,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 2,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 2,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 2,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 2,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 2,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 2,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Right side wall",
+      "floor": 2,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "Right side wall",
+      "floor": 2,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "Right side wall",
+      "floor": 2,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "Right side wall",
+      "floor": 2,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "Right side wall",
+      "floor": 2,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "Right side wall",
+      "floor": 2,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "Right side wall",
+      "floor": 2,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "Right side wall",
+      "floor": 2,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "Front glazed facade",
+      "floor": 2,
+      "axis": 2,
+      "before": [
+        10.835400000000003,
+        11.038600000000002
+      ],
+      "after": [
+        10.9084,
+        11.137
+      ]
+    },
+    {
+      "name": "Front glazed facade",
+      "floor": 2,
+      "axis": 2,
+      "before": [
+        10.835400000000003,
+        11.038600000000002
+      ],
+      "after": [
+        10.9084,
+        11.137
+      ]
+    },
+    {
+      "name": "Front glazed facade",
+      "floor": 2,
+      "axis": 2,
+      "before": [
+        10.835400000000003,
+        11.038600000000002
+      ],
+      "after": [
+        10.9084,
+        11.137
+      ]
+    },
+    {
+      "name": "Front glazed facade",
+      "floor": 2,
+      "axis": 2,
+      "before": [
+        10.835400000000003,
+        11.038600000000002
+      ],
+      "after": [
+        10.9084,
+        11.137
+      ]
+    },
+    {
+      "name": "Front glazed facade",
+      "floor": 2,
+      "axis": 2,
+      "before": [
+        10.835400000000003,
+        11.038600000000002
+      ],
+      "after": [
+        10.9084,
+        11.137
+      ]
+    },
+    {
+      "name": "Front glazed facade",
+      "floor": 2,
+      "axis": 2,
+      "before": [
+        10.835400000000003,
+        11.038600000000002
+      ],
+      "after": [
+        10.9084,
+        11.137
+      ]
+    },
+    {
+      "name": "R43 West stair bay masonry",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "R43 West stair bay masonry",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "R43 West stair bay masonry",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "R43 West stair bay masonry",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "R43 West stair bay masonry",
+      "floor": 2,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "R43 West stair bay masonry",
+      "floor": 2,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "R43 West stair bay masonry",
+      "floor": 2,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "R43 West stair bay masonry",
+      "floor": 2,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "R43 West stair bay masonry",
+      "floor": 3,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "R43 West stair bay masonry",
+      "floor": 3,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "R43 West stair bay masonry",
+      "floor": 3,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "R43 West stair bay masonry",
+      "floor": 3,
+      "axis": 0,
+      "before": [
+        7.548400000000001,
+        7.7516
+      ],
+      "after": [
+        7.5964,
+        7.825
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "R49 Former east lift opening masonry",
+      "floor": 1,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "R49 Former east lift opening masonry",
+      "floor": 2,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Left side wall",
+      "floor": 0,
+      "axis": 0,
+      "before": [
+        -0.0015999999999998238,
+        0.2016
+      ],
+      "after": [
+        0,
+        0.2286
+      ]
+    },
+    {
+      "name": "Front glazed facade",
+      "floor": 1,
+      "axis": 2,
+      "before": [
+        10.8354,
+        11.038599999999999
+      ],
+      "after": [
+        10.9084,
+        11.137
+      ]
+    },
+    {
+      "name": "Front glazed facade",
+      "floor": 1,
+      "axis": 2,
+      "before": [
+        10.8354,
+        11.038599999999999
+      ],
+      "after": [
+        10.9084,
+        11.137
+      ]
+    },
+    {
+      "name": "Front glazed facade",
+      "floor": 1,
+      "axis": 2,
+      "before": [
+        10.8354,
+        11.038599999999999
+      ],
+      "after": [
+        10.9084,
+        11.137
+      ]
+    },
+    {
+      "name": "Front glazed facade",
+      "floor": 2,
+      "axis": 2,
+      "before": [
+        10.8354,
+        11.038599999999999
+      ],
+      "after": [
+        10.9084,
+        11.137
+      ]
+    },
+    {
+      "name": "Front glazed facade",
+      "floor": 2,
+      "axis": 2,
+      "before": [
+        10.8354,
+        11.038599999999999
+      ],
+      "after": [
+        10.9084,
+        11.137
+      ]
+    },
+    {
+      "name": "Front glazed facade",
+      "floor": 2,
+      "axis": 2,
+      "before": [
+        10.8354,
+        11.038599999999999
+      ],
+      "after": [
+        10.9084,
+        11.137
+      ]
+    }
+  ],
+  "tvUnit": {
+    "startXMM": 4847.864,
+    "endXMM": 6390,
+    "widthMM": 1542.136,
+    "reductionMM": 57.864,
+    "rearFaceZMM": 3710
+  },
+  "kitchenCupboards": {
+    "westBackXMM": 3550,
+    "westBodyFrontXMM": 2950,
+    "southBackZMM": 228.6,
+    "rearCounterStartXMM": 828.6,
+    "rearCounterEndXMM": 1757.0,
+    "counterToDoorMM": 50
+  },
+  "groundStairProposal": {
+    "lowerFlightZMM": [
+      3810,
+      4810
+    ],
+    "upperFlightZMM": [
+      4860,
+      5860
+    ],
+    "flightGapMM": 50,
+    "previousFlightGapMM": 139,
+    "bedroomWallOverlapMM": 0,
+    "landingWestEdgeXMM": 7596.4,
+    "landingWidthMM": 915.8,
+    "remainingSteelMeshes": "Unchanged; only 2D surfaces revised"
+  },
+  "changedFurnitureNames": [
+    "Guest TV wall mount",
+    "Guest TV frame",
+    "Guest TV screen facing bed",
+    "Guest TV console",
+    "Guest TV console top",
+    "Guest TV console drawer",
+    "Guest TV console drawer pull",
+    "Guest TV console drawer",
+    "Guest TV console drawer pull",
+    "Guest north cupboard body",
+    "Guest north cupboard sliding door",
+    "Guest north cupboard sliding door",
+    "Kitchen rear counter",
+    "Kitchen rear worktop",
+    "Kitchen east base cupboards",
+    "Kitchen continuous east worktop",
+    "Kitchen base cupboard front",
+    "Kitchen base cupboard front",
+    "Kitchen base cupboard front",
+    "Kitchen base cupboard front",
+    "Kitchen base cupboard front",
+    "Kitchen base cupboard front",
+    "Kitchen west full-height cupboard 1",
+    "Kitchen west cupboard door",
+    "Kitchen west cupboard door",
+    "Kitchen west cupboard handle",
+    "Kitchen west full-height cupboard 2",
+    "Kitchen west cupboard door",
+    "Kitchen west cupboard door",
+    "Kitchen west cupboard handle",
+    "Kitchen west full-height cupboard 3",
+    "Kitchen west cupboard door",
+    "Kitchen west cupboard door",
+    "Kitchen west cupboard handle",
+    "Kitchen west full-height cupboard 4",
+    "Kitchen west cupboard door",
+    "Kitchen west cupboard door",
+    "Kitchen west cupboard handle",
+    "Kitchen stove glass hob",
+    "Kitchen stove burner",
+    "Kitchen stove burner centre",
+    "Kitchen stove burner",
+    "Kitchen stove burner centre",
+    "Kitchen stove burner",
+    "Kitchen stove burner centre",
+    "Kitchen stove burner",
+    "Kitchen stove burner centre",
+    "Kitchen stove control",
+    "Kitchen stove control",
+    "Kitchen stove control",
+    "Kitchen stove control",
+    "Kitchen chimney hood",
+    "Kitchen chimney flue",
+    "Kitchen sink \u00b7 stainless rim 800 x 480",
+    "Kitchen sink \u00b7 bowl 740 x 420 x 200",
+    "Kitchen sink \u00b7 low-profile tap body (fits below 1100 sill)",
+    "Kitchen sink \u00b7 tap spout",
+    "Kitchen upper wall cabinet (east wall) 350 deep",
+    "Kitchen upper wall cabinet (east wall) 350 deep",
+    "Kitchen high cabinet over south window 350 deep"
+  ],
+  "geometryChecks": "passed: outer-face alignment, exterior thickness, opening widths, square jamb, retained columns/3D stair meshes/unaffected furniture; TV/jamb fit, cupboard/wall fit, 9 inch door gaps, 50 mm flight gap and zero wall overlap"
+}

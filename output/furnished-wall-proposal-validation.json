@@ -40,7 +40,6 @@
   },
   "retained": [
     "Canonical 3D model",
-    "Columns",
     "3D stair steel meshes",
     "Furniture outside specified ground-floor groups",
     "Opening drawings",
@@ -1758,5 +1757,1463 @@
     "Kitchen upper wall cabinet (east wall) 350 deep",
     "Kitchen high cabinet over south window 350 deep"
   ],
-  "geometryChecks": "passed: outer-face alignment, exterior thickness, opening widths, square jamb, retained columns/3D stair meshes/unaffected furniture; TV/jamb fit, cupboard/wall fit, 9 inch door gaps, 50 mm flight gap and zero wall overlap"
+  "geometryChecks": "passed: outer-face alignment, exterior thickness, opening widths, square jamb, retained column centers / subsequently survey-corrected sizes / 3D stair meshes/unaffected furniture; TV/jamb fit, cupboard/wall fit, 9 inch door gaps, 50 mm flight gap and zero wall overlap",
+  "columnSurveyRevision": {
+    "date": "2026-11-25",
+    "scope": "Private furnished 2D proposal only; canonical model/3D/issued drawings held.",
+    "toleranceMM": 25.4,
+    "dimensionWise": true,
+    "centersRetained": true,
+    "schedule": [
+      {
+        "column": "P01",
+        "centerLocalMM": [
+          115.0,
+          225.0
+        ],
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "surveyMM": [
+          228.6,
+          381.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ],
+        "changedAxes": [
+          "NS"
+        ],
+        "rule": "Adjust each plan dimension only if absolute deviation exceeds 25.4 mm; retain center and other dimension."
+      },
+      {
+        "column": "P02",
+        "centerLocalMM": [
+          4690.0,
+          115.0
+        ],
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "surveyMM": [
+          381.0,
+          241.3
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ],
+        "changedAxes": [
+          "EW"
+        ],
+        "rule": "Adjust each plan dimension only if absolute deviation exceeds 25.4 mm; retain center and other dimension."
+      },
+      {
+        "column": "P03",
+        "centerLocalMM": [
+          7710.0,
+          225.0
+        ],
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "surveyMM": [
+          241.3,
+          381.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ],
+        "changedAxes": [
+          "NS"
+        ],
+        "rule": "Adjust each plan dimension only if absolute deviation exceeds 25.4 mm; retain center and other dimension."
+      },
+      {
+        "column": "P04",
+        "centerLocalMM": [
+          115.0,
+          3805.0
+        ],
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "surveyMM": [
+          228.6,
+          381.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ],
+        "changedAxes": [
+          "NS"
+        ],
+        "rule": "Adjust each plan dimension only if absolute deviation exceeds 25.4 mm; retain center and other dimension."
+      },
+      {
+        "column": "P05",
+        "centerLocalMM": [
+          3425.0,
+          3695.0
+        ],
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "surveyMM": [
+          457.2,
+          241.3
+        ],
+        "afterMM": [
+          450.0,
+          230.0
+        ],
+        "changedAxes": [],
+        "rule": "Adjust each plan dimension only if absolute deviation exceeds 25.4 mm; retain center and other dimension."
+      },
+      {
+        "column": "P06",
+        "centerLocalMM": [
+          7710.0,
+          3585.0
+        ],
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "surveyMM": [
+          254.0,
+          381.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ],
+        "changedAxes": [
+          "NS"
+        ],
+        "rule": "Adjust each plan dimension only if absolute deviation exceeds 25.4 mm; retain center and other dimension."
+      },
+      {
+        "column": "P07",
+        "centerLocalMM": [
+          7600.0,
+          5997.0
+        ],
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "surveyMM": [
+          381.0,
+          228.6
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ],
+        "changedAxes": [
+          "EW"
+        ],
+        "rule": "Adjust each plan dimension only if absolute deviation exceeds 25.4 mm; retain center and other dimension."
+      },
+      {
+        "column": "P08",
+        "centerLocalMM": [
+          115.0,
+          7622.0
+        ],
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "surveyMM": [
+          241.3,
+          381.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ],
+        "changedAxes": [
+          "NS"
+        ],
+        "rule": "Adjust each plan dimension only if absolute deviation exceeds 25.4 mm; retain center and other dimension."
+      },
+      {
+        "column": "P09",
+        "centerLocalMM": [
+          3475.0,
+          7512.0
+        ],
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "surveyMM": [
+          228.6,
+          457.2
+        ],
+        "afterMM": [
+          230.0,
+          450.0
+        ],
+        "changedAxes": [],
+        "rule": "Adjust each plan dimension only if absolute deviation exceeds 25.4 mm; retain center and other dimension."
+      },
+      {
+        "column": "P10",
+        "centerLocalMM": [
+          520.0,
+          11022.0
+        ],
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "surveyMM": [
+          381.0,
+          228.6
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ],
+        "changedAxes": [
+          "EW"
+        ],
+        "rule": "Adjust each plan dimension only if absolute deviation exceeds 25.4 mm; retain center and other dimension."
+      },
+      {
+        "column": "P11",
+        "centerLocalMM": [
+          3585.0,
+          11022.0
+        ],
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "surveyMM": [
+          393.7,
+          228.6
+        ],
+        "afterMM": [
+          393.7,
+          230.0
+        ],
+        "changedAxes": [
+          "EW"
+        ],
+        "rule": "Adjust each plan dimension only if absolute deviation exceeds 25.4 mm; retain center and other dimension."
+      },
+      {
+        "column": "P12",
+        "centerLocalMM": [
+          7600.0,
+          11022.0
+        ],
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "surveyMM": [
+          393.7,
+          228.6
+        ],
+        "afterMM": [
+          393.7,
+          230.0
+        ],
+        "changedAxes": [
+          "EW"
+        ],
+        "rule": "Adjust each plan dimension only if absolute deviation exceeds 25.4 mm; retain center and other dimension."
+      }
+    ],
+    "columnRepresentationChanges": [
+      {
+        "index": 434,
+        "name": "P01 \u2022 traced pillar location",
+        "floor": 0,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 435,
+        "name": "P01 \u2022 cutaway pillar marker",
+        "floor": 0,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 436,
+        "name": "P02 \u2022 traced pillar location",
+        "floor": 0,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ]
+      },
+      {
+        "index": 437,
+        "name": "P02 \u2022 cutaway pillar marker",
+        "floor": 0,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ]
+      },
+      {
+        "index": 438,
+        "name": "P03 \u2022 traced pillar location",
+        "floor": 0,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 439,
+        "name": "P03 \u2022 cutaway pillar marker",
+        "floor": 0,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 440,
+        "name": "P04 \u2022 traced pillar location",
+        "floor": 0,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 441,
+        "name": "P04 \u2022 cutaway pillar marker",
+        "floor": 0,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 444,
+        "name": "P06 \u2022 traced pillar location",
+        "floor": 0,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 445,
+        "name": "P06 \u2022 cutaway pillar marker",
+        "floor": 0,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 446,
+        "name": "P07 \u2022 traced pillar location",
+        "floor": 0,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ]
+      },
+      {
+        "index": 447,
+        "name": "P07 \u2022 cutaway pillar marker",
+        "floor": 0,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ]
+      },
+      {
+        "index": 448,
+        "name": "P08 \u2022 traced pillar location",
+        "floor": 0,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 449,
+        "name": "P08 \u2022 cutaway pillar marker",
+        "floor": 0,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 452,
+        "name": "P10 \u2022 traced pillar location",
+        "floor": 0,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ]
+      },
+      {
+        "index": 453,
+        "name": "P10 \u2022 cutaway pillar marker",
+        "floor": 0,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ]
+      },
+      {
+        "index": 454,
+        "name": "P11 \u2022 cutaway pillar marker",
+        "floor": 0,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          393.7,
+          230.0
+        ]
+      },
+      {
+        "index": 455,
+        "name": "P12 \u2022 cutaway pillar marker",
+        "floor": 0,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          393.7,
+          230.0
+        ]
+      },
+      {
+        "index": 456,
+        "name": "P01 \u2022 traced pillar location",
+        "floor": 1,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 457,
+        "name": "P01 \u2022 cutaway pillar marker",
+        "floor": 1,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 458,
+        "name": "P02 \u2022 traced pillar location",
+        "floor": 1,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ]
+      },
+      {
+        "index": 459,
+        "name": "P02 \u2022 cutaway pillar marker",
+        "floor": 1,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ]
+      },
+      {
+        "index": 460,
+        "name": "P03 \u2022 traced pillar location",
+        "floor": 1,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 461,
+        "name": "P03 \u2022 cutaway pillar marker",
+        "floor": 1,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 462,
+        "name": "P04 \u2022 traced pillar location",
+        "floor": 1,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 463,
+        "name": "P04 \u2022 cutaway pillar marker",
+        "floor": 1,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 466,
+        "name": "P06 \u2022 traced pillar location",
+        "floor": 1,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 467,
+        "name": "P06 \u2022 cutaway pillar marker",
+        "floor": 1,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 468,
+        "name": "P07 \u2022 traced pillar location",
+        "floor": 1,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ]
+      },
+      {
+        "index": 469,
+        "name": "P07 \u2022 cutaway pillar marker",
+        "floor": 1,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ]
+      },
+      {
+        "index": 470,
+        "name": "P08 \u2022 traced pillar location",
+        "floor": 1,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 471,
+        "name": "P08 \u2022 cutaway pillar marker",
+        "floor": 1,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 474,
+        "name": "P10 \u2022 traced pillar location",
+        "floor": 1,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ]
+      },
+      {
+        "index": 475,
+        "name": "P10 \u2022 cutaway pillar marker",
+        "floor": 1,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ]
+      },
+      {
+        "index": 476,
+        "name": "P11 \u2022 cutaway pillar marker",
+        "floor": 1,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          393.7,
+          230.0
+        ]
+      },
+      {
+        "index": 477,
+        "name": "P12 \u2022 cutaway pillar marker",
+        "floor": 1,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          393.7,
+          230.0
+        ]
+      },
+      {
+        "index": 478,
+        "name": "P01 \u2022 traced pillar location",
+        "floor": 2,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 479,
+        "name": "P01 \u2022 cutaway pillar marker",
+        "floor": 2,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 480,
+        "name": "P02 \u2022 traced pillar location",
+        "floor": 2,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ]
+      },
+      {
+        "index": 481,
+        "name": "P02 \u2022 cutaway pillar marker",
+        "floor": 2,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ]
+      },
+      {
+        "index": 482,
+        "name": "P03 \u2022 traced pillar location",
+        "floor": 2,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 483,
+        "name": "P03 \u2022 cutaway pillar marker",
+        "floor": 2,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 484,
+        "name": "P04 \u2022 traced pillar location",
+        "floor": 2,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 485,
+        "name": "P04 \u2022 cutaway pillar marker",
+        "floor": 2,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 488,
+        "name": "P06 \u2022 traced pillar location",
+        "floor": 2,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 489,
+        "name": "P06 \u2022 cutaway pillar marker",
+        "floor": 2,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 490,
+        "name": "P07 \u2022 traced pillar location",
+        "floor": 2,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ]
+      },
+      {
+        "index": 491,
+        "name": "P07 \u2022 cutaway pillar marker",
+        "floor": 2,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ]
+      },
+      {
+        "index": 492,
+        "name": "P08 \u2022 traced pillar location",
+        "floor": 2,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 493,
+        "name": "P08 \u2022 cutaway pillar marker",
+        "floor": 2,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 496,
+        "name": "P10 \u2022 traced pillar location",
+        "floor": 2,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ]
+      },
+      {
+        "index": 497,
+        "name": "P10 \u2022 cutaway pillar marker",
+        "floor": 2,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ]
+      },
+      {
+        "index": 498,
+        "name": "P11 \u2022 cutaway pillar marker",
+        "floor": 2,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          393.7,
+          230.0
+        ]
+      },
+      {
+        "index": 499,
+        "name": "P12 \u2022 cutaway pillar marker",
+        "floor": 2,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          393.7,
+          230.0
+        ]
+      },
+      {
+        "index": 500,
+        "name": "P01 \u2022 terrace projection marker",
+        "floor": 3,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 501,
+        "name": "P02 \u2022 terrace projection marker",
+        "floor": 3,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ]
+      },
+      {
+        "index": 502,
+        "name": "P03 \u2022 terrace projection marker",
+        "floor": 3,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 503,
+        "name": "P04 \u2022 terrace projection marker",
+        "floor": 3,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 505,
+        "name": "P06 \u2022 terrace projection marker",
+        "floor": 3,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 506,
+        "name": "P07 \u2022 terrace projection marker",
+        "floor": 3,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ]
+      },
+      {
+        "index": 507,
+        "name": "P08 \u2022 terrace projection marker",
+        "floor": 3,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 509,
+        "name": "P10 \u2022 terrace projection marker",
+        "floor": 3,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ]
+      },
+      {
+        "index": 510,
+        "name": "P11 \u2022 terrace projection marker",
+        "floor": 3,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          393.7,
+          230.0
+        ]
+      },
+      {
+        "index": 511,
+        "name": "P12 \u2022 terrace projection marker",
+        "floor": 3,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          393.7,
+          230.0
+        ]
+      },
+      {
+        "index": 1558,
+        "name": "R28 P02 terrace support extension",
+        "floor": 3,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ]
+      },
+      {
+        "index": 1559,
+        "name": "R28 P03 terrace support extension",
+        "floor": 3,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 1560,
+        "name": "R28 P04 terrace support extension",
+        "floor": 3,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 1562,
+        "name": "R28 P06 terrace support extension",
+        "floor": 3,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 1563,
+        "name": "R28 P07 terrace support extension",
+        "floor": 3,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          381.0,
+          230.0
+        ]
+      },
+      {
+        "index": 1564,
+        "name": "R28 P08 terrace support extension",
+        "floor": 3,
+        "beforeMM": [
+          230.0,
+          450.0
+        ],
+        "afterMM": [
+          230.0,
+          381.0
+        ]
+      },
+      {
+        "index": 5243,
+        "name": "P11 \u2022 traced pillar location",
+        "floor": 0,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          393.7,
+          230.0
+        ]
+      },
+      {
+        "index": 5244,
+        "name": "P12 \u2022 traced pillar location",
+        "floor": 0,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          393.7,
+          230.0
+        ]
+      },
+      {
+        "index": 5245,
+        "name": "P11 \u2022 traced pillar location",
+        "floor": 1,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          393.7,
+          230.0
+        ]
+      },
+      {
+        "index": 5246,
+        "name": "P12 \u2022 traced pillar location",
+        "floor": 1,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          393.7,
+          230.0
+        ]
+      },
+      {
+        "index": 5247,
+        "name": "P11 \u2022 traced pillar location",
+        "floor": 2,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          393.7,
+          230.0
+        ]
+      },
+      {
+        "index": 5248,
+        "name": "P12 \u2022 traced pillar location",
+        "floor": 2,
+        "beforeMM": [
+          450.0,
+          230.0
+        ],
+        "afterMM": [
+          393.7,
+          230.0
+        ]
+      }
+    ],
+    "wallEndChanges": [
+      {
+        "index": 88,
+        "name": "West stair-back wall P06\u2013P07",
+        "floor": 0,
+        "column": "P06",
+        "axis": "Z",
+        "beforeEndMM": 3809.9999999999995,
+        "afterEndMM": 3775.5,
+        "extensionMM": 34.49999999999953,
+        "method": "Only wall end plane moved; all interior/jamb/reveal planes retained."
+      }
+    ],
+    "wallsAlreadyCoveringReleasedStrips": [
+      {
+        "index": 22,
+        "name": "Rear wall",
+        "floor": 0,
+        "column": "P02",
+        "method": "Wall already continues behind old column; new exposed strip filled by existing masonry."
+      },
+      {
+        "index": 40,
+        "name": "Left side wall",
+        "floor": 0,
+        "column": "P01",
+        "method": "Wall already continues behind old column; new exposed strip filled by existing masonry."
+      },
+      {
+        "index": 49,
+        "name": "Left side wall",
+        "floor": 0,
+        "column": "P08",
+        "method": "Wall already continues behind old column; new exposed strip filled by existing masonry."
+      },
+      {
+        "index": 105,
+        "name": "Entrance wall",
+        "floor": 0,
+        "column": "P10",
+        "method": "Wall already continues behind old column; new exposed strip filled by existing masonry."
+      },
+      {
+        "index": 110,
+        "name": "Entrance wall",
+        "floor": 0,
+        "column": "P11",
+        "method": "Wall already continues behind old column; new exposed strip filled by existing masonry."
+      },
+      {
+        "index": 110,
+        "name": "Entrance wall",
+        "floor": 0,
+        "column": "P12",
+        "method": "Wall already continues behind old column; new exposed strip filled by existing masonry."
+      },
+      {
+        "index": 125,
+        "name": "Rear wall",
+        "floor": 1,
+        "column": "P02",
+        "method": "Wall already continues behind old column; new exposed strip filled by existing masonry."
+      },
+      {
+        "index": 132,
+        "name": "Left side wall",
+        "floor": 1,
+        "column": "P01",
+        "method": "Wall already continues behind old column; new exposed strip filled by existing masonry."
+      },
+      {
+        "index": 135,
+        "name": "Left side wall",
+        "floor": 1,
+        "column": "P04",
+        "method": "Wall already continues behind old column; new exposed strip filled by existing masonry."
+      },
+      {
+        "index": 140,
+        "name": "Left side wall",
+        "floor": 1,
+        "column": "P08",
+        "method": "Wall already continues behind old column; new exposed strip filled by existing masonry."
+      },
+      {
+        "index": 162,
+        "name": "Right side wall",
+        "floor": 1,
+        "column": "P03",
+        "method": "Wall already continues behind old column; new exposed strip filled by existing masonry."
+      },
+      {
+        "index": 165,
+        "name": "Right side wall",
+        "floor": 1,
+        "column": "P06",
+        "method": "Wall already continues behind old column; new exposed strip filled by existing masonry."
+      },
+      {
+        "index": 208,
+        "name": "Rear wall",
+        "floor": 2,
+        "column": "P02",
+        "method": "Wall already continues behind old column; new exposed strip filled by existing masonry."
+      },
+      {
+        "index": 215,
+        "name": "Left side wall",
+        "floor": 2,
+        "column": "P01",
+        "method": "Wall already continues behind old column; new exposed strip filled by existing masonry."
+      },
+      {
+        "index": 218,
+        "name": "Left side wall",
+        "floor": 2,
+        "column": "P04",
+        "method": "Wall already continues behind old column; new exposed strip filled by existing masonry."
+      },
+      {
+        "index": 223,
+        "name": "Left side wall",
+        "floor": 2,
+        "column": "P08",
+        "method": "Wall already continues behind old column; new exposed strip filled by existing masonry."
+      },
+      {
+        "index": 245,
+        "name": "Right side wall",
+        "floor": 2,
+        "column": "P03",
+        "method": "Wall already continues behind old column; new exposed strip filled by existing masonry."
+      },
+      {
+        "index": 248,
+        "name": "Right side wall",
+        "floor": 2,
+        "column": "P06",
+        "method": "Wall already continues behind old column; new exposed strip filled by existing masonry."
+      },
+      {
+        "index": 366,
+        "name": "Toilet rear wall",
+        "floor": 1,
+        "column": "P07",
+        "method": "Wall already continues behind old column; new exposed strip filled by existing masonry."
+      },
+      {
+        "index": 392,
+        "name": "Second-floor stair-side partition",
+        "floor": 2,
+        "column": "P07",
+        "method": "Wall already continues behind old column; new exposed strip filled by existing masonry."
+      },
+      {
+        "index": 2997,
+        "name": "R43 West stair bay masonry",
+        "floor": 1,
+        "column": "P06",
+        "method": "Wall already continues behind old column; new exposed strip filled by existing masonry."
+      },
+      {
+        "index": 3001,
+        "name": "R43 West stair bay masonry",
+        "floor": 2,
+        "column": "P06",
+        "method": "Wall already continues behind old column; new exposed strip filled by existing masonry."
+      },
+      {
+        "index": 3005,
+        "name": "R43 West stair bay masonry",
+        "floor": 3,
+        "column": "P06",
+        "method": "Wall already continues behind old column; new exposed strip filled by existing masonry."
+      },
+      {
+        "index": 3308,
+        "name": "Left side wall",
+        "floor": 0,
+        "column": "P04",
+        "method": "Wall already continues behind old column; new exposed strip filled by existing masonry."
+      }
+    ],
+    "exactUnchangedObjectCount": 7275,
+    "changedColumnCount": 10,
+    "changedDimensions": 10,
+    "geometryChecks": "Passed: threshold applied per dimension, all column centers/heights retained, exact non-target objects retained; only matching masonry end planes adjusted."
+  }
 }

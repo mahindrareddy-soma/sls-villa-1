@@ -11,9 +11,10 @@
         "base": 36,
         "edge": 45,
         "furniture": 146,
-        "walls": 155,
+        "walls": 143,
         "openings": 98,
         "stairs": 3,
+        "columns": 12,
         "labels": 0
       }
     },
@@ -24,9 +25,10 @@
         "base": 16,
         "edge": 92,
         "furniture": 104,
-        "walls": 124,
+        "walls": 112,
         "openings": 124,
         "stairs": 19,
+        "columns": 12,
         "labels": 0
       }
     },
@@ -37,9 +39,10 @@
         "base": 17,
         "edge": 100,
         "furniture": 79,
-        "walls": 106,
+        "walls": 94,
         "openings": 87,
         "stairs": 19,
+        "columns": 12,
         "labels": 0
       }
     },
@@ -50,9 +53,10 @@
         "base": 259,
         "edge": 428,
         "furniture": 0,
-        "walls": 32,
+        "walls": 10,
         "openings": 21,
         "stairs": 0,
+        "columns": 22,
         "labels": 0
       }
     }

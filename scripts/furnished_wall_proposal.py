@@ -4,7 +4,7 @@ from scripts.build_furnished_plans import geometry
 
 T = .2286
 
-def apply(source):
+def apply(source, column_survey=True):
     m=copy.deepcopy(source)
     ox,oz=m['buildingOrigin']; origin=[ox,0,oz]
     changes=[]
@@ -133,4 +133,7 @@ def apply(source):
         if old['kind'] in ('pillar','stairs','q01','furniture') and old['name'] not in metadata['changedFurnitureNames']:
             assert old==new,old['name']
     metadata['geometryChecks']='passed: outer-face alignment, exterior thickness, opening widths, square jamb, retained columns/3D stair meshes/unaffected furniture; TV/jamb fit, cupboard/wall fit, 9 inch door gaps, 50 mm flight gap and zero wall overlap'
+    if column_survey:
+        from scripts.furnished_survey_columns import apply as adjust_survey_columns
+        m,metadata=adjust_survey_columns(m,metadata)
     return m,metadata
