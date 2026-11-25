@@ -1,0 +1,58 @@
+{
+  "sourceSHA256": "e9315bbc0279580f362c7ce8ae8cb067821bf4e7598368dc60397136872ac79f",
+  "modelObjects": 7351,
+  "floors": [
+    {
+      "floor": 0,
+      "name": "Ground floor",
+      "counts": {
+        "base": 36,
+        "edge": 45,
+        "furniture": 146,
+        "walls": 154,
+        "openings": 98,
+        "stairs": 3,
+        "labels": 0
+      }
+    },
+    {
+      "floor": 1,
+      "name": "First floor",
+      "counts": {
+        "base": 16,
+        "edge": 92,
+        "furniture": 104,
+        "walls": 124,
+        "openings": 124,
+        "stairs": 19,
+        "labels": 0
+      }
+    },
+    {
+      "floor": 2,
+      "name": "Second floor",
+      "counts": {
+        "base": 17,
+        "edge": 100,
+        "furniture": 79,
+        "walls": 106,
+        "openings": 87,
+        "stairs": 19,
+        "labels": 0
+      }
+    },
+    {
+      "floor": 3,
+      "name": "Terrace",
+      "counts": {
+        "base": 259,
+        "edge": 428,
+        "furniture": 0,
+        "walls": 32,
+        "openings": 21,
+        "stairs": 0,
+        "labels": 0
+      }
+    }
+  ]
+}

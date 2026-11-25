@@ -170,6 +170,6 @@ if(DATA.liftSupportProcurement100){
 const wallDetails=document.createElement('div');wallDetails.id='wallSpecs';wallDetails.style.cssText='position:absolute;left:18px;bottom:18px;max-width:370px;background:#fffef5;padding:10px;border-radius:8px;font-size:12px;display:none;z-index:12';document.querySelector('main').append(wallDetails);
 canvas.addEventListener('click',e=>{if(mode==='lift')return;const rect=canvas.getBoundingClientRect(),ray=new T.Raycaster();ray.setFromCamera(new T.Vector2((e.clientX-rect.left)/rect.width*2-1,-(e.clientY-rect.top)/rect.height*2+1),camera);const hit=ray.intersectObjects(meshes.filter(m=>m.visible),false)[0];const o=hit?.object.userData;wallDetails.style.display=o?.wallSpecification?'block':'none';if(o?.wallSpecification)wallDetails.textContent=o.name+' · Red-brick masonry · '+o.wallSpecification.finish;});
 if(location.hash==='#bedroom1')preset('bedroom1');
-</script></body></html>
+</script><!--FURNISHED_PLANS--></body></html>
 
 <script>if(location.hash==='#balconydoors')preset('balconydoors');if(location.hash==='#rear-bathroom')preset('rear-bathroom');if(location.hash==='#south-shaft')preset('south-shaft');</script>
