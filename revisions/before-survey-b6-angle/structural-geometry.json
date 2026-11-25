@@ -1,0 +1,1268 @@
+{
+  "status": "PROVISIONAL \u2014 constraints inconsistent; not a resolved as-built plan",
+  "survey_sha256": "3273058b9569f7521f406e23a6d751072fff5d28d3306afccb9b1fb99847ca72",
+  "units": "mm",
+  "coordinate_system": {
+    "origin": "actual south-east external corner",
+    "x_positive": "west",
+    "y_positive": "north"
+  },
+  "reference_extents_mm": {
+    "south_chain_width": 7785.100000000001,
+    "north_chain_width": 7858.4,
+    "east_chain_height": 10515.6,
+    "west_chain_height": 10922.000000000002
+  },
+  "columns": {
+    "P1": {
+      "x_east_mm": 0,
+      "y_south_mm": 0,
+      "width_mm": 228.6,
+      "height_mm": 381.0,
+      "polygon": [
+        [
+          0,
+          0
+        ],
+        [
+          228.6,
+          0
+        ],
+        [
+          228.6,
+          381.0
+        ],
+        [
+          0,
+          381.0
+        ]
+      ],
+      "placement_basis": "Origin; east and south faces at datum.",
+      "status": "provisional"
+    },
+    "P2": {
+      "x_east_mm": 4470.400000000001,
+      "y_south_mm": 0,
+      "width_mm": 381.0,
+      "height_mm": 241.3,
+      "polygon": [
+        [
+          4470.4,
+          0
+        ],
+        [
+          4851.4,
+          0
+        ],
+        [
+          4851.4,
+          241.3
+        ],
+        [
+          4470.4,
+          241.3
+        ]
+      ],
+      "placement_basis": "South chain; B1 south face.",
+      "status": "provisional"
+    },
+    "P3": {
+      "x_east_mm": 7543.800000000001,
+      "y_south_mm": 0,
+      "width_mm": 241.3,
+      "height_mm": 381.0,
+      "polygon": [
+        [
+          7543.8,
+          0
+        ],
+        [
+          7785.1,
+          0
+        ],
+        [
+          7785.1,
+          381.0
+        ],
+        [
+          7543.8,
+          381.0
+        ]
+      ],
+      "placement_basis": "South chain; B1 south face.",
+      "status": "provisional"
+    },
+    "P4": {
+      "x_east_mm": 0,
+      "y_south_mm": 3429.0,
+      "width_mm": 228.6,
+      "height_mm": 381.0,
+      "polygon": [
+        [
+          0,
+          3429.0
+        ],
+        [
+          228.6,
+          3429.0
+        ],
+        [
+          228.6,
+          3810.0
+        ],
+        [
+          0,
+          3810.0
+        ]
+      ],
+      "placement_basis": "East chain; B2 east face.",
+      "status": "provisional"
+    },
+    "P8": {
+      "x_east_mm": 0,
+      "y_south_mm": 7162.8,
+      "width_mm": 241.3,
+      "height_mm": 381.0,
+      "polygon": [
+        [
+          0,
+          7162.8
+        ],
+        [
+          241.3,
+          7162.8
+        ],
+        [
+          241.3,
+          7543.8
+        ],
+        [
+          0,
+          7543.8
+        ]
+      ],
+      "placement_basis": "East chain; B2 east face.",
+      "status": "provisional"
+    },
+    "P10": {
+      "x_east_mm": 340,
+      "y_south_mm": 10287.0,
+      "width_mm": 381.0,
+      "height_mm": 228.6,
+      "polygon": [
+        [
+          340,
+          10287.0
+        ],
+        [
+          721.0,
+          10287.0
+        ],
+        [
+          721.0,
+          10515.6
+        ],
+        [
+          340,
+          10515.6
+        ]
+      ],
+      "placement_basis": "East projected clear chain; measured 340 mm inset.",
+      "status": "provisional"
+    },
+    "P11": {
+      "x_east_mm": 3438.8,
+      "y_south_mm": 10287.0,
+      "width_mm": 393.7,
+      "height_mm": 228.6,
+      "polygon": [
+        [
+          3438.8,
+          10287.0
+        ],
+        [
+          3832.5,
+          10287.0
+        ],
+        [
+          3832.5,
+          10515.6
+        ],
+        [
+          3438.8,
+          10515.6
+        ]
+      ],
+      "placement_basis": "North chain anchored at P10; B4 north face.",
+      "status": "provisional"
+    },
+    "P6": {
+      "x_east_mm": 7531.100000000001,
+      "y_south_mm": 3429.0,
+      "width_mm": 254.0,
+      "height_mm": 381.0,
+      "polygon": [
+        [
+          7531.1,
+          3429.0
+        ],
+        [
+          7785.1,
+          3429.0
+        ],
+        [
+          7785.1,
+          3810.0
+        ],
+        [
+          7531.1,
+          3810.0
+        ]
+      ],
+      "placement_basis": "West chain from P3; B3 west face.",
+      "status": "provisional"
+    },
+    "P7": {
+      "x_east_mm": 7404.100000000001,
+      "y_south_mm": 5892.8,
+      "width_mm": 381.0,
+      "height_mm": 228.6,
+      "polygon": [
+        [
+          7404.1,
+          5892.8
+        ],
+        [
+          7785.1,
+          5892.8
+        ],
+        [
+          7785.1,
+          6121.4
+        ],
+        [
+          7404.1,
+          6121.4
+        ]
+      ],
+      "placement_basis": "West chain; B3 west face.",
+      "status": "provisional"
+    },
+    "P12": {
+      "x_east_mm": 7391.4000000000015,
+      "y_south_mm": 10693.400000000001,
+      "width_mm": 393.7,
+      "height_mm": 228.6,
+      "polygon": [
+        [
+          7391.4,
+          10693.4
+        ],
+        [
+          7785.1,
+          10693.4
+        ],
+        [
+          7785.1,
+          10922.0
+        ],
+        [
+          7391.4,
+          10922.0
+        ]
+      ],
+      "placement_basis": "West chain; retains closure conflict against B4.",
+      "status": "provisional"
+    },
+    "P5": {
+      "x_east_mm": 2971.7999999999997,
+      "y_south_mm": 3429.0,
+      "width_mm": 457.2,
+      "height_mm": 241.3,
+      "polygon": [
+        [
+          2971.8,
+          3429.0
+        ],
+        [
+          3429.0,
+          3429.0
+        ],
+        [
+          3429.0,
+          3670.3
+        ],
+        [
+          2971.8,
+          3670.3
+        ]
+      ],
+      "placement_basis": "P4\u2013P5 clear; B5 south at P4 and full P5 depth.",
+      "status": "provisional"
+    },
+    "P9": {
+      "x_east_mm": 3289.3,
+      "y_south_mm": 7302.5,
+      "width_mm": 228.6,
+      "height_mm": 457.2,
+      "polygon": [
+        [
+          3289.3,
+          7302.5
+        ],
+        [
+          3517.9,
+          7302.5
+        ],
+        [
+          3517.9,
+          7759.7
+        ],
+        [
+          3289.3,
+          7759.7
+        ]
+      ],
+      "placement_basis": "P8\u2013P9 west clear and P5\u2013P9 north clear; not snapped to B6/B7.",
+      "status": "provisional"
+    }
+  },
+  "beams": {
+    "B1": {
+      "x_east_mm": 0,
+      "y_south_mm": 0,
+      "ew_extent_mm": 7785.100000000001,
+      "ns_extent_mm": 241.3,
+      "width_mm": 241.3,
+      "total_depth_mm": 457.2,
+      "polygon": [
+        [
+          0,
+          0
+        ],
+        [
+          7785.1,
+          0
+        ],
+        [
+          7785.1,
+          241.3
+        ],
+        [
+          0,
+          241.3
+        ]
+      ],
+      "placement_basis": "South faces P1/P2/P3.",
+      "status": "provisional"
+    },
+    "B2": {
+      "x_east_mm": 0,
+      "y_south_mm": 0,
+      "ew_extent_mm": 241.3,
+      "ns_extent_mm": 10515.6,
+      "width_mm": 241.3,
+      "total_depth_mm": 457.2,
+      "polygon": [
+        [
+          0,
+          0
+        ],
+        [
+          241.3,
+          0
+        ],
+        [
+          241.3,
+          10515.6
+        ],
+        [
+          0,
+          10515.6
+        ]
+      ],
+      "placement_basis": "East faces P1/P4/P8; ends at NE reference from east chain.",
+      "status": "provisional"
+    },
+    "B3": {
+      "x_east_mm": 7543.800000000001,
+      "y_south_mm": 0,
+      "ew_extent_mm": 241.3,
+      "ns_extent_mm": 10922.000000000002,
+      "width_mm": 241.3,
+      "total_depth_mm": 457.2,
+      "polygon": [
+        [
+          7543.8,
+          0
+        ],
+        [
+          7785.1,
+          0
+        ],
+        [
+          7785.1,
+          10922.0
+        ],
+        [
+          7543.8,
+          10922.0
+        ]
+      ],
+      "placement_basis": "West faces P3/P6/P7/P12.",
+      "status": "provisional"
+    },
+    "B4": {
+      "x_east_mm": 0,
+      "y_south_mm": 10274.300000000001,
+      "ew_extent_mm": 7785.100000000001,
+      "ns_extent_mm": 241.3,
+      "width_mm": 241.3,
+      "total_depth_mm": 457.2,
+      "polygon": [
+        [
+          0,
+          10274.3
+        ],
+        [
+          7785.1,
+          10274.3
+        ],
+        [
+          7785.1,
+          10515.6
+        ],
+        [
+          0,
+          10515.6
+        ]
+      ],
+      "placement_basis": "North faces P10/P11; P12 conflict retained. Extent to B3 does not assert rectangular closure.",
+      "status": "provisional"
+    },
+    "B5": {
+      "x_east_mm": 0,
+      "y_south_mm": 3429.0,
+      "ew_extent_mm": 7785.100000000001,
+      "ns_extent_mm": 241.3,
+      "width_mm": 241.3,
+      "total_depth_mm": 457.2,
+      "polygon": [
+        [
+          0,
+          3429.0
+        ],
+        [
+          7785.1,
+          3429.0
+        ],
+        [
+          7785.1,
+          3670.3
+        ],
+        [
+          0,
+          3670.3
+        ]
+      ],
+      "placement_basis": "South P4; entire P5 depth; north-face P6 constraint fails.",
+      "status": "provisional"
+    },
+    "B6": {
+      "x_east_mm": 3187.6999999999994,
+      "y_south_mm": 3429.0,
+      "ew_extent_mm": 241.3,
+      "ns_extent_mm": 7086.6,
+      "width_mm": 241.3,
+      "total_depth_mm": 457.2,
+      "polygon": [
+        [
+          3187.7,
+          3429.0
+        ],
+        [
+          3429.0,
+          3429.0
+        ],
+        [
+          3429.0,
+          10515.6
+        ],
+        [
+          3187.7,
+          10515.6
+        ]
+      ],
+      "placement_basis": "West face P5; P9/P11 constraints unresolved. No south extension.",
+      "status": "provisional"
+    },
+    "B7": {
+      "x_east_mm": 0,
+      "y_south_mm": 7162.8,
+      "ew_extent_mm": 7785.100000000001,
+      "ns_extent_mm": 241.3,
+      "width_mm": 241.3,
+      "total_depth_mm": 457.2,
+      "polygon": [
+        [
+          0,
+          7162.8
+        ],
+        [
+          7785.1,
+          7162.8
+        ],
+        [
+          7785.1,
+          7404.1
+        ],
+        [
+          0,
+          7404.1
+        ]
+      ],
+      "placement_basis": "South face P8; full connection to B3; P9 centering fails.",
+      "status": "provisional"
+    },
+    "B8": {
+      "x_east_mm": 3187.6999999999994,
+      "y_south_mm": 5886.450000000001,
+      "ew_extent_mm": 4597.4000000000015,
+      "ns_extent_mm": 241.3,
+      "width_mm": 241.3,
+      "total_depth_mm": 457.2,
+      "polygon": [
+        [
+          3187.7,
+          5886.45
+        ],
+        [
+          7785.1,
+          5886.45
+        ],
+        [
+          7785.1,
+          6127.75
+        ],
+        [
+          3187.7,
+          6127.75
+        ]
+      ],
+      "placement_basis": "Centered on P7: 6.35 mm overhang each side; joins full B3 and B6 widths.",
+      "status": "provisional"
+    },
+    "B9": {
+      "x_east_mm": 2730.4999999999995,
+      "y_south_mm": 0,
+      "ew_extent_mm": 241.3,
+      "ns_extent_mm": 3670.3,
+      "width_mm": 241.3,
+      "total_depth_mm": 457.2,
+      "polygon": [
+        [
+          2730.5,
+          0
+        ],
+        [
+          2971.8,
+          0
+        ],
+        [
+          2971.8,
+          3670.3
+        ],
+        [
+          2730.5,
+          3670.3
+        ]
+      ],
+      "placement_basis": "West face at P5 east face: zero area overlap. Joins B1 and B5.",
+      "status": "provisional"
+    },
+    "B10": {
+      "x_east_mm": 0,
+      "y_south_mm": 1727.2,
+      "ew_extent_mm": 2971.7999999999997,
+      "ns_extent_mm": 241.3,
+      "width_mm": 241.3,
+      "total_depth_mm": 457.2,
+      "polygon": [
+        [
+          0,
+          1727.2
+        ],
+        [
+          2971.8,
+          1727.2
+        ],
+        [
+          2971.8,
+          1968.5
+        ],
+        [
+          0,
+          1968.5
+        ]
+      ],
+      "placement_basis": "South face fixed 1727.2 from B1 outer south; joins B2/B9.",
+      "status": "provisional"
+    },
+    "B11": {
+      "x_east_mm": 4749.800000000001,
+      "y_south_mm": 5886.450000000001,
+      "ew_extent_mm": 241.3,
+      "ns_extent_mm": 1517.6499999999996,
+      "width_mm": 241.3,
+      "total_depth_mm": 457.2,
+      "polygon": [
+        [
+          4749.8,
+          5886.45
+        ],
+        [
+          4991.1,
+          5886.45
+        ],
+        [
+          4991.1,
+          7404.1
+        ],
+        [
+          4749.8,
+          7404.1
+        ]
+      ],
+      "placement_basis": "West face 2794 east of B3 outer west; joins B8/B7.",
+      "status": "provisional"
+    }
+  },
+  "sunken_boundaries": {
+    "ST1": {
+      "polygon": [
+        [
+          241.3,
+          241.3
+        ],
+        [
+          2730.5,
+          241.3
+        ],
+        [
+          2730.5,
+          1727.2
+        ],
+        [
+          241.3,
+          1727.2
+        ]
+      ],
+      "clear_ew_mm": 2489.1999999999994,
+      "clear_ns_mm": 1485.9,
+      "boundaries": [
+        "B1",
+        "B2",
+        "B9",
+        "B10"
+      ]
+    },
+    "ST2": {
+      "polygon": [
+        [
+          4991.1,
+          6127.75
+        ],
+        [
+          7543.8,
+          6127.75
+        ],
+        [
+          7543.8,
+          7162.8
+        ],
+        [
+          4991.1,
+          7162.8
+        ]
+      ],
+      "clear_ew_mm": 2552.7,
+      "clear_ns_mm": 1035.0499999999995,
+      "boundaries": [
+        "B3",
+        "B11",
+        "B7",
+        "B8"
+      ]
+    }
+  },
+  "checks": [
+    {
+      "constraint": "P1\u2013P2 clear west",
+      "category": "survey distance",
+      "actual_mm": 4241.8,
+      "required_mm": 4241.8,
+      "difference_mm": 0.0,
+      "difference_in": 0.0,
+      "passed": true
+    },
+    {
+      "constraint": "P2\u2013P3 clear west",
+      "category": "survey distance",
+      "actual_mm": 2692.4,
+      "required_mm": 2692.4,
+      "difference_mm": 0.0,
+      "difference_in": 0.0,
+      "passed": true
+    },
+    {
+      "constraint": "P1\u2013P4 clear north",
+      "category": "survey distance",
+      "actual_mm": 3048.0,
+      "required_mm": 3048.0,
+      "difference_mm": 0.0,
+      "difference_in": 0.0,
+      "passed": true
+    },
+    {
+      "constraint": "P4\u2013P8 clear north",
+      "category": "survey distance",
+      "actual_mm": 3352.8,
+      "required_mm": 3352.8,
+      "difference_mm": 0.0,
+      "difference_in": 0.0,
+      "passed": true
+    },
+    {
+      "constraint": "P8\u2013P10 clear north",
+      "category": "survey distance",
+      "actual_mm": 2743.2,
+      "required_mm": 2743.2,
+      "difference_mm": 0.0,
+      "difference_in": 0.0,
+      "passed": true
+    },
+    {
+      "constraint": "P10\u2013P11 clear west",
+      "category": "survey distance",
+      "actual_mm": 2717.8,
+      "required_mm": 2717.8,
+      "difference_mm": 0.0,
+      "difference_in": 0.0,
+      "passed": true
+    },
+    {
+      "constraint": "P11\u2013P12 clear west",
+      "category": "survey distance",
+      "actual_mm": 3558.9,
+      "required_mm": 3632.2,
+      "difference_mm": -73.3,
+      "difference_in": -2.8858268,
+      "passed": false
+    },
+    {
+      "constraint": "P12\u2013P7 clear south",
+      "category": "survey distance",
+      "actual_mm": 4572.0,
+      "required_mm": 4572.0,
+      "difference_mm": 0.0,
+      "difference_in": 0.0,
+      "passed": true
+    },
+    {
+      "constraint": "P7\u2013P6 clear south",
+      "category": "survey distance",
+      "actual_mm": 2082.8,
+      "required_mm": 2082.8,
+      "difference_mm": 0.0,
+      "difference_in": 0.0,
+      "passed": true
+    },
+    {
+      "constraint": "P6\u2013P3 clear south",
+      "category": "survey distance",
+      "actual_mm": 3048.0,
+      "required_mm": 3048.0,
+      "difference_mm": 0.0,
+      "difference_in": 0.0,
+      "passed": true
+    },
+    {
+      "constraint": "P4\u2013P5 clear west",
+      "category": "survey distance",
+      "actual_mm": 2743.2,
+      "required_mm": 2743.2,
+      "difference_mm": 0.0,
+      "difference_in": 0.0,
+      "passed": true
+    },
+    {
+      "constraint": "P5\u2013P6 clear west",
+      "category": "survey distance",
+      "actual_mm": 4102.1,
+      "required_mm": 3962.4,
+      "difference_mm": 139.7,
+      "difference_in": 5.5,
+      "passed": false
+    },
+    {
+      "constraint": "P8\u2013P9 clear west",
+      "category": "survey distance",
+      "actual_mm": 3048.0,
+      "required_mm": 3048.0,
+      "difference_mm": 0.0,
+      "difference_in": 0.0,
+      "passed": true
+    },
+    {
+      "constraint": "P5\u2013P9 clear north",
+      "category": "survey distance",
+      "actual_mm": 3632.2,
+      "required_mm": 3632.2,
+      "difference_mm": 0.0,
+      "difference_in": 0.0,
+      "passed": true
+    },
+    {
+      "constraint": "North-derived width minus south-derived width",
+      "category": "perimeter closure",
+      "actual_mm": 7858.4,
+      "required_mm": 7785.1,
+      "difference_mm": 73.3,
+      "difference_in": 2.8858268,
+      "passed": false
+    },
+    {
+      "constraint": "West-derived height minus east-derived height",
+      "category": "perimeter closure",
+      "actual_mm": 10922.0,
+      "required_mm": 10515.6,
+      "difference_mm": 406.4,
+      "difference_in": 16.0,
+      "passed": false
+    },
+    {
+      "constraint": "B5 north face aligned to P6 north face",
+      "category": "beam alignment",
+      "actual_mm": 3670.3,
+      "required_mm": 3810.0,
+      "difference_mm": -139.7,
+      "difference_in": -5.5,
+      "passed": false
+    },
+    {
+      "constraint": "B6 west face aligned to P5 west face",
+      "category": "beam alignment",
+      "actual_mm": 3429.0,
+      "required_mm": 3429.0,
+      "difference_mm": 0.0,
+      "difference_in": 0.0,
+      "passed": true
+    },
+    {
+      "constraint": "B6 east face aligned to P11 east face",
+      "category": "beam alignment",
+      "actual_mm": 3187.7,
+      "required_mm": 3438.8,
+      "difference_mm": -251.1,
+      "difference_in": -9.8858268,
+      "passed": false
+    },
+    {
+      "constraint": "P9 center on B6 center (nominal width difference allowance)",
+      "category": "beam alignment",
+      "actual_mm": 3403.6,
+      "required_mm": 3308.35,
+      "difference_mm": 95.25,
+      "difference_in": 3.75,
+      "passed": false
+    },
+    {
+      "constraint": "P9 center on B7 center",
+      "category": "beam alignment",
+      "actual_mm": 7531.1,
+      "required_mm": 7283.45,
+      "difference_mm": 247.65,
+      "difference_in": 9.75,
+      "passed": false
+    },
+    {
+      "constraint": "B4 north face aligned to P12 north face",
+      "category": "beam alignment",
+      "actual_mm": 10515.6,
+      "required_mm": 10922.0,
+      "difference_mm": -406.4,
+      "difference_in": -16.0,
+      "passed": false
+    },
+    {
+      "constraint": "P10 inset from actual NE east reference",
+      "category": "offset",
+      "actual_mm": 340,
+      "required_mm": 340,
+      "difference_mm": 0,
+      "difference_in": 0.0,
+      "passed": true
+    },
+    {
+      "constraint": "B10 south from B1 south",
+      "category": "offset",
+      "actual_mm": 1727.2,
+      "required_mm": 1727.2,
+      "difference_mm": 0.0,
+      "difference_in": 0.0,
+      "passed": true
+    },
+    {
+      "constraint": "B11 west from B3 west towards east",
+      "category": "offset",
+      "actual_mm": 2794.0,
+      "required_mm": 2794,
+      "difference_mm": 0.0,
+      "difference_in": 0.0,
+      "passed": true
+    },
+    {
+      "constraint": "B9/P5 positive-area overlap",
+      "category": "adjacency",
+      "actual_mm": 0.0,
+      "required_mm": 0,
+      "difference_mm": 0.0,
+      "difference_in": 0.0,
+      "passed": true
+    },
+    {
+      "constraint": "ST1 recorded clear north\u2013south",
+      "category": "sunken boundary",
+      "actual_mm": 1485.9,
+      "required_mm": 1485.9,
+      "difference_mm": 0.0,
+      "difference_in": 0.0,
+      "passed": true
+    },
+    {
+      "constraint": "ST2 recorded clear east\u2013west",
+      "category": "sunken boundary",
+      "actual_mm": 2552.7,
+      "required_mm": 2552.7,
+      "difference_mm": 0.0,
+      "difference_in": 0.0,
+      "passed": true
+    }
+  ],
+  "column_beam_connectivity": [
+    {
+      "column": "P1",
+      "beam": "B1",
+      "overlap_mm2": 55161.18,
+      "connected_in_plan": true
+    },
+    {
+      "column": "P1",
+      "beam": "B2",
+      "overlap_mm2": 87096.6,
+      "connected_in_plan": true
+    },
+    {
+      "column": "P2",
+      "beam": "B1",
+      "overlap_mm2": 91935.3,
+      "connected_in_plan": true
+    },
+    {
+      "column": "P3",
+      "beam": "B1",
+      "overlap_mm2": 58225.69,
+      "connected_in_plan": true
+    },
+    {
+      "column": "P3",
+      "beam": "B3",
+      "overlap_mm2": 91935.3,
+      "connected_in_plan": true
+    },
+    {
+      "column": "P4",
+      "beam": "B2",
+      "overlap_mm2": 87096.6,
+      "connected_in_plan": true
+    },
+    {
+      "column": "P4",
+      "beam": "B5",
+      "overlap_mm2": 55161.18,
+      "connected_in_plan": true
+    },
+    {
+      "column": "P5",
+      "beam": "B5",
+      "overlap_mm2": 110322.36,
+      "connected_in_plan": true
+    },
+    {
+      "column": "P5",
+      "beam": "B6",
+      "overlap_mm2": 58225.69,
+      "connected_in_plan": true
+    },
+    {
+      "column": "P6",
+      "beam": "B3",
+      "overlap_mm2": 91935.3,
+      "connected_in_plan": true
+    },
+    {
+      "column": "P6",
+      "beam": "B5",
+      "overlap_mm2": 61290.2,
+      "connected_in_plan": true
+    },
+    {
+      "column": "P7",
+      "beam": "B3",
+      "overlap_mm2": 55161.18,
+      "connected_in_plan": true
+    },
+    {
+      "column": "P7",
+      "beam": "B8",
+      "overlap_mm2": 87096.6,
+      "connected_in_plan": true
+    },
+    {
+      "column": "P8",
+      "beam": "B2",
+      "overlap_mm2": 91935.3,
+      "connected_in_plan": true
+    },
+    {
+      "column": "P8",
+      "beam": "B7",
+      "overlap_mm2": 58225.69,
+      "connected_in_plan": true
+    },
+    {
+      "column": "P9",
+      "beam": "B6",
+      "overlap_mm2": 63870.84,
+      "connected_in_plan": true
+    },
+    {
+      "column": "P9",
+      "beam": "B7",
+      "overlap_mm2": 23225.76,
+      "connected_in_plan": true
+    },
+    {
+      "column": "P10",
+      "beam": "B4",
+      "overlap_mm2": 87096.6,
+      "connected_in_plan": true
+    },
+    {
+      "column": "P11",
+      "beam": "B4",
+      "overlap_mm2": 89999.82,
+      "connected_in_plan": true
+    },
+    {
+      "column": "P11",
+      "beam": "B6",
+      "overlap_mm2": 0.0,
+      "connected_in_plan": false
+    },
+    {
+      "column": "P12",
+      "beam": "B3",
+      "overlap_mm2": 55161.18,
+      "connected_in_plan": true
+    },
+    {
+      "column": "P12",
+      "beam": "B4",
+      "overlap_mm2": 0.0,
+      "connected_in_plan": false
+    }
+  ],
+  "unexpected_column_beam_overlaps": [],
+  "beam_junctions": [
+    {
+      "beams": [
+        "B1",
+        "B2"
+      ],
+      "overlap_mm2": 58225.69,
+      "connected_in_plan": true
+    },
+    {
+      "beams": [
+        "B1",
+        "B3"
+      ],
+      "overlap_mm2": 58225.69,
+      "connected_in_plan": true
+    },
+    {
+      "beams": [
+        "B2",
+        "B4"
+      ],
+      "overlap_mm2": 58225.69,
+      "connected_in_plan": true
+    },
+    {
+      "beams": [
+        "B3",
+        "B4"
+      ],
+      "overlap_mm2": 58225.69,
+      "connected_in_plan": true
+    },
+    {
+      "beams": [
+        "B3",
+        "B7"
+      ],
+      "overlap_mm2": 58225.69,
+      "connected_in_plan": true
+    },
+    {
+      "beams": [
+        "B3",
+        "B8"
+      ],
+      "overlap_mm2": 58225.69,
+      "connected_in_plan": true
+    },
+    {
+      "beams": [
+        "B6",
+        "B8"
+      ],
+      "overlap_mm2": 58225.69,
+      "connected_in_plan": true
+    },
+    {
+      "beams": [
+        "B1",
+        "B9"
+      ],
+      "overlap_mm2": 58225.69,
+      "connected_in_plan": true
+    },
+    {
+      "beams": [
+        "B5",
+        "B9"
+      ],
+      "overlap_mm2": 58225.69,
+      "connected_in_plan": true
+    },
+    {
+      "beams": [
+        "B2",
+        "B10"
+      ],
+      "overlap_mm2": 58225.69,
+      "connected_in_plan": true
+    },
+    {
+      "beams": [
+        "B9",
+        "B10"
+      ],
+      "overlap_mm2": 58225.69,
+      "connected_in_plan": true
+    },
+    {
+      "beams": [
+        "B7",
+        "B11"
+      ],
+      "overlap_mm2": 58225.69,
+      "connected_in_plan": true
+    },
+    {
+      "beams": [
+        "B8",
+        "B11"
+      ],
+      "overlap_mm2": 58225.69,
+      "connected_in_plan": true
+    },
+    {
+      "beams": [
+        "B5",
+        "B6"
+      ],
+      "overlap_mm2": 58225.69,
+      "connected_in_plan": true
+    },
+    {
+      "beams": [
+        "B6",
+        "B7"
+      ],
+      "overlap_mm2": 58225.69,
+      "connected_in_plan": true
+    },
+    {
+      "beams": [
+        "B4",
+        "B6"
+      ],
+      "overlap_mm2": 58225.69,
+      "connected_in_plan": true
+    },
+    {
+      "beams": [
+        "B2",
+        "B5"
+      ],
+      "overlap_mm2": 58225.69,
+      "connected_in_plan": true
+    },
+    {
+      "beams": [
+        "B3",
+        "B5"
+      ],
+      "overlap_mm2": 58225.69,
+      "connected_in_plan": true
+    },
+    {
+      "beams": [
+        "B2",
+        "B7"
+      ],
+      "overlap_mm2": 58225.69,
+      "connected_in_plan": true
+    }
+  ],
+  "provisional_diagonals": {
+    "P2\u2013P5": {
+      "center_dx_mm": -1460.500000000001,
+      "center_dy_mm": 3429.0,
+      "center_distance_mm": 3727.0767700706147,
+      "nearest_rectangle_distance_mm": 3353.497465333767,
+      "status": "derived provisional; center and nearest-edge definitions explicitly distinguished"
+    },
+    "P7\u2013P9": {
+      "center_dx_mm": -4191.000000000001,
+      "center_dy_mm": 1524.0000000000005,
+      "center_distance_mm": 4459.490665984178,
+      "nearest_rectangle_distance_mm": 4061.71732768296,
+      "status": "derived provisional; center and nearest-edge definitions explicitly distinguished"
+    }
+  },
+  "assumptions": [
+    "All clear distances are interpreted as axis-projected facing-edge gaps, not slanted tape lengths between particular corners. Confirm exact surveyed corner pairs, especially inset P10.",
+    "Column rectangles remain axis-aligned with exact recorded sizes. Straight constant-width beams follow named face datums. No skew angle is inferred without a bearing or diagonal survey.",
+    "For this one provisional placement, the south chain sets west-face reference X; east and west northward chains are independently retained. P10/P11 set the B4 datum. The failed north chain is reported, not applied as an unrecorded size change.",
+    "P5 uses P4\u2013P5 X and B5/P4 south Y. P9 uses P8\u2013P9 X and P5\u2013P9 Y. Conflicting B6/B7 alignments remain visibly unresolved.",
+    "B8 is centered over P7; 241.3 versus 228.6 mm leaves 6.35 mm on each side. B6 centering at P9 is tested with the same nominal 12.7 mm width difference, but fails beyond that allowance.",
+    "B4 is drawn straight across to B3 at the P10/P11 north datum; it misses P12. This is an unresolved schematic run, not evidence of a rectangular house or a supported western corner.",
+    "Beam-to-beam ends extend through the receiving beam width to show full plan junctions. Overlap is a 2D connectivity check, not joint detailing.",
+    "Sunken beams are recorded only at ground-floor roof / first-floor floor structure. No repetition at other levels or sunken slab depth is assumed.",
+    "Actual NE reference is (0, east-chain north datum); P10 is inset 340 mm and is supported by B4 only. No corner column is inserted."
+  ]
+}

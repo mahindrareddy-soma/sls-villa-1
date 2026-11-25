@@ -2,7 +2,7 @@
 
 PROVISIONAL — constraints inconsistent; not a resolved as-built plan
 
-The data do not admit a single exact solution under the stated straight face-aligned beam constraints. No raw measurement was averaged or altered. The drawing is one explicitly prioritized provisional schematic. Existing villa files are not inputs and remain unchanged.
+The data do not admit a single exact solution under the stated straight face-aligned beam constraints. No raw measurement was averaged or altered. The drawing is one explicitly prioritized provisional schematic, now including the owner-authorized angled B6. Existing villa files are not inputs and remain unchanged.
 
 ## Independent perimeter closure
 
@@ -22,18 +22,27 @@ Signed difference = provisional actual minus required, in the coordinate/referen
 | North-derived width minus south-derived width | 7858.4 | 7785.1 | +73.3 | +2.8858268 |
 | West-derived height minus east-derived height | 10922 | 10515.6 | +406.4 | +16.0000000 |
 | B5 north face aligned to P6 north face | 3670.3 | 3810 | -139.7 | -5.5000000 |
-| B6 east face aligned to P11 east face | 3187.7 | 3438.8 | -251.1 | -9.8858268 |
-| P9 center on B6 center (nominal width difference allowance) | 3403.6 | 3308.35 | +95.25 | +3.7500000 |
+| P9 maximum east projection outside B6 | 52.6278 | 0 | +52.6278 | +2.0719617 |
+| P9 center on B6 center (nominal width difference allowance) | 3403.6 | 3454.28 | -50.6758 | -1.9951086 |
 | P9 center on B7 center | 7531.1 | 7283.45 | +247.65 | +9.7500000 |
 | B4 north face aligned to P12 north face | 10515.6 | 10922 | -406.4 | -16.0000000 |
 
+## Owner-authorized B6 angle revision
+
+B6 is straight, angled 2.100197° west of north. Acute/obtuse junction angles with horizontal B4/B5: 87.899803° / 92.100197°. Width remains 241.3 mm perpendicular to the beam axis.
+
+The west beam face is anchored to the P5 west face at P5 mid-depth; the east beam face is anchored to the P11 east face at P11 mid-depth. A sloping face cannot coincide along the entire vertical face of an unchanged rectangular column. This explicit point-anchor convention replaces the previous parallel-face assumption.
+
+P9 remains partially outside this straight beam: maximum east projection 52.628 mm (2.071962 in). Angling alone cannot satisfy all three given column constraints. Fully covering P9 requires a separately authorized bend, width change, or coordinate correction; none is applied.
+
+B8 retains its 241.3 mm width and unchanged west end; only its B6 end is cut to the new angled receiving face. All columns, other beams, raw measurements and sunken clear sizes remain unchanged.
+
 ## Plan connectivity
 
-20/22 required column/beam pairs have positive plan overlap; 19/19 prescribed beam junctions overlap. Plan contact alone does not satisfy face alignment or establish support.
+21/22 required column/beam pairs have positive plan overlap; 19/19 prescribed beam junctions overlap. Plan contact alone does not satisfy face alignment or establish support.
 
-- **Missing:** P11 / B6.
 - **Missing:** P12 / B4.
-- B6 ends 9.8 mm east of P11 east face: no plan overlap. B4 lies 177.8 mm south of P12 south face: no plan overlap. B3/B4 still overlap at a column-free location below P12; this is a conflict, not the intended supported corner.
+- Angled B6 now overlaps P11. B4 lies 177.8 mm south of P12 south face: no plan overlap. B3/B4 still overlap at a column-free location below P12; this is a conflict, not the intended supported corner.
 - B9 touches P5 at its east face with zero area overlap; B9 is separate from B6. All beams retain 241.3 mm width. No additional structural member is introduced.
 - Unexpected column/beam positive overlaps: 0 (see geometry JSON).
 
@@ -58,10 +67,10 @@ No diagonal was supplied by the survey. These are calculated only after provisio
 ## Assumptions and unresolved constraints
 
 1. All clear distances are interpreted as axis-projected facing-edge gaps, not slanted tape lengths between particular corners. Confirm exact surveyed corner pairs, especially inset P10.
-2. Column rectangles remain axis-aligned with exact recorded sizes. Straight constant-width beams follow named face datums. No skew angle is inferred without a bearing or diagonal survey.
+2. Column rectangles remain axis-aligned with exact recorded sizes. Beams follow named face datums except B6, which the owner explicitly authorized angling on 25 November 2026. Its calculated angle is provisional rather than a measured survey bearing.
 3. For this one provisional placement, the south chain sets west-face reference X; east and west northward chains are independently retained. P10/P11 set the B4 datum. The failed north chain is reported, not applied as an unrecorded size change.
-4. P5 uses P4–P5 X and B5/P4 south Y. P9 uses P8–P9 X and P5–P9 Y. Conflicting B6/B7 alignments remain visibly unresolved.
-5. B8 is centered over P7; 241.3 versus 228.6 mm leaves 6.35 mm on each side. B6 centering at P9 is tested with the same nominal 12.7 mm width difference, but fails beyond that allowance.
+4. P5 uses P4–P5 X and B5/P4 south Y. P9 uses P8–P9 X and P5–P9 Y. B6 is angled between its P5/P11 face anchors; P9 coverage and B7 alignment remain unresolved.
+5. B8 is centered over P7; 241.3 versus 228.6 mm leaves 6.35 mm on each side. B6 preserves 241.3 mm width perpendicular to its axis. P5 west and P11 east anchor points are at column mid-depth, not full coincident faces; P9 still projects outside the straight beam.
 6. B4 is drawn straight across to B3 at the P10/P11 north datum; it misses P12. This is an unresolved schematic run, not evidence of a rectangular house or a supported western corner.
 7. Beam-to-beam ends extend through the receiving beam width to show full plan junctions. Overlap is a 2D connectivity check, not joint detailing.
 8. Sunken beams are recorded only at ground-floor roof / first-floor floor structure. No repetition at other levels or sunken slab depth is assumed.
@@ -91,7 +100,7 @@ Coordinates are east/south faces in mm; polygon points use the stated +X west / 
 - Recheck each clear face gap and column N–S size in both perimeter height chains (16 in total disagreement).
 - Confirm the north chain, 340 mm inset reference and west external alignment (73.3 mm width disagreement).
 - Recheck P5–P6 clear and B5 north/south face references (139.7 mm differences).
-- Confirm B6 faces at P5/P9/P11 and P9 clearance from P8; the half-inch nominal width difference cannot resolve the measured offsets.
+- Confirm B6 face-anchor convention and P9 coverage and P9 clearance from P8; the half-inch nominal width difference cannot resolve the measured offsets.
 - Confirm B7 centering at P9 and P5–P9 north clear (247.65 mm center residual).
 - Supply surveyed corner-to-corner diagonals or bearings and exact endpoint descriptions to distinguish a skewed footprint from transcription/measurement conflicts.
 
@@ -99,11 +108,7 @@ Coordinates are east/south faces in mm; polygon points use the stated +X west / 
 
 - Raw survey JSON and original brief are separate from calculated geometry; generator verifies the brief hash and does not write raw survey data.
 - Survey JSON SHA-256: `3273058b9569f7521f406e23a6d751072fff5d28d3306afccb9b1fb99847ca72`.
-- 12 exact-size rectangular columns; 11 continuous constant-width beam polygons. All 28 numerical checks and full connectivity details are in structural-geometry.json.
+- 12 exact-size rectangular columns; 11 continuous constant-width beam polygons. All 30 numerical checks and full connectivity details are in structural-geometry.json.
 - Run `python3 scripts/build_structural_survey.py` from the repository. PNG rendering requires rsvg-convert. Viewer is self-contained and opens offline; toggles do not change geometry.
 - First-floor floor structure / ground-floor roof survey only; other levels unconfirmed. Total beam depth 457.2 mm includes slab thickness once.
 - This mapping is for visualization and verification, not a certified structural engineering design.
-
-## Viewer verification
-
-Chrome desktop and 390 px mobile checks passed: all five layer toggles, zoom/fit, 12 column labels, 12 columns, 11 beams, no page errors, no document overflow, and print controls hidden. The SVG/PNG was visually inspected. See viewer-validation.json and desktop/mobile captures. Repeat with `node scripts/check_structural_survey.cjs`.

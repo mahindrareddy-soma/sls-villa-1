@@ -469,32 +469,43 @@
       "status": "provisional"
     },
     "B6": {
-      "x_east_mm": 3187.6999999999994,
+      "x_east_mm": 3183.113351855903,
       "y_south_mm": 3429.0,
-      "ew_extent_mm": 241.3,
+      "ew_extent_mm": 501.34043048842614,
       "ns_extent_mm": 7086.6,
       "width_mm": 241.3,
       "total_depth_mm": 457.2,
       "polygon": [
         [
-          3187.7,
+          3183.113351855903,
           3429.0
         ],
         [
-          3429.0,
+          3424.5755498044277,
           3429.0
         ],
         [
-          3429.0,
+          3684.4537823443293,
           10515.6
         ],
         [
-          3187.7,
+          3442.9915843958047,
           10515.6
         ]
       ],
-      "placement_basis": "West face P5; P9/P11 constraints unresolved. No south extension.",
-      "status": "provisional"
+      "placement_basis": "Straight angled B6: west face at P5 mid-depth and east face at P11 mid-depth. P9 coverage independently checked. 241.3 mm perpendicular width; no extension south of P5.",
+      "status": "provisional",
+      "angle_from_north_degrees": 2.100197067520726,
+      "junction_angles_degrees": [
+        87.89980293247928,
+        92.10019706752072
+      ],
+      "horizontal_cross_section_mm": 241.46219794852442,
+      "face_anchor_stations_mm": {
+        "P5": 3549.65,
+        "P11": 10401.3
+      },
+      "P9_max_east_projection_beyond_beam_mm": 52.62782729695391
     },
     "B7": {
       "x_east_mm": 0,
@@ -525,31 +536,31 @@
       "status": "provisional"
     },
     "B8": {
-      "x_east_mm": 3187.6999999999994,
+      "x_east_mm": 3273.2324163657076,
       "y_south_mm": 5886.450000000001,
-      "ew_extent_mm": 4597.4000000000015,
+      "ew_extent_mm": 4511.867583634294,
       "ns_extent_mm": 241.3,
       "width_mm": 241.3,
       "total_depth_mm": 457.2,
       "polygon": [
         [
-          3187.7,
-          5886.45
+          3273.2324163657076,
+          5886.450000000001
         ],
         [
-          7785.1,
-          5886.45
+          7785.100000000001,
+          5886.450000000001
         ],
         [
-          7785.1,
-          6127.75
+          7785.100000000001,
+          6127.750000000001
         ],
         [
-          3187.7,
-          6127.75
+          3282.0813167568513,
+          6127.750000000001
         ]
       ],
-      "placement_basis": "Centered on P7: 6.35 mm overhang each side; joins full B3 and B6 widths.",
+      "placement_basis": "Centered on P7: 6.35 mm overhang each side; east end cut to angled B6 east face for a full-width junction.",
       "status": "provisional"
     },
     "B9": {
@@ -850,7 +861,7 @@
       "passed": false
     },
     {
-      "constraint": "B6 west face aligned to P5 west face",
+      "constraint": "B6 west face at P5 mid-depth",
       "category": "beam alignment",
       "actual_mm": 3429.0,
       "required_mm": 3429.0,
@@ -859,21 +870,39 @@
       "passed": true
     },
     {
-      "constraint": "B6 east face aligned to P11 east face",
+      "constraint": "B6 east face at P11 mid-depth",
       "category": "beam alignment",
-      "actual_mm": 3187.7,
+      "actual_mm": 3438.8,
       "required_mm": 3438.8,
-      "difference_mm": -251.1,
-      "difference_in": -9.8858268,
+      "difference_mm": 0.0,
+      "difference_in": 0.0,
+      "passed": true
+    },
+    {
+      "constraint": "B6 true perpendicular width",
+      "category": "beam width",
+      "actual_mm": 241.3,
+      "required_mm": 241.3,
+      "difference_mm": 0.0,
+      "difference_in": 0.0,
+      "passed": true
+    },
+    {
+      "constraint": "P9 maximum east projection outside B6",
+      "category": "beam coverage",
+      "actual_mm": 52.62783,
+      "required_mm": 0,
+      "difference_mm": 52.62783,
+      "difference_in": 2.0719617,
       "passed": false
     },
     {
       "constraint": "P9 center on B6 center (nominal width difference allowance)",
       "category": "beam alignment",
       "actual_mm": 3403.6,
-      "required_mm": 3308.35,
-      "difference_mm": 95.25,
-      "difference_in": 3.75,
+      "required_mm": 3454.27576,
+      "difference_mm": -50.67576,
+      "difference_in": -1.9951086,
       "passed": false
     },
     {
@@ -1001,7 +1030,7 @@
     {
       "column": "P5",
       "beam": "B6",
-      "overlap_mm2": 58225.69,
+      "overlap_mm2": 57997.92341,
       "connected_in_plan": true
     },
     {
@@ -1043,7 +1072,7 @@
     {
       "column": "P9",
       "beam": "B6",
-      "overlap_mm2": 63870.84,
+      "overlap_mm2": 84287.26213,
       "connected_in_plan": true
     },
     {
@@ -1067,8 +1096,8 @@
     {
       "column": "P11",
       "beam": "B6",
-      "overlap_mm2": 0.0,
-      "connected_in_plan": false
+      "overlap_mm2": 54958.7094,
+      "connected_in_plan": true
     },
     {
       "column": "P12",
@@ -1079,7 +1108,7 @@
     {
       "column": "P12",
       "beam": "B4",
-      "overlap_mm2": 0.0,
+      "overlap_mm2": 0,
       "connected_in_plan": false
     }
   ],
@@ -1138,7 +1167,7 @@
         "B6",
         "B8"
       ],
-      "overlap_mm2": 58225.69,
+      "overlap_mm2": 58264.82836,
       "connected_in_plan": true
     },
     {
@@ -1194,7 +1223,7 @@
         "B5",
         "B6"
       ],
-      "overlap_mm2": 58225.69,
+      "overlap_mm2": 58264.82836,
       "connected_in_plan": true
     },
     {
@@ -1202,7 +1231,7 @@
         "B6",
         "B7"
       ],
-      "overlap_mm2": 58225.69,
+      "overlap_mm2": 58264.82836,
       "connected_in_plan": true
     },
     {
@@ -1210,7 +1239,7 @@
         "B4",
         "B6"
       ],
-      "overlap_mm2": 58225.69,
+      "overlap_mm2": 58264.82836,
       "connected_in_plan": true
     },
     {
@@ -1256,10 +1285,10 @@
   },
   "assumptions": [
     "All clear distances are interpreted as axis-projected facing-edge gaps, not slanted tape lengths between particular corners. Confirm exact surveyed corner pairs, especially inset P10.",
-    "Column rectangles remain axis-aligned with exact recorded sizes. Straight constant-width beams follow named face datums. No skew angle is inferred without a bearing or diagonal survey.",
+    "Column rectangles remain axis-aligned with exact recorded sizes. Beams follow named face datums except B6, which the owner explicitly authorized angling on 25 November 2026. Its calculated angle is provisional rather than a measured survey bearing.",
     "For this one provisional placement, the south chain sets west-face reference X; east and west northward chains are independently retained. P10/P11 set the B4 datum. The failed north chain is reported, not applied as an unrecorded size change.",
-    "P5 uses P4\u2013P5 X and B5/P4 south Y. P9 uses P8\u2013P9 X and P5\u2013P9 Y. Conflicting B6/B7 alignments remain visibly unresolved.",
-    "B8 is centered over P7; 241.3 versus 228.6 mm leaves 6.35 mm on each side. B6 centering at P9 is tested with the same nominal 12.7 mm width difference, but fails beyond that allowance.",
+    "P5 uses P4\u2013P5 X and B5/P4 south Y. P9 uses P8\u2013P9 X and P5\u2013P9 Y. B6 is angled between its P5/P11 face anchors; P9 coverage and B7 alignment remain unresolved.",
+    "B8 is centered over P7; 241.3 versus 228.6 mm leaves 6.35 mm on each side. B6 preserves 241.3 mm width perpendicular to its axis. P5 west and P11 east anchor points are at column mid-depth, not full coincident faces; P9 still projects outside the straight beam.",
     "B4 is drawn straight across to B3 at the P10/P11 north datum; it misses P12. This is an unresolved schematic run, not evidence of a rectangular house or a supported western corner.",
     "Beam-to-beam ends extend through the receiving beam width to show full plan junctions. Overlap is a 2D connectivity check, not joint detailing.",
     "Sunken beams are recorded only at ground-floor roof / first-floor floor structure. No repetition at other levels or sunken slab depth is assumed.",

@@ -1,0 +1,12 @@
+{
+  "columns_unchanged": true,
+  "other_nine_beams_unchanged": true,
+  "sunken_clear_sizes_unchanged": true,
+  "raw_survey_unchanged": true,
+  "B6_perpendicular_width_mm": 241.30000000000018,
+  "B6_angle_degrees": 2.100197067520726,
+  "P9_max_uncovered_mm": 52.62782729695391,
+  "all_B6_required_column_contacts": true,
+  "all_beam_junctions_connected": true,
+  "unexpected_column_beam_overlaps": 0
+}

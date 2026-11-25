@@ -40,10 +40,34 @@ beam('B2',0,0,w,H,'East faces P1/P4/P8; ends at NE reference from east chain.')
 beam('B3',W-w,0,w,edge('P12','n'),'West faces P3/P6/P7/P12.')
 beam('B4',0,H-w,W,w,'North faces P10/P11; P12 conflict retained. Extent to B3 does not assert rectangular closure.')
 beam('B5',0,edge('P4','s'),W,w,'South P4; entire P5 depth; north-face P6 constraint fails.')
-beam('B6',edge('P5','w')-w,edge('P5','s'),w,H-edge('P5','s'),'West face P5; P9/P11 constraints unresolved. No south extension.')
+# Owner revision: allow a straight skew B6, with unchanged perpendicular width.
+# Face anchors are taken at column mid-depth; an angled face cannot coincide
+# along an entire axis-aligned column face. Keep P9 position independently surveyed.
+y5=(edge('P5','s')+edge('P5','n'))/2
+y11=(edge('P11','s')+edge('P11','n'))/2
+slope=0.0
+for _ in range(30):
+    cross_width=w*math.sqrt(1+slope*slope)
+    slope=(edge('P11','e')-edge('P5','w')+cross_width)/(y11-y5)
+cross_width=w*math.sqrt(1+slope*slope)
+def b6_east(y): return edge('P5','w')-cross_width+slope*(y-y5)
+def b6_west(y): return b6_east(y)+cross_width
+y0=edge('P5','s')
+beam('B6',b6_east(y0),y0,cross_width,H-y0,'Straight angled B6: west face at P5 mid-depth and east face at P11 mid-depth. P9 coverage independently checked. 241.3 mm perpendicular width; no extension south of P5.')
+B['B6']['polygon']=[[b6_east(y0),y0],[b6_west(y0),y0],[b6_west(H),H],[b6_east(H),H]]
+B['B6']['ew_extent_mm']=b6_west(H)-b6_east(y0)
+B['B6']['angle_from_north_degrees']=math.degrees(math.atan(slope))
+B['B6']['junction_angles_degrees']=[90-math.degrees(math.atan(slope)),90+math.degrees(math.atan(slope))]
+B['B6']['horizontal_cross_section_mm']=cross_width
+B['B6']['face_anchor_stations_mm']={'P5':y5,'P11':y11}
+y9=(edge('P9','s')+edge('P9','n'))/2
+p9_uncovered=max(0,max(b6_east(edge('P9','s')),b6_east(edge('P9','n')))-edge('P9','e'))
+B['B6']['P9_max_east_projection_beyond_beam_mm']=p9_uncovered
+
 beam('B7',0,edge('P8','s'),W,w,'South face P8; full connection to B3; P9 centering fails.')
 y8=(edge('P7','s')+edge('P7','n')-w)/2
-beam('B8',B['B6']['x_east_mm'],y8,W-B['B6']['x_east_mm'],w,'Centered on P7: 6.35 mm overhang each side; joins full B3 and B6 widths.')
+beam('B8',b6_east(y8),y8,W-b6_east(y8),w,'Centered on P7: 6.35 mm overhang each side; east end cut to angled B6 east face for a full-width junction.')
+B['B8']['polygon']=[[b6_east(y8),y8],[W,y8],[W,y8+w],[b6_east(y8+w),y8+w]]
 beam('B9',edge('P5','e')-w,0,w,edge('P4','s')+w,'West face at P5 east face: zero area overlap. Joins B1 and B5.')
 beam('B10',0,s['offsets']['B10_south_from_B1_south_mm'],edge('P5','e'),w,'South face fixed 1727.2 from B1 outer south; joins B2/B9.')
 x11=W-s['offsets']['B11_west_from_B3_west_towards_east_mm']
@@ -59,19 +83,34 @@ Wn=s['offsets']['P10_east_face_from_NE_mm']+size('P10','ew')+dist('P10','P11')+s
 check('North-derived width minus south-derived width',Wn,W,'perimeter closure')
 check('West-derived height minus east-derived height',edge('P12','n'),H,'perimeter closure')
 check('B5 north face aligned to P6 north face',B['B5']['y_south_mm']+w,edge('P6','n'),'beam alignment')
-check('B6 west face aligned to P5 west face',B['B6']['x_east_mm']+w,edge('P5','w'),'beam alignment')
-check('B6 east face aligned to P11 east face',B['B6']['x_east_mm'],edge('P11','e'),'beam alignment')
-check('P9 center on B6 center (nominal width difference allowance)',(edge('P9','e')+edge('P9','w'))/2,B['B6']['x_east_mm']+w/2,'beam alignment')
+check('B6 west face at P5 mid-depth',b6_west(y5),edge('P5','w'),'beam alignment')
+check('B6 east face at P11 mid-depth',b6_east(y11),edge('P11','e'),'beam alignment')
+check('B6 true perpendicular width',cross_width/math.sqrt(1+slope*slope),w,'beam width')
+check('P9 maximum east projection outside B6',p9_uncovered,0,'beam coverage')
+check('P9 center on B6 center (nominal width difference allowance)',(edge('P9','e')+edge('P9','w'))/2,b6_east(y9)+cross_width/2,'beam alignment')
 check('P9 center on B7 center',(edge('P9','s')+edge('P9','n'))/2,B['B7']['y_south_mm']+w/2,'beam alignment')
 check('B4 north face aligned to P12 north face',H,edge('P12','n'),'beam alignment')
 check('P10 inset from actual NE east reference',edge('P10','e'),340,'offset')
 check('B10 south from B1 south',B['B10']['y_south_mm'],1727.2,'offset')
 check('B11 west from B3 west towards east',W-(B['B11']['x_east_mm']+w),2794,'offset')
 def bounds(o):
-    p=o['polygon']; return p[0][0],p[0][1],p[2][0],p[2][1]
+    p=o['polygon']; return min(v[0] for v in p),min(v[1] for v in p),max(v[0] for v in p),max(v[1] for v in p)
 def overlap(a,b):
-    a0,a1,a2,a3=bounds(a); b0,b1,b2,b3=bounds(b)
-    return max(0,min(a2,b2)-max(a0,b0))*max(0,min(a3,b3)-max(a1,b1))
+    # Sutherland–Hodgman clipping of convex CCW polygons, including skew B6.
+    subject=[tuple(p) for p in a['polygon']]
+    clip=b['polygon']
+    def cross(u,v): return u[0]*v[1]-u[1]*v[0]
+    for j,A in enumerate(clip):
+        D=clip[(j+1)%len(clip)]; e=(D[0]-A[0],D[1]-A[1]); old=subject;subject=[]
+        if not old: break
+        for k,Q in enumerate(old):
+            P=old[k-1]
+            cp=cross(e,(P[0]-A[0],P[1]-A[1])); cq=cross(e,(Q[0]-A[0],Q[1]-A[1]))
+            ip=cp>=-1e-8; iq=cq>=-1e-8
+            if ip!=iq:
+                t=cp/(cp-cq);subject.append((P[0]+t*(Q[0]-P[0]),P[1]+t*(Q[1]-P[1])))
+            if iq: subject.append(Q)
+    return abs(sum(P[0]*subject[(i+1)%len(subject)][1]-subject[(i+1)%len(subject)][0]*P[1] for i,P in enumerate(subject)))/2 if len(subject)>=3 else 0
 connections=[]
 for c,beams in s['connectivity'].items():
     for b in beams:
@@ -98,10 +137,10 @@ for a,b in [('P2','P5'),('P7','P9')]:
     diagonals[f'{a}–{b}']={'center_dx_mm':dx,'center_dy_mm':dy,'center_distance_mm':math.hypot(dx,dy),'nearest_rectangle_distance_mm':math.hypot(gapx,gapy),'status':'derived provisional; center and nearest-edge definitions explicitly distinguished'}
 assumptions=[
  'All clear distances are interpreted as axis-projected facing-edge gaps, not slanted tape lengths between particular corners. Confirm exact surveyed corner pairs, especially inset P10.',
- 'Column rectangles remain axis-aligned with exact recorded sizes. Straight constant-width beams follow named face datums. No skew angle is inferred without a bearing or diagonal survey.',
+ 'Column rectangles remain axis-aligned with exact recorded sizes. Beams follow named face datums except B6, which the owner explicitly authorized angling on 25 November 2026. Its calculated angle is provisional rather than a measured survey bearing.',
  'For this one provisional placement, the south chain sets west-face reference X; east and west northward chains are independently retained. P10/P11 set the B4 datum. The failed north chain is reported, not applied as an unrecorded size change.',
- 'P5 uses P4–P5 X and B5/P4 south Y. P9 uses P8–P9 X and P5–P9 Y. Conflicting B6/B7 alignments remain visibly unresolved.',
- 'B8 is centered over P7; 241.3 versus 228.6 mm leaves 6.35 mm on each side. B6 centering at P9 is tested with the same nominal 12.7 mm width difference, but fails beyond that allowance.',
+ 'P5 uses P4–P5 X and B5/P4 south Y. P9 uses P8–P9 X and P5–P9 Y. B6 is angled between its P5/P11 face anchors; P9 coverage and B7 alignment remain unresolved.',
+ 'B8 is centered over P7; 241.3 versus 228.6 mm leaves 6.35 mm on each side. B6 preserves 241.3 mm width perpendicular to its axis. P5 west and P11 east anchor points are at column mid-depth, not full coincident faces; P9 still projects outside the straight beam.',
  'B4 is drawn straight across to B3 at the P10/P11 north datum; it misses P12. This is an unresolved schematic run, not evidence of a rectangular house or a supported western corner.',
  'Beam-to-beam ends extend through the receiving beam width to show full plan junctions. Overlap is a 2D connectivity check, not joint detailing.',
  'Sunken beams are recorded only at ground-floor roof / first-floor floor structure. No repetition at other levels or sunken slab depth is assumed.',
@@ -156,7 +195,7 @@ for key,c in C.items():
 add('</g><g id="beam-labels">')
 for key,b in B.items():
     x,y=xy(b['x_east_mm']+b['ew_extent_mm']/2,b['y_south_mm']+b['ns_extent_mm']/2)
-    if key=='B6': y=xy(0,4600)[1]
+    if key=='B6': x,y=xy(b6_east(4600)+cross_width/2,4600)
     if key=='B9': y=xy(0,2500)[1]
     add(text(x,y+5,key,'beamlabel'))
 add('</g><g id="dimension-lines">')
@@ -196,7 +235,7 @@ add(text(1300,166,'N','label'));add(text(1300,287,'E →','small'))
 # Unresolved region marker is annotation only, not a structural member.
 x,y=xy(W,edge('P12','n'));add(text(x+15,y-90,'P12 / B4 unresolved','warning','start'))
 add(text(1200,720,'CONFLICTS','label','start'))
-for j,t in enumerate(['West height +16″','North width +2.8858″','P5–P6 clear +5.5″','B5 / P6 north −5.5″','B6 misses P11 by 0.3858″','P9 off B6 / B7 axes','* measured label differs','from rendered clear gap']): add(text(1200,750+j*25,t,'note','start'))
+for j,t in enumerate(['West height +16″','North width +2.8858″','P5–P6 clear +5.5″','B5 / P6 north −5.5″','B6 angled to P11 / P5','P9 coverage unresolved','* measured label differs','from rendered clear gap']): add(text(1200,750+j*25,t,'note','start'))
 add(text(75,1460,'Dark blue: RCC columns · Gray: 9.5″ wide RCC beams · Total beam depth 18″ including slab','small','start'))
 add(text(75,1487,'Origin: actual SE external corner (0,0) · +X west / +Y north · No column at B2–B4 NE junction','small','start'))
 add(text(75,1514,'As-measured mapping for verification; unresolved geometry is not a certified structural design.','small','start'))
@@ -204,12 +243,13 @@ add('</svg>')
 svg=''.join(parts)
 (OUT/'structural-plan.svg').write_text(svg)
 fail=[c for c in checks if not c['passed']]
-report=['# Villa structural survey validation — 25 November 2026','',g['status'],'','The data do not admit a single exact solution under the stated straight face-aligned beam constraints. No raw measurement was averaged or altered. The drawing is one explicitly prioritized provisional schematic. Existing villa files are not inputs and remain unchanged.','', '## Independent perimeter closure','',f'South chain: {W:g} mm. North chain including the 340 mm NE offset: {Wn:g} mm. Difference: {Wn-W:.3f} mm ({(Wn-W)/25.4:.7f} in).',f'East chain: {H:g} mm. West chain: {edge("P12","n"):g} mm. Difference: {edge("P12","n")-H:.3f} mm ({(edge("P12","n")-H)/25.4:g} in).','', 'These are independent axis projections, not proof that any side is square. The site needs bearings/diagonals or explicit correction of conflicting face measurements. The P10–P11–P12 north chain is not silently stretched to meet the south-derived west face.','', '## Nonzero residuals','', 'Signed difference = provisional actual minus required, in the coordinate/reference stated.','', '| Constraint | Actual mm | Required mm | Difference mm | Difference in |','|---|---:|---:|---:|---:|']
+report=['# Villa structural survey validation — 25 November 2026','',g['status'],'','The data do not admit a single exact solution under the stated straight face-aligned beam constraints. No raw measurement was averaged or altered. The drawing is one explicitly prioritized provisional schematic, now including the owner-authorized angled B6. Existing villa files are not inputs and remain unchanged.','', '## Independent perimeter closure','',f'South chain: {W:g} mm. North chain including the 340 mm NE offset: {Wn:g} mm. Difference: {Wn-W:.3f} mm ({(Wn-W)/25.4:.7f} in).',f'East chain: {H:g} mm. West chain: {edge("P12","n"):g} mm. Difference: {edge("P12","n")-H:.3f} mm ({(edge("P12","n")-H)/25.4:g} in).','', 'These are independent axis projections, not proof that any side is square. The site needs bearings/diagonals or explicit correction of conflicting face measurements. The P10–P11–P12 north chain is not silently stretched to meet the south-derived west face.','', '## Nonzero residuals','', 'Signed difference = provisional actual minus required, in the coordinate/reference stated.','', '| Constraint | Actual mm | Required mm | Difference mm | Difference in |','|---|---:|---:|---:|---:|']
 for c in fail: report.append(f'| {c["constraint"]} | {c["actual_mm"]:g} | {c["required_mm"]:g} | {c["difference_mm"]:+g} | {c["difference_in"]:+.7f} |')
+report += ['', '## Owner-authorized B6 angle revision', '', f'B6 is straight, angled {B["B6"]["angle_from_north_degrees"]:.6f}° west of north. Acute/obtuse junction angles with horizontal B4/B5: {B["B6"]["junction_angles_degrees"][0]:.6f}° / {B["B6"]["junction_angles_degrees"][1]:.6f}°. Width remains 241.3 mm perpendicular to the beam axis.', '', 'The west beam face is anchored to the P5 west face at P5 mid-depth; the east beam face is anchored to the P11 east face at P11 mid-depth. A sloping face cannot coincide along the entire vertical face of an unchanged rectangular column. This explicit point-anchor convention replaces the previous parallel-face assumption.', '', f'P9 remains partially outside this straight beam: maximum east projection {p9_uncovered:.3f} mm ({p9_uncovered/25.4:.6f} in). Angling alone cannot satisfy all three given column constraints. Fully covering P9 requires a separately authorized bend, width change, or coordinate correction; none is applied.', '', 'B8 retains its 241.3 mm width and unchanged west end; only its B6 end is cut to the new angled receiving face. All columns, other beams, raw measurements and sunken clear sizes remain unchanged.']
 report+=['','## Plan connectivity','',f'{sum(v["connected_in_plan"] for v in connections)}/{len(connections)} required column/beam pairs have positive plan overlap; {sum(v["connected_in_plan"] for v in junctions)}/{len(junctions)} prescribed beam junctions overlap. Plan contact alone does not satisfy face alignment or establish support.','']
 for v in connections:
     if not v['connected_in_plan']: report.append(f'- **Missing:** {v["column"]} / {v["beam"]}.')
-report+=['- B6 ends 9.8 mm east of P11 east face: no plan overlap. B4 lies 177.8 mm south of P12 south face: no plan overlap. B3/B4 still overlap at a column-free location below P12; this is a conflict, not the intended supported corner.','- B9 touches P5 at its east face with zero area overlap; B9 is separate from B6. All beams retain 241.3 mm width. No additional structural member is introduced.',f'- Unexpected column/beam positive overlaps: {len(unexpected)} (see geometry JSON).','', '## Provisional sunken clear sizes','', '| Boundary | E–W | N–S |','|---|---|---|']
+report+=['- Angled B6 now overlaps P11. B4 lies 177.8 mm south of P12 south face: no plan overlap. B3/B4 still overlap at a column-free location below P12; this is a conflict, not the intended supported corner.','- B9 touches P5 at its east face with zero area overlap; B9 is separate from B6. All beams retain 241.3 mm width. No additional structural member is introduced.',f'- Unexpected column/beam positive overlaps: {len(unexpected)} (see geometry JSON).','', '## Provisional sunken clear sizes','', '| Boundary | E–W | N–S |','|---|---|---|']
 for k,o in sunken.items(): report.append(f'| {k} | {o["clear_ew_mm"]:.3f} mm / {fi(o["clear_ew_mm"])} | {o["clear_ns_mm"]:.3f} mm / {fi(o["clear_ns_mm"])} |')
 report+=['','ST1 uses B10 south face as its north clear face. ST2 uses B11 west face as its east clear face. These sizes depend on the provisional conflicting global geometry; only ST1 N–S and ST2 E–W are directly fixed by the supplied offsets.','', '## Diagonal relationships','', '| Pair | Center ΔX mm | Center ΔY mm | Center distance mm | Nearest rectangle distance mm |','|---|---:|---:|---:|---:|']
 for k,v in diagonals.items(): report.append(f'| {k} | {v["center_dx_mm"]:.3f} | {v["center_dy_mm"]:.3f} | {v["center_distance_mm"]:.3f} | {v["nearest_rectangle_distance_mm"]:.3f} |')
@@ -217,11 +257,11 @@ report+=['','No diagonal was supplied by the survey. These are calculated only a
 report+=['','## Provisional column coordinate schedule','', 'Coordinates are east/south faces in mm; polygon points use the stated +X west / +Y north system. Sizes are unchanged raw survey sizes.','', '| Column | East X mm | South Y mm | E–W size | N–S size |','|---|---:|---:|---|---|']
 for k in sorted(C,key=lambda k:int(k[1:])):
     v=C[k]; report.append(f'| {k} | {v["x_east_mm"]:.3f} | {v["y_south_mm"]:.3f} | {fi(v["width_mm"])} | {fi(v["height_mm"])} |')
-report+=['','## Measurements needed to resolve the plan','', '- Recheck each clear face gap and column N–S size in both perimeter height chains (16 in total disagreement).','- Confirm the north chain, 340 mm inset reference and west external alignment (73.3 mm width disagreement).','- Recheck P5–P6 clear and B5 north/south face references (139.7 mm differences).','- Confirm B6 faces at P5/P9/P11 and P9 clearance from P8; the half-inch nominal width difference cannot resolve the measured offsets.','- Confirm B7 centering at P9 and P5–P9 north clear (247.65 mm center residual).','- Supply surveyed corner-to-corner diagonals or bearings and exact endpoint descriptions to distinguish a skewed footprint from transcription/measurement conflicts.','', '## Reproducibility and checks','', '- Raw survey JSON and original brief are separate from calculated geometry; generator verifies the brief hash and does not write raw survey data.',f'- Survey JSON SHA-256: `{g["survey_sha256"]}`.',f'- {len(C)} exact-size rectangular columns; {len(B)} continuous constant-width beam polygons. All {len(checks)} numerical checks and full connectivity details are in structural-geometry.json.', '- Run `python3 scripts/build_structural_survey.py` from the repository. PNG rendering requires rsvg-convert. Viewer is self-contained and opens offline; toggles do not change geometry.','- First-floor floor structure / ground-floor roof survey only; other levels unconfirmed. Total beam depth 457.2 mm includes slab thickness once.','- This mapping is for visualization and verification, not a certified structural engineering design.','']
+report+=['','## Measurements needed to resolve the plan','', '- Recheck each clear face gap and column N–S size in both perimeter height chains (16 in total disagreement).','- Confirm the north chain, 340 mm inset reference and west external alignment (73.3 mm width disagreement).','- Recheck P5–P6 clear and B5 north/south face references (139.7 mm differences).','- Confirm B6 face-anchor convention and P9 coverage and P9 clearance from P8; the half-inch nominal width difference cannot resolve the measured offsets.','- Confirm B7 centering at P9 and P5–P9 north clear (247.65 mm center residual).','- Supply surveyed corner-to-corner diagonals or bearings and exact endpoint descriptions to distinguish a skewed footprint from transcription/measurement conflicts.','', '## Reproducibility and checks','', '- Raw survey JSON and original brief are separate from calculated geometry; generator verifies the brief hash and does not write raw survey data.',f'- Survey JSON SHA-256: `{g["survey_sha256"]}`.',f'- {len(C)} exact-size rectangular columns; {len(B)} continuous constant-width beam polygons. All {len(checks)} numerical checks and full connectivity details are in structural-geometry.json.', '- Run `python3 scripts/build_structural_survey.py` from the repository. PNG rendering requires rsvg-convert. Viewer is self-contained and opens offline; toggles do not change geometry.','- First-floor floor structure / ground-floor roof survey only; other levels unconfirmed. Total beam depth 457.2 mm includes slab thickness once.','- This mapping is for visualization and verification, not a certified structural engineering design.','']
 (OUT/'validation-report.md').write_text('\n'.join(report))
 controls=[('column-labels','Column labels',True),('beam-labels','Beam labels',True),('dimension-lines','Dimension lines',True),('sunken-boundaries','Sunken boundaries',False),('coordinate-grid','Coordinate grid (mm)',False)]
 inputs=''.join(f'<label><input type="checkbox" data-layer="{k}" {"checked" if on else ""}>{label}</label>' for k,label,on in controls)
-page='''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Villa structural survey · 25 November 2026</title><style>*{box-sizing:border-box}body{margin:0;background:#eef1f5;color:#172b45;font:15px system-ui}header{padding:22px 28px;background:white;border-bottom:1px solid #d6dde6}h1{font-size:24px;margin:0 0 6px}p{margin:8px 0;line-height:1.5}.notice{background:#fff1de;border-left:4px solid #b65a22;padding:12px 16px;margin:16px 0}nav,.controls{display:flex;gap:16px;flex-wrap:wrap;align-items:center}a{color:#204e81}label{display:flex;align-items:center;gap:6px}button{padding:7px 12px;background:white;border:1px solid #bac7d7;border-radius:5px;color:#172b45;cursor:pointer}main{max-width:1600px;margin:18px auto;padding:0 16px}#canvas{overflow:auto;max-height:78vh;background:white;border:1px solid #d6dde6;margin-top:16px}#canvas svg{display:block;width:100%;height:auto;min-width:680px}.hint{font-size:13px;color:#53657b}@media print{header,.controls,.hint{display:none}main{margin:0;padding:0}#canvas{border:0;max-height:none;overflow:visible}#canvas svg{width:100%!important;min-width:0}@page{size:A3 portrait;margin:8mm}}</style><header><h1>Villa / structural survey</h1><p>25 November 2026 · 12 RCC columns · 11 RCC beams · North up / east right</p><div class="notice"><strong>Provisional — measured constraints conflict.</strong> Perimeter height differs by 406.4 mm (16″); width differs by 73.3 mm (2.8858″). Face alignments also conflict. No measurements were averaged. Read the validation report before relying on this mapping.</div><nav><a href="structural-plan.svg" download>SVG</a><a href="structural-plan.png">PNG preview</a><a href="survey-data.json">Raw survey</a><a href="structural-geometry.json">Geometry & checks</a><a href="validation-report.md">Validation report</a></nav></header><main><div class="controls">'''+inputs+'''<button id="minus" aria-label="Zoom out">−</button><span id="zoom">100%</span><button id="plus" aria-label="Zoom in">+</button><button id="fit">Fit</button><button id="print">Print</button></div><p class="hint">Dimensions are clear face gaps unless identified as beam-face offsets. “Measured *” marks a conflicting value; the physical rendered gap differs. Sunken boundaries and millimeter coordinate grid start hidden. Horizontal × vertical sunken sizes are clear dimensions.</p><div id="canvas">'''+svg+'''</div><p class="hint">Origin: actual south-east external corner; +X west and +Y north. As-measured structural mapping for visualization and verification; not a certified structural engineering design.</p></main><script>document.querySelectorAll('[data-layer]').forEach(el=>el.addEventListener('change',()=>{document.getElementById(el.dataset.layer).style.display=el.checked?'':'none'}));let zoom=1;const diagram=document.querySelector('#canvas svg');function scale(){diagram.style.width=(zoom*100)+'%';document.getElementById('zoom').textContent=Math.round(zoom*100)+'%'}document.getElementById('plus').onclick=()=>{zoom=Math.min(3,zoom+.25);scale()};document.getElementById('minus').onclick=()=>{zoom=Math.max(.5,zoom-.25);scale()};document.getElementById('fit').onclick=()=>{zoom=1;scale()};document.getElementById('print').onclick=()=>window.print();</script></html>'''
+page='''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Villa structural survey · 25 November 2026</title><style>*{box-sizing:border-box}body{margin:0;background:#eef1f5;color:#172b45;font:15px system-ui}header{padding:22px 28px;background:white;border-bottom:1px solid #d6dde6}h1{font-size:24px;margin:0 0 6px}p{margin:8px 0;line-height:1.5}.notice{background:#fff1de;border-left:4px solid #b65a22;padding:12px 16px;margin:16px 0}nav,.controls{display:flex;gap:16px;flex-wrap:wrap;align-items:center}a{color:#204e81}label{display:flex;align-items:center;gap:6px}button{padding:7px 12px;background:white;border:1px solid #bac7d7;border-radius:5px;color:#172b45;cursor:pointer}main{max-width:1600px;margin:18px auto;padding:0 16px}#canvas{overflow:auto;max-height:78vh;background:white;border:1px solid #d6dde6;margin-top:16px}#canvas svg{display:block;width:100%;height:auto;min-width:680px}.hint{font-size:13px;color:#53657b}@media print{header,.controls,.hint{display:none}main{margin:0;padding:0}#canvas{border:0;max-height:none;overflow:visible}#canvas svg{width:100%!important;min-width:0}@page{size:A3 portrait;margin:8mm}}</style><header><h1>Villa / structural survey</h1><p>25 November 2026 · 12 RCC columns · 11 RCC beams · North up / east right</p><div class="notice"><strong>Provisional — measured constraints conflict.</strong> Perimeter height differs by 406.4 mm (16″); width differs by 73.3 mm (2.8858″). B6 is angled 2.1002° between P5/P11 face-midpoint anchors; P9 still projects 52.6 mm beyond it. Other face alignments also conflict. No measurements were averaged. Read the validation report before relying on this mapping.</div><nav><a href="structural-plan.svg" download>SVG</a><a href="structural-plan.png">PNG preview</a><a href="survey-data.json">Raw survey</a><a href="structural-geometry.json">Geometry & checks</a><a href="validation-report.md">Validation report</a></nav></header><main><div class="controls">'''+inputs+'''<button id="minus" aria-label="Zoom out">−</button><span id="zoom">100%</span><button id="plus" aria-label="Zoom in">+</button><button id="fit">Fit</button><button id="print">Print</button></div><p class="hint">Dimensions are clear face gaps unless identified as beam-face offsets. “Measured *” marks a conflicting value; the physical rendered gap differs. Sunken boundaries and millimeter coordinate grid start hidden. Horizontal × vertical sunken sizes are clear dimensions.</p><div id="canvas">'''+svg+'''</div><p class="hint">Origin: actual south-east external corner; +X west and +Y north. As-measured structural mapping for visualization and verification; not a certified structural engineering design.</p></main><script>document.querySelectorAll('[data-layer]').forEach(el=>el.addEventListener('change',()=>{document.getElementById(el.dataset.layer).style.display=el.checked?'':'none'}));let zoom=1;const diagram=document.querySelector('#canvas svg');function scale(){diagram.style.width=(zoom*100)+'%';document.getElementById('zoom').textContent=Math.round(zoom*100)+'%'}document.getElementById('plus').onclick=()=>{zoom=Math.min(3,zoom+.25);scale()};document.getElementById('minus').onclick=()=>{zoom=Math.max(.5,zoom-.25);scale()};document.getElementById('fit').onclick=()=>{zoom=1;scale()};document.getElementById('print').onclick=()=>window.print();</script></html>'''
 (OUT/'index.html').write_text(page)
 subprocess.run(['rsvg-convert','-w','1480','-o',str(OUT/'structural-plan.png'),str(OUT/'structural-plan.svg')],check=True)
 assert (OUT/'survey-data.json').read_bytes()==raw_bytes
