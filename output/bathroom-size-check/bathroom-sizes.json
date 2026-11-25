@@ -1,0 +1,160 @@
+{
+  "date": "2026-11-25",
+  "source_sha256": "e9315bbc0279580f362c7ce8ae8cb067821bf4e7598368dc60397136872ac79f",
+  "scope": "Current private 2D proposal, after 1-inch column-size correction; no geometry changed by this audit.",
+  "units": "mm",
+  "dimension_order": "East\u2013west \u00d7 north\u2013south",
+  "rounding": "Feet/inches rounded to nearest 1/8 inch; mm values authoritative.",
+  "rooms": [
+    {
+      "name": "Rear bathroom",
+      "floor": 1,
+      "measurement_type": "Wall-face rectangle; local column projection listed separately",
+      "bounds_local_mm": [
+        228.6,
+        2950.0,
+        228.6,
+        1875.0
+      ],
+      "ew_mm": 2721.4,
+      "ns_mm": 1646.4,
+      "ew_feet_inches_approx": "8\u2032 11 1/8\u2033",
+      "ns_feet_inches_approx": "5\u2032 4 7/8\u2033",
+      "area_m2": 4.4805,
+      "column_intrusions": [
+        {
+          "column": "P01",
+          "projection_ew_mm": 1.4,
+          "projection_ns_mm": 186.9,
+          "area_m2": 0.0002616600000000798
+        }
+      ],
+      "area_after_column_projections_m2": 4.4802
+    },
+    {
+      "name": "Rear bathroom",
+      "floor": 2,
+      "measurement_type": "Wall-face rectangle; local column projection listed separately",
+      "bounds_local_mm": [
+        228.6,
+        2950.0,
+        228.6,
+        1875.0
+      ],
+      "ew_mm": 2721.4,
+      "ns_mm": 1646.4,
+      "ew_feet_inches_approx": "8\u2032 11 1/8\u2033",
+      "ns_feet_inches_approx": "5\u2032 4 7/8\u2033",
+      "area_m2": 4.4805,
+      "column_intrusions": [
+        {
+          "column": "P01",
+          "projection_ew_mm": 1.4,
+          "projection_ns_mm": 186.9,
+          "area_m2": 0.0002616600000000798
+        }
+      ],
+      "area_after_column_projections_m2": 4.4802
+    },
+    {
+      "name": "Bedroom 1 bathroom",
+      "floor": 1,
+      "measurement_type": "Wall-face rectangle; P7 corner projection listed separately",
+      "bounds_local_mm": [
+        4875.0,
+        7596.4,
+        6047.0,
+        7462.0
+      ],
+      "ew_mm": 2721.4,
+      "ns_mm": 1415.0,
+      "ew_feet_inches_approx": "8\u2032 11 1/8\u2033",
+      "ns_feet_inches_approx": "4\u2032 7 3/4\u2033",
+      "area_m2": 3.8508,
+      "column_intrusions": [
+        {
+          "column": "P07",
+          "projection_ew_mm": 186.9,
+          "projection_ns_mm": 65.0,
+          "area_m2": 0.01214849999999994
+        }
+      ],
+      "area_after_column_projections_m2": 3.8387
+    },
+    {
+      "name": "Guest bathroom",
+      "floor": 0,
+      "measurement_type": "Modeled waterproof floor rectangle; east closure gap separately flagged",
+      "bounds_local_mm": [
+        7878.2,
+        9495.3495,
+        2369.4,
+        4986.4
+      ],
+      "ew_mm": 1617.1495,
+      "ns_mm": 2617.0,
+      "ew_feet_inches_approx": "5\u2032 3 5/8\u2033",
+      "ns_feet_inches_approx": "8\u2032 7\u2033",
+      "area_m2": 4.2321,
+      "house_wall_face_local_x_mm": 7824.999999999999,
+      "unclosed_east_strip_mm": 53.2,
+      "house_wall_to_west_panel_mm": 1670.3495,
+      "column_intrusions": [],
+      "area_after_column_projections_m2": 4.2321
+    },
+    {
+      "name": "Powder room",
+      "floor": 0,
+      "measurement_type": "Modeled waterproof floor rectangle; east closure gap separately flagged",
+      "bounds_local_mm": [
+        7878.2,
+        9495.3495,
+        5088.0,
+        6148.4
+      ],
+      "ew_mm": 1617.1495,
+      "ns_mm": 1060.4,
+      "ew_feet_inches_approx": "5\u2032 3 5/8\u2033",
+      "ns_feet_inches_approx": "3\u2032 5 3/4\u2033",
+      "area_m2": 1.7148,
+      "house_wall_face_local_x_mm": 7824.999999999999,
+      "unclosed_east_strip_mm": 53.2,
+      "house_wall_to_west_panel_mm": 1670.3495,
+      "column_intrusions": [],
+      "area_after_column_projections_m2": 1.7148
+    }
+  ],
+  "survey_sunken_comparison": [
+    {
+      "survey_boundary": "ST1",
+      "architectural_room": "Rear bathroom",
+      "floor": 1,
+      "beam_clear_ew_mm": 2489.1999999999994,
+      "beam_clear_ns_mm": 1485.9,
+      "room_clear_ew_mm": 2721.4,
+      "room_clear_ns_mm": 1646.4,
+      "room_minus_beam_clear_ew_mm": 232.2,
+      "room_minus_beam_clear_ns_mm": 160.5,
+      "caution": "Beam-to-beam clear spans are not the same datum as finished room clear dimensions. Room walls may sit on beam widths. Survey coordinates remain provisional."
+    },
+    {
+      "survey_boundary": "ST2",
+      "architectural_room": "Bedroom 1 bathroom",
+      "floor": 1,
+      "beam_clear_ew_mm": 2552.7,
+      "beam_clear_ns_mm": 1035.0499999999995,
+      "room_clear_ew_mm": 2721.4,
+      "room_clear_ns_mm": 1415.0,
+      "room_minus_beam_clear_ew_mm": 168.7,
+      "room_minus_beam_clear_ns_mm": 379.95,
+      "caution": "Beam-to-beam clear spans are not the same datum as finished room clear dimensions. Room walls may sit on beam widths. Survey coordinates remain provisional."
+    }
+  ],
+  "findings": [
+    "No bathroom wall-to-wall rectangle changed in the column-size correction. P1/P7 local column intrusion reduced.",
+    "Ground wet-room floors/panel end planes start at local X7878.2; current house outer west face is X7825, leaving a 53.2 mm closure/floor strip to coordinate.",
+    "Upper rear room labels still state 2800 \u00d7 1725 mm and Bedroom 1 label 2800 \u00d7 1415 mm. These floor/nominal values exceed current face-to-face geometry; audit uses actual wall faces.",
+    "Survey has no corresponding measurements for the external ground guest bathroom/powder room. ST1/ST2 identify beam boundaries at ground roof / first floor, not ground wet-room sizes.",
+    "ST1 applicability at second-floor slab is unconfirmed; the second rear bathroom has matching architectural geometry but is not independently survey-verified."
+  ]
+}
