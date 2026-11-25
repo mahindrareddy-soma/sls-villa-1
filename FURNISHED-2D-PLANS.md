@@ -1,5 +1,7 @@
 # Furnished 2D plans
 
+Current review state: the owner requested a 2D-only wall and door proposal on 25 November 2026. The default exporter now projects the private-copy proposal; see `FURNISHED-WALL-2D-PROPOSAL.md`. The canonical 3D model and drawings remain unchanged pending confirmation.
+
 Added 25 November 2026 at the owner's request. Open `output/Villa-Furnished-Plans.html`, or use **2D furnished plans** in the main viewer header. The main viewer also accepts `#furnished`.
 
 All floors appear together, with individual floor controls, furniture and room-label toggles, zoom, item identification, and print. North is up and east is right. Plans project the current model's furniture and fittings, wall sections at 1200 mm above FFL, columns, openings, balconies, stairs and lift envelope. Roofs are omitted to expose the layout. High-level furniture outlines are dashed. Small furniture hardware and supports are omitted for clarity. No dimensions or model geometry changed.

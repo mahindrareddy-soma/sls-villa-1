@@ -1,6 +1,8 @@
 {
   "sourceSHA256": "e9315bbc0279580f362c7ce8ae8cb067821bf4e7598368dc60397136872ac79f",
   "modelObjects": 7351,
+  "projectedObjects": 7352,
+  "proposal": true,
   "floors": [
     {
       "floor": 0,
@@ -9,7 +11,7 @@
         "base": 36,
         "edge": 45,
         "furniture": 146,
-        "walls": 154,
+        "walls": 155,
         "openings": 98,
         "stairs": 3,
         "labels": 0

@@ -1,9 +1,10 @@
 """Read-only SVG furnished plans, projected from current villa geometry.
 Geometry helpers follow the complete architectural drawing exporter.
 """
-import hashlib, html, json, math
+import hashlib, html, json, math, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT))
 
 def hull(points):
     pts = sorted(set((round(p[0],8),round(p[1],8)) for p in points))
@@ -73,10 +74,15 @@ ROOM_POSITIONS={
 }
 
 
-def build():
+def build(proposal=True):
     source = ROOT/'output/villa-002-model.json'
     digest = hashlib.sha256(source.read_bytes()).hexdigest()
     m = json.loads(source.read_text())
+    approved_model = m
+    proposal_notes = None
+    if proposal:
+        from scripts.furnished_wall_proposal import apply
+        m, proposal_notes = apply(m)
     ox, oz = m['buildingOrigin']
     levels = m['levels']
     names = ['Ground floor', 'First floor', 'Second floor', 'Terrace']
@@ -91,6 +97,9 @@ def build():
         pts=' '.join(f'{x:.3f},{y:.3f}' for x,y in (point(*p) for p in points))
         dash = 'stroke-dasharray="4 3"' if dashed else ''
         return f'<polygon class="{cls}" points="{pts}" fill="{fill}" stroke="{stroke}" stroke-width=".65" {dash}><title>{html.escape(name)}</title></polygon>'
+    def dimension(a,b,caption):
+        x,y=point(*a);u,v=point(*b)
+        return f'<g stroke="#aa632e" fill="none" stroke-width=".8"><path d="M{x},{y}L{u},{v}M{x},{y-4}v8M{u},{v-4}v8"/></g><text x="{(x+u)/2}" y="{(y+v)/2-7}" text-anchor="middle" font-size="10" fill="#aa632e" class="room-label">{caption}</text>'
     def label(x,z,name,size=11):
         x,y=point(x,z)
         return f'<text class="room-label" x="{x}" y="{y}" text-anchor="middle" font-size="{size}">{html.escape(name)}</text>'
@@ -155,9 +164,16 @@ def build():
             layers['labels'].append(label(x,z,r['name'].split(' (')[0],9 if any(t in r['name'] for t in ('toilet','bathroom','vestibule','Powder','Pooja')) else 11))
         layers['labels'].append(label(6.2,4.9,'STAIR · DN' if f==3 else 'STAIR · UP' if f==0 else 'STAIR · UP / DN',10))
         if f==3:layers['labels'].append(label(3.9,8,'OPEN TERRACE',13))
+        if proposal_notes and f==0:
+            layers['labels'].append(dimension((1.7058,-1.65),(2.6202,-1.65),'UTILITY DOOR 914.4 mm'))
+            layers['labels'].append(dimension((.7272,-2.05),(1.4772,-2.05),'WINDOW 750 mm'))
+            layers['labels'].append(dimension((3.65,-2.55),(4.1876,-2.55),'GUEST WINDOW 537.6 mm'))
+            x,y=point(4.619264+.1143,3.6957)
+            layers['labels'].append(f'<g><circle cx="{x}" cy="{y}" r="14" fill="none" stroke="#aa632e" stroke-width="1.3"/><text x="{x-18}" y="{y-20}" text-anchor="end" font-size="10" fill="#aa632e">9 × 9 inch door joint</text></g>')
         content=''.join(f'<g data-layer="{k}">{"".join(layers[k])}</g>' for k in ('base','edge','furniture','walls','openings','stairs','labels'))
         svg=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 960" role="img" aria-label="{title} furnished plan"><rect width="720" height="960" fill="#fffef9"/>{content}<g fill="#344b40"><path d="M650 100v-45m0 0-7 14m7-14 7 14" fill="none" stroke="#344b40" stroke-width="1.8"/><text x="650" y="43" text-anchor="middle" font-size="13">N</text><text x="677" y="81" font-size="10">E</text></g><path d="M55 920h180m-180-5v10m60-10v10m60-10v10m60-10v10" stroke="#344b40"/><g font-size="11" fill="#607364"><text x="55" y="944">0</text><text x="115" y="944">1</text><text x="175" y="944">2</text><text x="235" y="944">3 m</text></g></svg>'
-        cards.append(f'<article data-floor="{f}"><div class="sheet-head"><h2>{title}</h2><span>FFL +{levels[f]:.3f} m</span></div><div class="drawing">{svg}</div><div class="sheet-foot">North up · East right <span>{counts["furniture"]} furniture parts</span></div></article>')
+        detail = '<div class="proposal-details"><b>Ground-floor proposal dimensions</b><br>Bedroom north wall: north face Z3810; body 100 mm; inside offset retained.<br>Opposite bedroom-door jamb: 228.6 × 228.6 mm; remaining north-wall run 100 mm thick. P05 stub retained at 225 × 100 mm.<br>Divider: bedroom face X3650; thickness 100 mm; offset on kitchen side.<br>Utility door: X1705.8–2620.2, clear aperture 914.4 mm.<br>Kitchen south window: X727.2–1477.2, width 750 mm; wall to door 228.6 mm.<br>Guest south window: X3650–4187.6, reduced width 537.6 mm; other jamb retained. Divider/window junction resolved.</div>' if proposal_notes and f==0 else ''
+        cards.append(f'<article data-floor="{f}"><div class="sheet-head"><h2>{title}</h2><span>FFL +{levels[f]:.3f} m</span></div><div class="drawing">{svg}</div><div class="sheet-foot">North up · East right <span>{counts["furniture"]} furniture parts</span></div>{detail}</article>')
         audit.append(dict(floor=f,name=title,counts=counts))
     xs, ys = zip(*projected_points)
     vx, vy = min(0,min(xs)-25), min(0,min(ys)-25)
@@ -165,8 +181,14 @@ def build():
     cards=[card.replace('viewBox="0 0 720 960"',f'viewBox="{vx:.2f} {vy:.2f} {right-vx:.2f} {bottom-vy:.2f}"').replace('<rect width="720" height="960" fill="#fffef9"/>','') for card in cards]
     template=(ROOT/'scripts/furnished-plan-template.html').read_text()
     out=template.replace('__CARDS__',''.join(cards)).replace('__SHA__',digest)
+    if proposal_notes:
+        banner='<aside class="proposal-banner"><strong>2D PROPOSAL · AWAITING YOUR CONFIRMATION</strong><br>3D model and drawings retain the approved layout. Exterior main-house walls: 228.6 mm, flush with outside column faces. Ground bedroom north wall: hall-side flush. Kitchen divider: bedroom-side flush. Utility door: 914.4 mm. South kitchen window: 750 mm, retaining 228.6 mm wall to door.<br>Opposite bedroom-door jamb: 228.6 × 228.6 mm. Guest south window reduced to 537.6 mm with its other jamb retained. Separate wet-room panels and terrace parapets retained.</aside>'
+        out=out.replace('<nav aria-label="Plan controls">',banner+'<nav aria-label="Plan controls">')
+        out=out.replace('Current modeled layout ·','Proposed wall and door revision ·')
+        out=out.replace('Projected directly from the current villa model. Furniture and fittings retain their modeled positions and sizes.','2D wall/door proposal derived from the current villa model. Furniture is shown at its existing location for review; final fitting adjustments follow layout approval.')
+        (ROOT/'output/furnished-wall-proposal-validation.json').write_text(json.dumps(proposal_notes,indent=2))
     path=ROOT/'output/Villa-Furnished-Plans.html';path.write_text(out)
-    (ROOT/'output/furnished-plans-validation.json').write_text(json.dumps(dict(sourceSHA256=digest,modelObjects=len(m['objects']),floors=audit),indent=2))
+    (ROOT/'output/furnished-plans-validation.json').write_text(json.dumps(dict(sourceSHA256=digest,modelObjects=len(approved_model['objects']),projectedObjects=len(m['objects']),proposal=bool(proposal_notes),floors=audit),indent=2))
     assert hashlib.sha256(source.read_bytes()).hexdigest()==digest
     return out
 
