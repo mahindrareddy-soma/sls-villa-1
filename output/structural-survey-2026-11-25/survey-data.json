@@ -1,0 +1,261 @@
+{
+  "survey_date": "2026-11-25",
+  "status": "Immutable raw transcription; generator reads only. Replace with a new survey revision for corrections.",
+  "source_file": "survey-brief.txt",
+  "source_sha256": "5228c223b50652d6208278269dd27596330b749420ffe7f03f4c21b0d75d20e9",
+  "units": "mm",
+  "inch_mm": 25.4,
+  "foot_mm": 304.8,
+  "axes": {
+    "origin": "actual south-east external corner",
+    "x_positive": "west",
+    "y_positive": "north"
+  },
+  "columns": {
+    "P1": {
+      "ew_in": 9,
+      "ns_in": 15,
+      "ew_mm": 228.6,
+      "ns_mm": 381.0
+    },
+    "P2": {
+      "ew_in": 15,
+      "ns_in": 9.5,
+      "ew_mm": 381.0,
+      "ns_mm": 241.3
+    },
+    "P3": {
+      "ew_in": 9.5,
+      "ns_in": 15,
+      "ew_mm": 241.3,
+      "ns_mm": 381.0
+    },
+    "P4": {
+      "ew_in": 9,
+      "ns_in": 15,
+      "ew_mm": 228.6,
+      "ns_mm": 381.0
+    },
+    "P5": {
+      "ew_in": 18,
+      "ns_in": 9.5,
+      "ew_mm": 457.2,
+      "ns_mm": 241.3
+    },
+    "P6": {
+      "ew_in": 10,
+      "ns_in": 15,
+      "ew_mm": 254.0,
+      "ns_mm": 381.0
+    },
+    "P7": {
+      "ew_in": 15,
+      "ns_in": 9,
+      "ew_mm": 381.0,
+      "ns_mm": 228.6
+    },
+    "P8": {
+      "ew_in": 9.5,
+      "ns_in": 15,
+      "ew_mm": 241.3,
+      "ns_mm": 381.0
+    },
+    "P9": {
+      "ew_in": 9,
+      "ns_in": 18,
+      "ew_mm": 228.6,
+      "ns_mm": 457.2
+    },
+    "P10": {
+      "ew_in": 15,
+      "ns_in": 9,
+      "ew_mm": 381.0,
+      "ns_mm": 228.6
+    },
+    "P11": {
+      "ew_in": 15.5,
+      "ns_in": 9,
+      "ew_mm": 393.7,
+      "ns_mm": 228.6
+    },
+    "P12": {
+      "ew_in": 15.5,
+      "ns_in": 9,
+      "ew_mm": 393.7,
+      "ns_mm": 228.6
+    }
+  },
+  "clear_distances": [
+    {
+      "from": "P1",
+      "to": "P2",
+      "direction": "west",
+      "inches": 167,
+      "mm": 4241.8,
+      "reference": "clear facing column edges, projected along stated axis"
+    },
+    {
+      "from": "P2",
+      "to": "P3",
+      "direction": "west",
+      "inches": 106,
+      "mm": 2692.4,
+      "reference": "clear facing column edges, projected along stated axis"
+    },
+    {
+      "from": "P1",
+      "to": "P4",
+      "direction": "north",
+      "inches": 120,
+      "mm": 3048.0,
+      "reference": "clear facing column edges, projected along stated axis"
+    },
+    {
+      "from": "P4",
+      "to": "P8",
+      "direction": "north",
+      "inches": 132,
+      "mm": 3352.8,
+      "reference": "clear facing column edges, projected along stated axis"
+    },
+    {
+      "from": "P8",
+      "to": "P10",
+      "direction": "north",
+      "inches": 108,
+      "mm": 2743.2,
+      "reference": "clear facing column edges, projected along stated axis"
+    },
+    {
+      "from": "P10",
+      "to": "P11",
+      "direction": "west",
+      "inches": 107,
+      "mm": 2717.8,
+      "reference": "clear facing column edges, projected along stated axis"
+    },
+    {
+      "from": "P11",
+      "to": "P12",
+      "direction": "west",
+      "inches": 143,
+      "mm": 3632.2,
+      "reference": "clear facing column edges, projected along stated axis"
+    },
+    {
+      "from": "P12",
+      "to": "P7",
+      "direction": "south",
+      "inches": 180,
+      "mm": 4572.0,
+      "reference": "clear facing column edges, projected along stated axis"
+    },
+    {
+      "from": "P7",
+      "to": "P6",
+      "direction": "south",
+      "inches": 82,
+      "mm": 2082.8,
+      "reference": "clear facing column edges, projected along stated axis"
+    },
+    {
+      "from": "P6",
+      "to": "P3",
+      "direction": "south",
+      "inches": 120,
+      "mm": 3048.0,
+      "reference": "clear facing column edges, projected along stated axis"
+    },
+    {
+      "from": "P4",
+      "to": "P5",
+      "direction": "west",
+      "inches": 108,
+      "mm": 2743.2,
+      "reference": "clear facing column edges, projected along stated axis"
+    },
+    {
+      "from": "P5",
+      "to": "P6",
+      "direction": "west",
+      "inches": 156,
+      "mm": 3962.4,
+      "reference": "clear facing column edges, projected along stated axis"
+    },
+    {
+      "from": "P8",
+      "to": "P9",
+      "direction": "west",
+      "inches": 120,
+      "mm": 3048.0,
+      "reference": "clear facing column edges, projected along stated axis"
+    },
+    {
+      "from": "P5",
+      "to": "P9",
+      "direction": "north",
+      "inches": 143,
+      "mm": 3632.2,
+      "reference": "clear facing column edges, projected along stated axis"
+    }
+  ],
+  "beam": {
+    "width_mm": 241.3,
+    "total_depth_mm": 457.2,
+    "includes_slab": true
+  },
+  "offsets": {
+    "P10_east_face_from_NE_mm": 340,
+    "B10_south_from_B1_south_mm": 1727.2,
+    "B11_west_from_B3_west_towards_east_mm": 2794
+  },
+  "connectivity": {
+    "P1": [
+      "B1",
+      "B2"
+    ],
+    "P2": [
+      "B1"
+    ],
+    "P3": [
+      "B1",
+      "B3"
+    ],
+    "P4": [
+      "B2",
+      "B5"
+    ],
+    "P5": [
+      "B5",
+      "B6"
+    ],
+    "P6": [
+      "B3",
+      "B5"
+    ],
+    "P7": [
+      "B3",
+      "B8"
+    ],
+    "P8": [
+      "B2",
+      "B7"
+    ],
+    "P9": [
+      "B6",
+      "B7"
+    ],
+    "P10": [
+      "B4"
+    ],
+    "P11": [
+      "B4",
+      "B6"
+    ],
+    "P12": [
+      "B3",
+      "B4"
+    ]
+  },
+  "full_brief": "# Villa \u2013 2D Structural Layout Generation\n\n## 1. Objective\n\nGenerate an accurate, programmatically rendered 2D structural floor plan of the villa using the actual site measurements recorded on 25 November 2026.\n\nThe initial drawing must contain only:\n- 12 RCC columns (P1\u2013P12).\n- 11 RCC beams (B1\u2013B11).\n- Column and beam identifiers.\n- Dimension lines.\n- North direction indicator.\n\nDo not include walls, doors, windows, furniture or architectural room layouts at this stage.\n\nUse SVG for precise, scalable rendering. Do not use generative AI imagery to construct the floor plan.\n\n## 2. Coordinate system\n\n- North: Top.\n- South: Bottom.\n- East: Right.\n- West: Left.\n- Origin (0,0): Actual south-east external corner of the house.\n- Positive X-axis: Towards west.\n- Positive Y-axis: Towards north.\n- Internal calculation unit: Millimeters.\n- Display measurement unit: Feet and inches.\n\nConversion constants:\n- 1 inch = 25.4 mm.\n- 1 foot = 304.8 mm.\n\nAll pillar dimensions are horizontal plan dimensions.\n\n## 3. Column dimensions and locations\n\n| ID | Approximate location | East\u2013West (in) | North\u2013South (in) | East\u2013West (mm) | North\u2013South (mm) |\n|---|---|---:|---:|---:|---:|\n| P1 | South-east corner | 9 | 15 | 228.6 | 381 |\n| P2 | Southern perimeter | 15 | 9.5 | 381 | 241.3 |\n| P3 | South-west corner | 9.5 | 15 | 241.3 | 381 |\n| P4 | Eastern perimeter | 9 | 15 | 228.6 | 381 |\n| P5 | Internal, near staircase | 18 | 9.5 | 457.2 | 241.3 |\n| P6 | Western perimeter, south of staircase | 10 | 15 | 254 | 381 |\n| P7 | Western perimeter, north of staircase | 15 | 9 | 381 | 228.6 |\n| P8 | Eastern perimeter, north of P4 | 9.5 | 15 | 241.3 | 381 |\n| P9 | Internal, north of P5 | 9 | 18 | 228.6 | 457.2 |\n| P10 | Northern perimeter, offset from NE corner | 15 | 9 | 381 | 228.6 |\n| P11 | Northern perimeter | 15.5 | 9 | 393.7 | 228.6 |\n| P12 | North-west corner | 15.5 | 9 | 393.7 | 228.6 |\n\n## 4. Measured distances between columns\n\nIMPORTANT: All the following measurements are clear inner-corner-to-inner-corner distances. They exclude column dimensions and must NOT be interpreted as center-to-center distances.\n\n| From | To | Direction | Feet and inches | Inches | Millimeters |\n|---|---|---|---:|---:|---:|\n| P1 | P2 | West | 13\u2032 11\u2033 | 167 | 4241.8 |\n| P2 | P3 | West | 8\u2032 10\u2033 | 106 | 2692.4 |\n| P1 | P4 | North | 10\u2032 0\u2033 | 120 | 3048 |\n| P4 | P8 | North | 11\u2032 0\u2033 | 132 | 3352.8 |\n| P8 | P10 | North | 9\u2032 0\u2033 | 108 | 2743.2 |\n| P10 | P11 | West | 8\u2032 11\u2033 | 107 | 2717.8 |\n| P11 | P12 | West | 11\u2032 11\u2033 | 143 | 3632.2 |\n| P12 | P7 | South | 15\u2032 0\u2033 | 180 | 4572 |\n| P7 | P6 | South | 6\u2032 10\u2033 | 82 | 2082.8 |\n| P6 | P3 | South | 10\u2032 0\u2033 | 120 | 3048 |\n| P4 | P5 | West | 9\u2032 0\u2033 | 108 | 2743.2 |\n| P5 | P6 | West | 13\u2032 0\u2033 | 156 | 3962.4 |\n| P8 | P9 | West | 10\u2032 0\u2033 | 120 | 3048 |\n| P5 | P9 | North | 11\u2032 11\u2033 | 143 | 3632.2 |\n\n### Additional offset\n\nP10 is NOT located at the actual north-east corner.\n\n- Distance from actual north-east corner to eastern face of P10: 340 mm towards west.\n- There is no column at the actual north-east corner.\n- B2 and B4 meet at this corner without a column directly underneath their junction.\n- P10 supports B4 only.\n\n### Diagonal relationships\n\nThe following columns are not directly aligned:\n\n- P2 and P5.\n- P7 and P9.\n\nCalculate their relative positions and diagonal distances only after resolving the individual column coordinates.\n\nDo not force these columns onto common grid lines.\n\n## 5. Standard beam dimensions\n\nAll 11 beams have the same recorded cross-section.\n\n| Property | Inches | Millimeters |\n|---|---:|---:|\n| Width | 9.5 | 241.3 |\n| Total structural depth | 18 | 457.2 |\n\nBeam depth includes RCC slab thickness.\n\nDo not add slab thickness again to the beam depth.\n\nFor the 2D plan, use the actual beam width of 241.3 mm.\n\n## 6. Beam connectivity and alignment\n\n### B1 \u2013 Southern perimeter beam\n\n- Direction: East\u2013West.\n- Continuous path: P1 \u2192 P2 \u2192 P3.\n- P1: Aligned with southern face.\n- P2: Aligned with southern face.\n- P3: Aligned with southern face.\n\n### B2 \u2013 Eastern perimeter beam\n\n- Direction: South\u2013North.\n- Continuous path: P1 \u2192 P4 \u2192 P8 \u2192 actual NE corner.\n- P1: Aligned with eastern face.\n- P4: Aligned with eastern face.\n- P8: Aligned with eastern face.\n- Continues beyond P8 to the actual NE corner.\n- Joins B4 at the NE corner.\n- Does not pass through P10.\n\n### B3 \u2013 Western perimeter beam\n\n- Direction: South\u2013North.\n- Continuous path: P3 \u2192 P6 \u2192 P7 \u2192 P12.\n- Aligned with western faces of all four columns.\n\n### B4 \u2013 Northern perimeter beam\n\n- Direction: West\u2013East.\n- Continuous path: P12 \u2192 P11 \u2192 P10 \u2192 actual NE corner.\n- Aligned with northern faces of P12, P11 and P10.\n- Extends beyond P10 to meet B2.\n- No column exists at the B2\u2013B4 corner junction.\n\n### B5 \u2013 Internal east\u2013west beam\n\n- Direction: East\u2013West.\n- Continuous path: P4 \u2192 P5 \u2192 P6.\n- P4: Aligned with southern face.\n- P5: Covers the entire north\u2013south dimension of the column.\n- P6: Aligned with northern face.\n\n### B6 \u2013 Internal north\u2013south beam\n\n- Direction: South\u2013North.\n- Continuous path: P5 \u2192 P9 \u2192 P11.\n- P5: Aligned with western face.\n- P9: Covers the entire east\u2013west dimension of the column, subject to the nominal 0.5-inch width difference.\n- P11: Aligned with eastern face.\n- Starts at P5.\n- Does NOT extend south of P5.\n\n### B7 \u2013 Internal east\u2013west beam\n\n- Direction: East\u2013West.\n- Continuous path: P8 \u2192 P9 \u2192 B3.\n- P8: Aligned with southern face.\n- P9: Aligned with center of column.\n- Western end connects directly to B3 between P7 and P12.\n- No column exists at the B7\u2013B3 junction.\n- Does not pass through P7.\n\n### B8 \u2013 Staircase-side internal beam\n\n- Direction: West\u2013East.\n- Starts at P7.\n- Covers the entire north\u2013south dimension of P7, subject to the nominal 0.5-inch width difference.\n- Fully joins B3 over P7.\n- Terminates at B6 between P5 and P9.\n- No column exists at the B8\u2013B6 junction.\n- Located south of B7.\n\n### B9 \u2013 South-east sunken toilet boundary beam\n\n- Direction: North\u2013South.\n- Connects B5 to B1.\n- Located immediately east of P5.\n- Western face of B9 aligns exactly with eastern face of P5.\n- B9 does not overlap P5.\n- B9 is not a continuation of B6.\n- B9 is laterally offset towards east relative to B6.\n\n### B10 \u2013 South-east sunken toilet cross beam\n\n- Direction: East\u2013West.\n- Connects B2 and B9.\n- Parallel to B1.\n- Southern face of B10 is positioned 68 inches (1727.2 mm) north of the outer southern face of B1.\n- This measurement includes B1 width but excludes B10 width.\n\n### B11 \u2013 Western sunken toilet boundary beam\n\n- Direction: North\u2013South.\n- Connects B8 and B7.\n- Parallel to B3.\n- Western face of B11 is positioned 9 feet 2 inches (2794 mm) east of the outer western face of B3.\n- This measurement includes B3 width but excludes B11 width.\n- This replaces all earlier measurements of 80 cm, 110 cm or 2 meters.\n\n## 7. Column-to-beam connectivity matrix\n\n| Column | Connected beams |\n|---|---|\n| P1 | B1, B2 |\n| P2 | B1 |\n| P3 | B1, B3 |\n| P4 | B2, B5 |\n| P5 | B5, B6 |\n| P6 | B3, B5 |\n| P7 | B3, B8 |\n| P8 | B2, B7 |\n| P9 | B6, B7 |\n| P10 | B4 |\n| P11 | B4, B6 |\n| P12 | B3, B4 |\n\nB9 is adjacent to P5 but does not directly overlap it.\n\nDo not introduce any additional beams or columns.\n\n## 8. Sunken toilet structural boundaries\n\n### ST1 \u2013 South-east sunken toilet\n\nLocated at the south-east corner.\n\n| Boundary | Beam |\n|---|---|\n| South | B1 |\n| East | B2 |\n| West | B9 |\n| North | B10 |\n\nMeasured north\u2013south dimension:\n- Outer face of B1 to inner face of B10: 68 inches.\n- Clear internal dimension: 68 \u2212 9.5 = 58.5 inches.\n- Clear internal dimension in mm: 1485.9 mm.\n- East\u2013west dimension: Calculate from resolved beam coordinates.\n\n### ST2 \u2013 Western sunken toilet\n\nLocated north of P7, between B7 and B8.\n\n| Boundary | Beam |\n|---|---|\n| West | B3 |\n| East | B11 |\n| North | B7 |\n| South | B8 |\n\nMeasured east\u2013west dimension:\n- Outer face of B3 to inner face of B11: 9 feet 2 inches.\n- Total measured dimension: 110 inches.\n- Clear internal dimension: 110 \u2212 9.5 = 100.5 inches.\n- Clear internal dimension: 8 feet 4.5 inches.\n- Clear internal dimension in mm: 2552.7 mm.\n- North\u2013south dimension: Calculate from resolved beam coordinates.\n\nThe sunken toilet beams were identified at the ground-floor roof slab, forming the first-floor floor structure. Their presence at other slab levels must be independently confirmed.\n\n## 9. Coordinate calculation and validation\n\nBefore generating the final drawing:\n\n1. Store all measurements as immutable raw survey data.\n2. Represent each column as a rectangular polygon using its actual dimensions.\n3. Represent each beam as a continuous polygon with its actual width.\n4. Use beam face alignments as geometric constraints.\n5. Calculate column coordinates using measured clear distances.\n6. Validate the overall dimensional closure independently along all four perimeter sides.\n7. Validate internal beam alignments.\n8. Validate beam-to-beam junctions.\n9. Identify conflicting or insufficient measurements.\n10. Generate a discrepancy report showing the exact differences in millimeters and inches.\n\nDo not silently average conflicting measurements.\n\nDo not modify measured column sizes or distances to force geometric closure.\n\nDo not assume that the building is a perfect rectangle.\n\nDo not assume that all beams or columns are centered on a common grid.\n\nWhere a measurement is ambiguous, identify the assumption explicitly.\n\nIf exact coordinates cannot be determined, generate a provisional schematic with unresolved dimensions clearly identified.\n\n## 10. Rendering requirements\n\nGenerate a clean engineering-style 2D drawing.\n\n- White background.\n- Columns: Dark blue filled rectangles.\n- Beams: Light gray filled polygons with dark outlines.\n- Column labels: P1\u2013P12.\n- Beam labels: B1\u2013B11.\n- North arrow at the top.\n- Accurate column orientations.\n- Actual relative beam widths and column dimensions.\n- Dimension lines outside the structural elements where practical.\n- No architectural walls or furniture.\n- No 3D rendering or perspective.\n- No invented structural elements.\n\nProvide an option to toggle:\n- Column labels.\n- Beam labels.\n- Dimension lines.\n- Sunken toilet boundaries.\n- Coordinate grid.\n\n## 11. Expected deliverables\n\nGenerate the following files:\n\n- `survey-data.json` \u2014 Raw site measurements.\n- `structural-geometry.json` \u2014 Calculated coordinates and polygons.\n- `structural-plan.svg` \u2014 Scalable 2D structural plan.\n- `structural-plan.png` \u2014 Preview image.\n- `index.html` \u2014 Interactive structural plan viewer.\n- `validation-report.md` \u2014 Measurement discrepancies, assumptions and unresolved constraints.\n\nKeep the raw survey data separate from the calculated geometry so that future site measurements can be updated without rewriting the rendering logic.\n\nThe output is an as-measured structural mapping for visualization and verification, not a certified structural engineering design."
+}

@@ -1,0 +1,16 @@
+{
+  "errors": [],
+  "toggles": [
+    "column-labels",
+    "beam-labels",
+    "dimension-lines",
+    "sunken-boundaries",
+    "coordinate-grid"
+  ],
+  "desktopOverflow": false,
+  "labels": 12,
+  "beams": 11,
+  "columns": 12,
+  "mobileOverflow": false,
+  "printControlsHidden": true
+}

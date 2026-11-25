@@ -1,0 +1,334 @@
+# Villa – 2D Structural Layout Generation
+
+## 1. Objective
+
+Generate an accurate, programmatically rendered 2D structural floor plan of the villa using the actual site measurements recorded on 25 November 2026.
+
+The initial drawing must contain only:
+- 12 RCC columns (P1–P12).
+- 11 RCC beams (B1–B11).
+- Column and beam identifiers.
+- Dimension lines.
+- North direction indicator.
+
+Do not include walls, doors, windows, furniture or architectural room layouts at this stage.
+
+Use SVG for precise, scalable rendering. Do not use generative AI imagery to construct the floor plan.
+
+## 2. Coordinate system
+
+- North: Top.
+- South: Bottom.
+- East: Right.
+- West: Left.
+- Origin (0,0): Actual south-east external corner of the house.
+- Positive X-axis: Towards west.
+- Positive Y-axis: Towards north.
+- Internal calculation unit: Millimeters.
+- Display measurement unit: Feet and inches.
+
+Conversion constants:
+- 1 inch = 25.4 mm.
+- 1 foot = 304.8 mm.
+
+All pillar dimensions are horizontal plan dimensions.
+
+## 3. Column dimensions and locations
+
+| ID | Approximate location | East–West (in) | North–South (in) | East–West (mm) | North–South (mm) |
+|---|---|---:|---:|---:|---:|
+| P1 | South-east corner | 9 | 15 | 228.6 | 381 |
+| P2 | Southern perimeter | 15 | 9.5 | 381 | 241.3 |
+| P3 | South-west corner | 9.5 | 15 | 241.3 | 381 |
+| P4 | Eastern perimeter | 9 | 15 | 228.6 | 381 |
+| P5 | Internal, near staircase | 18 | 9.5 | 457.2 | 241.3 |
+| P6 | Western perimeter, south of staircase | 10 | 15 | 254 | 381 |
+| P7 | Western perimeter, north of staircase | 15 | 9 | 381 | 228.6 |
+| P8 | Eastern perimeter, north of P4 | 9.5 | 15 | 241.3 | 381 |
+| P9 | Internal, north of P5 | 9 | 18 | 228.6 | 457.2 |
+| P10 | Northern perimeter, offset from NE corner | 15 | 9 | 381 | 228.6 |
+| P11 | Northern perimeter | 15.5 | 9 | 393.7 | 228.6 |
+| P12 | North-west corner | 15.5 | 9 | 393.7 | 228.6 |
+
+## 4. Measured distances between columns
+
+IMPORTANT: All the following measurements are clear inner-corner-to-inner-corner distances. They exclude column dimensions and must NOT be interpreted as center-to-center distances.
+
+| From | To | Direction | Feet and inches | Inches | Millimeters |
+|---|---|---|---:|---:|---:|
+| P1 | P2 | West | 13′ 11″ | 167 | 4241.8 |
+| P2 | P3 | West | 8′ 10″ | 106 | 2692.4 |
+| P1 | P4 | North | 10′ 0″ | 120 | 3048 |
+| P4 | P8 | North | 11′ 0″ | 132 | 3352.8 |
+| P8 | P10 | North | 9′ 0″ | 108 | 2743.2 |
+| P10 | P11 | West | 8′ 11″ | 107 | 2717.8 |
+| P11 | P12 | West | 11′ 11″ | 143 | 3632.2 |
+| P12 | P7 | South | 15′ 0″ | 180 | 4572 |
+| P7 | P6 | South | 6′ 10″ | 82 | 2082.8 |
+| P6 | P3 | South | 10′ 0″ | 120 | 3048 |
+| P4 | P5 | West | 9′ 0″ | 108 | 2743.2 |
+| P5 | P6 | West | 13′ 0″ | 156 | 3962.4 |
+| P8 | P9 | West | 10′ 0″ | 120 | 3048 |
+| P5 | P9 | North | 11′ 11″ | 143 | 3632.2 |
+
+### Additional offset
+
+P10 is NOT located at the actual north-east corner.
+
+- Distance from actual north-east corner to eastern face of P10: 340 mm towards west.
+- There is no column at the actual north-east corner.
+- B2 and B4 meet at this corner without a column directly underneath their junction.
+- P10 supports B4 only.
+
+### Diagonal relationships
+
+The following columns are not directly aligned:
+
+- P2 and P5.
+- P7 and P9.
+
+Calculate their relative positions and diagonal distances only after resolving the individual column coordinates.
+
+Do not force these columns onto common grid lines.
+
+## 5. Standard beam dimensions
+
+All 11 beams have the same recorded cross-section.
+
+| Property | Inches | Millimeters |
+|---|---:|---:|
+| Width | 9.5 | 241.3 |
+| Total structural depth | 18 | 457.2 |
+
+Beam depth includes RCC slab thickness.
+
+Do not add slab thickness again to the beam depth.
+
+For the 2D plan, use the actual beam width of 241.3 mm.
+
+## 6. Beam connectivity and alignment
+
+### B1 – Southern perimeter beam
+
+- Direction: East–West.
+- Continuous path: P1 → P2 → P3.
+- P1: Aligned with southern face.
+- P2: Aligned with southern face.
+- P3: Aligned with southern face.
+
+### B2 – Eastern perimeter beam
+
+- Direction: South–North.
+- Continuous path: P1 → P4 → P8 → actual NE corner.
+- P1: Aligned with eastern face.
+- P4: Aligned with eastern face.
+- P8: Aligned with eastern face.
+- Continues beyond P8 to the actual NE corner.
+- Joins B4 at the NE corner.
+- Does not pass through P10.
+
+### B3 – Western perimeter beam
+
+- Direction: South–North.
+- Continuous path: P3 → P6 → P7 → P12.
+- Aligned with western faces of all four columns.
+
+### B4 – Northern perimeter beam
+
+- Direction: West–East.
+- Continuous path: P12 → P11 → P10 → actual NE corner.
+- Aligned with northern faces of P12, P11 and P10.
+- Extends beyond P10 to meet B2.
+- No column exists at the B2–B4 corner junction.
+
+### B5 – Internal east–west beam
+
+- Direction: East–West.
+- Continuous path: P4 → P5 → P6.
+- P4: Aligned with southern face.
+- P5: Covers the entire north–south dimension of the column.
+- P6: Aligned with northern face.
+
+### B6 – Internal north–south beam
+
+- Direction: South–North.
+- Continuous path: P5 → P9 → P11.
+- P5: Aligned with western face.
+- P9: Covers the entire east–west dimension of the column, subject to the nominal 0.5-inch width difference.
+- P11: Aligned with eastern face.
+- Starts at P5.
+- Does NOT extend south of P5.
+
+### B7 – Internal east–west beam
+
+- Direction: East–West.
+- Continuous path: P8 → P9 → B3.
+- P8: Aligned with southern face.
+- P9: Aligned with center of column.
+- Western end connects directly to B3 between P7 and P12.
+- No column exists at the B7–B3 junction.
+- Does not pass through P7.
+
+### B8 – Staircase-side internal beam
+
+- Direction: West–East.
+- Starts at P7.
+- Covers the entire north–south dimension of P7, subject to the nominal 0.5-inch width difference.
+- Fully joins B3 over P7.
+- Terminates at B6 between P5 and P9.
+- No column exists at the B8–B6 junction.
+- Located south of B7.
+
+### B9 – South-east sunken toilet boundary beam
+
+- Direction: North–South.
+- Connects B5 to B1.
+- Located immediately east of P5.
+- Western face of B9 aligns exactly with eastern face of P5.
+- B9 does not overlap P5.
+- B9 is not a continuation of B6.
+- B9 is laterally offset towards east relative to B6.
+
+### B10 – South-east sunken toilet cross beam
+
+- Direction: East–West.
+- Connects B2 and B9.
+- Parallel to B1.
+- Southern face of B10 is positioned 68 inches (1727.2 mm) north of the outer southern face of B1.
+- This measurement includes B1 width but excludes B10 width.
+
+### B11 – Western sunken toilet boundary beam
+
+- Direction: North–South.
+- Connects B8 and B7.
+- Parallel to B3.
+- Western face of B11 is positioned 9 feet 2 inches (2794 mm) east of the outer western face of B3.
+- This measurement includes B3 width but excludes B11 width.
+- This replaces all earlier measurements of 80 cm, 110 cm or 2 meters.
+
+## 7. Column-to-beam connectivity matrix
+
+| Column | Connected beams |
+|---|---|
+| P1 | B1, B2 |
+| P2 | B1 |
+| P3 | B1, B3 |
+| P4 | B2, B5 |
+| P5 | B5, B6 |
+| P6 | B3, B5 |
+| P7 | B3, B8 |
+| P8 | B2, B7 |
+| P9 | B6, B7 |
+| P10 | B4 |
+| P11 | B4, B6 |
+| P12 | B3, B4 |
+
+B9 is adjacent to P5 but does not directly overlap it.
+
+Do not introduce any additional beams or columns.
+
+## 8. Sunken toilet structural boundaries
+
+### ST1 – South-east sunken toilet
+
+Located at the south-east corner.
+
+| Boundary | Beam |
+|---|---|
+| South | B1 |
+| East | B2 |
+| West | B9 |
+| North | B10 |
+
+Measured north–south dimension:
+- Outer face of B1 to inner face of B10: 68 inches.
+- Clear internal dimension: 68 − 9.5 = 58.5 inches.
+- Clear internal dimension in mm: 1485.9 mm.
+- East–west dimension: Calculate from resolved beam coordinates.
+
+### ST2 – Western sunken toilet
+
+Located north of P7, between B7 and B8.
+
+| Boundary | Beam |
+|---|---|
+| West | B3 |
+| East | B11 |
+| North | B7 |
+| South | B8 |
+
+Measured east–west dimension:
+- Outer face of B3 to inner face of B11: 9 feet 2 inches.
+- Total measured dimension: 110 inches.
+- Clear internal dimension: 110 − 9.5 = 100.5 inches.
+- Clear internal dimension: 8 feet 4.5 inches.
+- Clear internal dimension in mm: 2552.7 mm.
+- North–south dimension: Calculate from resolved beam coordinates.
+
+The sunken toilet beams were identified at the ground-floor roof slab, forming the first-floor floor structure. Their presence at other slab levels must be independently confirmed.
+
+## 9. Coordinate calculation and validation
+
+Before generating the final drawing:
+
+1. Store all measurements as immutable raw survey data.
+2. Represent each column as a rectangular polygon using its actual dimensions.
+3. Represent each beam as a continuous polygon with its actual width.
+4. Use beam face alignments as geometric constraints.
+5. Calculate column coordinates using measured clear distances.
+6. Validate the overall dimensional closure independently along all four perimeter sides.
+7. Validate internal beam alignments.
+8. Validate beam-to-beam junctions.
+9. Identify conflicting or insufficient measurements.
+10. Generate a discrepancy report showing the exact differences in millimeters and inches.
+
+Do not silently average conflicting measurements.
+
+Do not modify measured column sizes or distances to force geometric closure.
+
+Do not assume that the building is a perfect rectangle.
+
+Do not assume that all beams or columns are centered on a common grid.
+
+Where a measurement is ambiguous, identify the assumption explicitly.
+
+If exact coordinates cannot be determined, generate a provisional schematic with unresolved dimensions clearly identified.
+
+## 10. Rendering requirements
+
+Generate a clean engineering-style 2D drawing.
+
+- White background.
+- Columns: Dark blue filled rectangles.
+- Beams: Light gray filled polygons with dark outlines.
+- Column labels: P1–P12.
+- Beam labels: B1–B11.
+- North arrow at the top.
+- Accurate column orientations.
+- Actual relative beam widths and column dimensions.
+- Dimension lines outside the structural elements where practical.
+- No architectural walls or furniture.
+- No 3D rendering or perspective.
+- No invented structural elements.
+
+Provide an option to toggle:
+- Column labels.
+- Beam labels.
+- Dimension lines.
+- Sunken toilet boundaries.
+- Coordinate grid.
+
+## 11. Expected deliverables
+
+Generate the following files:
+
+- `survey-data.json` — Raw site measurements.
+- `structural-geometry.json` — Calculated coordinates and polygons.
+- `structural-plan.svg` — Scalable 2D structural plan.
+- `structural-plan.png` — Preview image.
+- `index.html` — Interactive structural plan viewer.
+- `validation-report.md` — Measurement discrepancies, assumptions and unresolved constraints.
+
+Keep the raw survey data separate from the calculated geometry so that future site measurements can be updated without rewriting the rendering logic.
+
+The output is an as-measured structural mapping for visualization and verification, not a certified structural engineering design.
