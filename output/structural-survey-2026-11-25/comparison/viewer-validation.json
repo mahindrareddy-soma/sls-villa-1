@@ -1,0 +1,20 @@
+{
+  "errors": [],
+  "toggles": [
+    "model",
+    "survey",
+    "displacements",
+    "labels"
+  ],
+  "tables": [
+    12,
+    12,
+    14
+  ],
+  "modelColumns": 12,
+  "surveyColumns": 12,
+  "surveyBeams": 11,
+  "modelBeams": 4,
+  "desktopOverflow": false,
+  "mobileOverflow": false
+}

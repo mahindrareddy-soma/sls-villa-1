@@ -1,0 +1,556 @@
+{
+  "comparison": "Model minus survey; mm; no scaling, rotation or best-fit movement",
+  "model_source": "/Users/mahindrasoma/__Work/Villa 3D Model/output/villa-002-model.json",
+  "model_sha256": "e9315bbc0279580f362c7ce8ae8cb067821bf4e7598368dc60397136872ac79f",
+  "survey_geometry_sha256": "4bb8c318fa78b8c15d2dede09b3b8da0a77c287ad4c12bd30ce07544b8af6793",
+  "model_sizes_indicative": true,
+  "origin": "SE external corner, north up/east right, +X west/+Y north",
+  "columns_identical_across_ground_first_second_and_2D_proposal": true,
+  "footprints_mm": {
+    "model": [
+      7825.0,
+      11137.0
+    ],
+    "survey_south_width": 7785.100000000001,
+    "survey_north_implied_width": 7858.4,
+    "survey_east_height": 10515.6,
+    "survey_west_height": 10922.000000000002
+  },
+  "column_positions": [
+    {
+      "column": "P1",
+      "survey_center_x_mm": 114.3,
+      "survey_center_y_mm": 190.5,
+      "model_center_x_mm": 115.0,
+      "model_center_y_mm": 225.0,
+      "model_minus_survey_center_dx_mm": 0.7,
+      "model_minus_survey_center_dy_mm": 34.5,
+      "center_offset_mm": 34.5071,
+      "east_face_dx_mm": 0.0,
+      "south_face_dy_mm": -0.0
+    },
+    {
+      "column": "P2",
+      "survey_center_x_mm": 4660.900000000001,
+      "survey_center_y_mm": 120.65,
+      "model_center_x_mm": 4690.0,
+      "model_center_y_mm": 115.0,
+      "model_minus_survey_center_dx_mm": 29.1,
+      "model_minus_survey_center_dy_mm": -5.65,
+      "center_offset_mm": 29.6434,
+      "east_face_dx_mm": -5.4,
+      "south_face_dy_mm": -0.0
+    },
+    {
+      "column": "P3",
+      "survey_center_x_mm": 7664.450000000001,
+      "survey_center_y_mm": 190.5,
+      "model_center_x_mm": 7710.0,
+      "model_center_y_mm": 225.0,
+      "model_minus_survey_center_dx_mm": 45.55,
+      "model_minus_survey_center_dy_mm": 34.5,
+      "center_offset_mm": 57.1406,
+      "east_face_dx_mm": 51.2,
+      "south_face_dy_mm": -0.0
+    },
+    {
+      "column": "P4",
+      "survey_center_x_mm": 114.3,
+      "survey_center_y_mm": 3619.5,
+      "model_center_x_mm": 115.0,
+      "model_center_y_mm": 3805.0,
+      "model_minus_survey_center_dx_mm": 0.7,
+      "model_minus_survey_center_dy_mm": 185.5,
+      "center_offset_mm": 185.5013,
+      "east_face_dx_mm": 0.0,
+      "south_face_dy_mm": 151.0
+    },
+    {
+      "column": "P5",
+      "survey_center_x_mm": 3200.3999999999996,
+      "survey_center_y_mm": 3549.65,
+      "model_center_x_mm": 3425.0,
+      "model_center_y_mm": 3695.0,
+      "model_minus_survey_center_dx_mm": 224.6,
+      "model_minus_survey_center_dy_mm": 145.35,
+      "center_offset_mm": 267.529,
+      "east_face_dx_mm": 228.2,
+      "south_face_dy_mm": 151.0
+    },
+    {
+      "column": "P6",
+      "survey_center_x_mm": 7658.100000000001,
+      "survey_center_y_mm": 3619.5,
+      "model_center_x_mm": 7710.0,
+      "model_center_y_mm": 3585.0,
+      "model_minus_survey_center_dx_mm": 51.9,
+      "model_minus_survey_center_dy_mm": -34.5,
+      "center_offset_mm": 62.3206,
+      "east_face_dx_mm": 63.9,
+      "south_face_dy_mm": -69.0
+    },
+    {
+      "column": "P7",
+      "survey_center_x_mm": 7594.600000000001,
+      "survey_center_y_mm": 6007.1,
+      "model_center_x_mm": 7600.0,
+      "model_center_y_mm": 5997.0,
+      "model_minus_survey_center_dx_mm": 5.4,
+      "model_minus_survey_center_dy_mm": -10.1,
+      "center_offset_mm": 11.4529,
+      "east_face_dx_mm": -29.1,
+      "south_face_dy_mm": -10.8
+    },
+    {
+      "column": "P8",
+      "survey_center_x_mm": 120.65,
+      "survey_center_y_mm": 7353.3,
+      "model_center_x_mm": 115.0,
+      "model_center_y_mm": 7622.0,
+      "model_minus_survey_center_dx_mm": -5.65,
+      "model_minus_survey_center_dy_mm": 268.7,
+      "center_offset_mm": 268.7594,
+      "east_face_dx_mm": 0.0,
+      "south_face_dy_mm": 234.2
+    },
+    {
+      "column": "P9",
+      "survey_center_x_mm": 3403.6000000000004,
+      "survey_center_y_mm": 7531.1,
+      "model_center_x_mm": 3475.0,
+      "model_center_y_mm": 7512.0,
+      "model_minus_survey_center_dx_mm": 71.4,
+      "model_minus_survey_center_dy_mm": -19.1,
+      "center_offset_mm": 73.9106,
+      "east_face_dx_mm": 70.7,
+      "south_face_dy_mm": -15.5
+    },
+    {
+      "column": "P10",
+      "survey_center_x_mm": 530.5,
+      "survey_center_y_mm": 10401.3,
+      "model_center_x_mm": 520.0,
+      "model_center_y_mm": 11022.0,
+      "model_minus_survey_center_dx_mm": -10.5,
+      "model_minus_survey_center_dy_mm": 620.7,
+      "center_offset_mm": 620.7888,
+      "east_face_dx_mm": -45.0,
+      "south_face_dy_mm": 620.0
+    },
+    {
+      "column": "P11",
+      "survey_center_x_mm": 3635.65,
+      "survey_center_y_mm": 10401.3,
+      "model_center_x_mm": 3585.0,
+      "model_center_y_mm": 11022.0,
+      "model_minus_survey_center_dx_mm": -50.65,
+      "model_minus_survey_center_dy_mm": 620.7,
+      "center_offset_mm": 622.7631,
+      "east_face_dx_mm": -78.8,
+      "south_face_dy_mm": 620.0
+    },
+    {
+      "column": "P12",
+      "survey_center_x_mm": 7588.250000000002,
+      "survey_center_y_mm": 10807.7,
+      "model_center_x_mm": 7600.0,
+      "model_center_y_mm": 11022.0,
+      "model_minus_survey_center_dx_mm": 11.75,
+      "model_minus_survey_center_dy_mm": 214.3,
+      "center_offset_mm": 214.6219,
+      "east_face_dx_mm": -16.4,
+      "south_face_dy_mm": 213.6
+    }
+  ],
+  "column_sizes": [
+    {
+      "column": "P1",
+      "survey_ew_mm": 228.6,
+      "model_ew_mm": 230.0,
+      "ew_delta_mm": 1.4,
+      "survey_ns_mm": 381.0,
+      "model_ns_mm": 450.0,
+      "ns_delta_mm": 69.0
+    },
+    {
+      "column": "P2",
+      "survey_ew_mm": 381.0,
+      "model_ew_mm": 450.0,
+      "ew_delta_mm": 69.0,
+      "survey_ns_mm": 241.3,
+      "model_ns_mm": 230.0,
+      "ns_delta_mm": -11.3
+    },
+    {
+      "column": "P3",
+      "survey_ew_mm": 241.3,
+      "model_ew_mm": 230.0,
+      "ew_delta_mm": -11.3,
+      "survey_ns_mm": 381.0,
+      "model_ns_mm": 450.0,
+      "ns_delta_mm": 69.0
+    },
+    {
+      "column": "P4",
+      "survey_ew_mm": 228.6,
+      "model_ew_mm": 230.0,
+      "ew_delta_mm": 1.4,
+      "survey_ns_mm": 381.0,
+      "model_ns_mm": 450.0,
+      "ns_delta_mm": 69.0
+    },
+    {
+      "column": "P5",
+      "survey_ew_mm": 457.2,
+      "model_ew_mm": 450.0,
+      "ew_delta_mm": -7.2,
+      "survey_ns_mm": 241.3,
+      "model_ns_mm": 230.0,
+      "ns_delta_mm": -11.3
+    },
+    {
+      "column": "P6",
+      "survey_ew_mm": 254.0,
+      "model_ew_mm": 230.0,
+      "ew_delta_mm": -24.0,
+      "survey_ns_mm": 381.0,
+      "model_ns_mm": 450.0,
+      "ns_delta_mm": 69.0
+    },
+    {
+      "column": "P7",
+      "survey_ew_mm": 381.0,
+      "model_ew_mm": 450.0,
+      "ew_delta_mm": 69.0,
+      "survey_ns_mm": 228.6,
+      "model_ns_mm": 230.0,
+      "ns_delta_mm": 1.4
+    },
+    {
+      "column": "P8",
+      "survey_ew_mm": 241.3,
+      "model_ew_mm": 230.0,
+      "ew_delta_mm": -11.3,
+      "survey_ns_mm": 381.0,
+      "model_ns_mm": 450.0,
+      "ns_delta_mm": 69.0
+    },
+    {
+      "column": "P9",
+      "survey_ew_mm": 228.6,
+      "model_ew_mm": 230.0,
+      "ew_delta_mm": 1.4,
+      "survey_ns_mm": 457.2,
+      "model_ns_mm": 450.0,
+      "ns_delta_mm": -7.2
+    },
+    {
+      "column": "P10",
+      "survey_ew_mm": 381.0,
+      "model_ew_mm": 450.0,
+      "ew_delta_mm": 69.0,
+      "survey_ns_mm": 228.6,
+      "model_ns_mm": 230.0,
+      "ns_delta_mm": 1.4
+    },
+    {
+      "column": "P11",
+      "survey_ew_mm": 393.7,
+      "model_ew_mm": 450.0,
+      "ew_delta_mm": 56.3,
+      "survey_ns_mm": 228.6,
+      "model_ns_mm": 230.0,
+      "ns_delta_mm": 1.4
+    },
+    {
+      "column": "P12",
+      "survey_ew_mm": 393.7,
+      "model_ew_mm": 450.0,
+      "ew_delta_mm": 56.3,
+      "survey_ns_mm": 228.6,
+      "model_ns_mm": 230.0,
+      "ns_delta_mm": 1.4
+    }
+  ],
+  "clear_gaps": [
+    {
+      "from": "P1",
+      "to": "P2",
+      "direction": "west",
+      "raw_survey_mm": 4241.8,
+      "provisional_plotted_mm": 4241.8,
+      "model_clear_mm": 4235.0,
+      "model_minus_raw_mm": -6.8,
+      "delta_in": -0.2677
+    },
+    {
+      "from": "P2",
+      "to": "P3",
+      "direction": "west",
+      "raw_survey_mm": 2692.4,
+      "provisional_plotted_mm": 2692.4,
+      "model_clear_mm": 2680.0,
+      "model_minus_raw_mm": -12.4,
+      "delta_in": -0.4882
+    },
+    {
+      "from": "P1",
+      "to": "P4",
+      "direction": "north",
+      "raw_survey_mm": 3048.0,
+      "provisional_plotted_mm": 3048.0,
+      "model_clear_mm": 3130.0,
+      "model_minus_raw_mm": 82.0,
+      "delta_in": 3.2283
+    },
+    {
+      "from": "P4",
+      "to": "P8",
+      "direction": "north",
+      "raw_survey_mm": 3352.8,
+      "provisional_plotted_mm": 3352.8,
+      "model_clear_mm": 3367.0,
+      "model_minus_raw_mm": 14.2,
+      "delta_in": 0.5591
+    },
+    {
+      "from": "P8",
+      "to": "P10",
+      "direction": "north",
+      "raw_survey_mm": 2743.2,
+      "provisional_plotted_mm": 2743.2,
+      "model_clear_mm": 3060.0,
+      "model_minus_raw_mm": 316.8,
+      "delta_in": 12.4724
+    },
+    {
+      "from": "P10",
+      "to": "P11",
+      "direction": "west",
+      "raw_survey_mm": 2717.8,
+      "provisional_plotted_mm": 2717.8,
+      "model_clear_mm": 2615.0,
+      "model_minus_raw_mm": -102.8,
+      "delta_in": -4.0472
+    },
+    {
+      "from": "P11",
+      "to": "P12",
+      "direction": "west",
+      "raw_survey_mm": 3632.2,
+      "provisional_plotted_mm": 3558.9,
+      "model_clear_mm": 3565.0,
+      "model_minus_raw_mm": -67.2,
+      "delta_in": -2.6457
+    },
+    {
+      "from": "P12",
+      "to": "P7",
+      "direction": "south",
+      "raw_survey_mm": 4572.0,
+      "provisional_plotted_mm": 4572.0,
+      "model_clear_mm": 4795.0,
+      "model_minus_raw_mm": 223.0,
+      "delta_in": 8.7795
+    },
+    {
+      "from": "P7",
+      "to": "P6",
+      "direction": "south",
+      "raw_survey_mm": 2082.8,
+      "provisional_plotted_mm": 2082.8,
+      "model_clear_mm": 2072.0,
+      "model_minus_raw_mm": -10.8,
+      "delta_in": -0.4252
+    },
+    {
+      "from": "P6",
+      "to": "P3",
+      "direction": "south",
+      "raw_survey_mm": 3048.0,
+      "provisional_plotted_mm": 3048.0,
+      "model_clear_mm": 2910.0,
+      "model_minus_raw_mm": -138.0,
+      "delta_in": -5.4331
+    },
+    {
+      "from": "P4",
+      "to": "P5",
+      "direction": "west",
+      "raw_survey_mm": 2743.2,
+      "provisional_plotted_mm": 2743.2,
+      "model_clear_mm": 2970.0,
+      "model_minus_raw_mm": 226.8,
+      "delta_in": 8.9291
+    },
+    {
+      "from": "P5",
+      "to": "P6",
+      "direction": "west",
+      "raw_survey_mm": 3962.4,
+      "provisional_plotted_mm": 4102.1,
+      "model_clear_mm": 3945.0,
+      "model_minus_raw_mm": -17.4,
+      "delta_in": -0.685
+    },
+    {
+      "from": "P8",
+      "to": "P9",
+      "direction": "west",
+      "raw_survey_mm": 3048.0,
+      "provisional_plotted_mm": 3048.0,
+      "model_clear_mm": 3130.0,
+      "model_minus_raw_mm": 82.0,
+      "delta_in": 3.2283
+    },
+    {
+      "from": "P5",
+      "to": "P9",
+      "direction": "north",
+      "raw_survey_mm": 3632.2,
+      "provisional_plotted_mm": 3632.2,
+      "model_clear_mm": 3477.0,
+      "model_minus_raw_mm": -155.2,
+      "delta_in": -6.1102
+    }
+  ],
+  "additional_offsets": {
+    "P10_east_face_inset": {
+      "survey_mm": 340,
+      "model_mm": 295.0,
+      "delta_mm": -45.0
+    }
+  },
+  "model_beam_objects": [
+    {
+      "name": "Lounge 1 P08-P09 beam | indicative support envelope",
+      "kind": "structure",
+      "polygon": [
+        [
+          111.2371,
+          7507.0616
+        ],
+        [
+          3471.2371,
+          7397.0616
+        ],
+        [
+          3478.7629,
+          7626.9384
+        ],
+        [
+          118.7629,
+          7736.9384
+        ]
+      ],
+      "section_m": [
+        3.3618001130346817,
+        0.3,
+        0.23
+      ],
+      "rotation_radians": 0.03272640671038186,
+      "note": ""
+    },
+    {
+      "name": "R43 P06-P07 ground roof beam | conceptual",
+      "kind": "stair-beam",
+      "polygon": [
+        [
+          7626.6,
+          3585.0
+        ],
+        [
+          7926.6,
+          3585.0
+        ],
+        [
+          7926.6,
+          5997.0
+        ],
+        [
+          7626.6,
+          5997.0
+        ]
+      ],
+      "section_m": [
+        0.3,
+        0.3,
+        2.412
+      ],
+      "rotation_radians": 0,
+      "note": ""
+    },
+    {
+      "name": "R49 P04-P08 glazing boundary beam | conceptual",
+      "kind": "lift-beam",
+      "polygon": [
+        [
+          0.0,
+          3805.0
+        ],
+        [
+          230.0,
+          3805.0
+        ],
+        [
+          230.0,
+          7622.0
+        ],
+        [
+          0.0,
+          7622.0
+        ]
+      ],
+      "section_m": [
+        0.23,
+        0.3,
+        3.8169999999999997
+      ],
+      "rotation_radians": 0,
+      "note": ""
+    },
+    {
+      "name": "Existing P11\u2013P12 RCC beam | 452 mm overall including 150 mm slab",
+      "kind": "existing-house-beam",
+      "polygon": [
+        [
+          3360.0,
+          10907.0
+        ],
+        [
+          7825.0,
+          10907.0
+        ],
+        [
+          7825.0,
+          11137.0
+        ],
+        [
+          3360.0,
+          11137.0
+        ]
+      ],
+      "section_m": [
+        4.465,
+        0.452,
+        0.23
+      ],
+      "rotation_radians": 0,
+      "note": "Owner-confirmed 452 mm overall depth: 150 mm slab and 302 mm downstand. Width 230 mm provisional; reinforcement and capacity unverified."
+    }
+  ],
+  "beam_correspondence": {
+    "B1": "No explicit corresponding south-perimeter house beam object.",
+    "B2": "Only P4\u2013P8 segment: R49 glazing boundary beam, conceptual 230 mm width / 300 mm depth. P1\u2013P4 and P8\u2013NE runs not explicitly modeled.",
+    "B3": "Only P6\u2013P7 segment: R43 ground-roof beam, conceptual 300 mm width / 300 mm depth. Other west-perimeter runs not explicitly modeled.",
+    "B4": "Only P11\u2013P12 segment: owner-confirmed existing RCC, 230 mm provisional width; owner-confirmed 452 mm overall depth including 150 mm slab. P10\u2013P11\u2013NE runs not explicitly modeled.",
+    "B5": "No explicit corresponding P4\u2013P5\u2013P6 house beam object.",
+    "B6": "No explicit corresponding P5\u2013P9\u2013P11 beam object. The model columns must not be treated as a modeled B6. Survey B6 now angled 2.100197\u00b0.",
+    "B7": "Only P8\u2013P9 segment: indicative lounge support envelope, 230 mm width / 300 mm depth. Skewed approximately 1.875\u00b0 south of west, versus horizontal survey B7; no explicit extension west to B3.",
+    "B8": "No explicit corresponding P7\u2013B6 beam object. Stair-plinth B1\u2013B4 are unrelated objects/IDs.",
+    "B9": "No explicit corresponding sunken-boundary beam object.",
+    "B10": "No explicit corresponding sunken cross-beam object.",
+    "B11": "No explicit corresponding western sunken-boundary beam object."
+  },
+  "limitation": "Survey is provisional with known closure conflicts. Missing model objects do not establish missing site beams. Architecture/furniture have no counterpart in the structural survey and are not scored as discrepancies."
+}
