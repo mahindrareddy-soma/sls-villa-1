@@ -116,19 +116,21 @@ def apply(source):
         retained=['Canonical 3D model','Columns','Stairs','Furniture','Opening drawings','Separate wet-room panels and terrace parapets'],
         ownerClarifications=['Opposite bedroom-door jamb thickened to 228.6 x 228.6 mm','Separate wet-room panels retained','Guest south window reduced to 537.6 mm, west jamb retained'],
         exteriorWallChanges=changes)
+    from scripts.furnished_layout_refinements import apply as refine_layout
+    m,metadata=refine_layout(m,metadata)
     def close(a,b):assert abs(a-b)<1e-7,(a,b)
     for o in m['objects']:
         if o['kind']=='structure' and o['name'] in facades:
             axis,a,b=facades[o['name']];lo,hi=bounds(o,axis)
             close(lo,a);close(hi,b);close(hi-lo,T)
-    for name,width in [('South kitchen utility door • PROPOSED',.9144),('Kitchen south window • PROPOSED',.750),('Guest south window • PROPOSED',.5376)]:
+    for name,width in [('South kitchen utility door • PROPOSED',.9144),('Kitchen south window • PROPOSED',metadata['southKitchenWindow']['widthMM']/1000),('Guest south window • PROPOSED',.5376)]:
         o=next(o for o in m['objects'] if o['floor']==0 and o['name'].startswith(name))
         a,b=bounds(o,0);close(b-a,width)
     joint=next(o for o in added if 'door west jamb' in o['name'])
     for axis in (0,2):
         a,b=bounds(joint,axis);close(b-a,T)
     for old,new in zip(source['objects'],m['objects']):
-        if old['kind'] in ('pillar','stairs','q01','furniture'):
+        if old['kind'] in ('pillar','stairs','q01','furniture') and old['name'] not in metadata['changedFurnitureNames']:
             assert old==new,old['name']
-    metadata['geometryChecks']='passed: outer-face alignment, exterior thickness, opening widths, square jamb, retained columns/stairs/furniture'
+    metadata['geometryChecks']='passed: outer-face alignment, exterior thickness, opening widths, square jamb, retained columns/3D stair meshes/unaffected furniture; TV/jamb fit, cupboard/wall fit, 9 inch door gaps, 50 mm flight gap and zero wall overlap'
     return m,metadata

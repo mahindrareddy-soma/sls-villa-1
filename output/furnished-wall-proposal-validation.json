@@ -21,13 +21,16 @@
   },
   "utilityDoor": {
     "widthMM": 914.4,
-    "startXMM": 1705.8,
-    "endXMM": 2620.2
+    "startXMM": 1807.0,
+    "endXMM": 2721.4,
+    "shiftWestMM": 101.2,
+    "cupboardBodyGapMM": 228.6,
+    "nearestHandleGapMM": 176.6
   },
   "southKitchenWindow": {
-    "widthMM": 750,
+    "widthMM": 851.2,
     "startXMM": 727.2,
-    "endXMM": 1477.2,
+    "endXMM": 1578.4,
     "doorGapMM": 228.6
   },
   "guestSouthWindow": {
@@ -38,8 +41,8 @@
   "retained": [
     "Canonical 3D model",
     "Columns",
-    "Stairs",
-    "Furniture",
+    "3D stair steel meshes",
+    "Furniture outside specified ground-floor groups",
     "Opening drawings",
     "Separate wet-room panels and terrace parapets"
   ],
@@ -1662,5 +1665,98 @@
       ]
     }
   ],
-  "geometryChecks": "passed: outer-face alignment, exterior thickness, opening widths, square jamb, retained columns/stairs/furniture"
+  "tvUnit": {
+    "startXMM": 4847.864,
+    "endXMM": 6390,
+    "widthMM": 1542.136,
+    "reductionMM": 57.864,
+    "rearFaceZMM": 3710
+  },
+  "kitchenCupboards": {
+    "westBackXMM": 3550,
+    "westBodyFrontXMM": 2950,
+    "southBackZMM": 228.6,
+    "rearCounterStartXMM": 828.6,
+    "rearCounterEndXMM": 1757.0,
+    "counterToDoorMM": 50
+  },
+  "groundStairProposal": {
+    "lowerFlightZMM": [
+      3810,
+      4810
+    ],
+    "upperFlightZMM": [
+      4860,
+      5860
+    ],
+    "flightGapMM": 50,
+    "previousFlightGapMM": 139,
+    "bedroomWallOverlapMM": 0,
+    "landingWestEdgeXMM": 7596.4,
+    "landingWidthMM": 915.8,
+    "remainingSteelMeshes": "Unchanged; only 2D surfaces revised"
+  },
+  "changedFurnitureNames": [
+    "Guest TV wall mount",
+    "Guest TV frame",
+    "Guest TV screen facing bed",
+    "Guest TV console",
+    "Guest TV console top",
+    "Guest TV console drawer",
+    "Guest TV console drawer pull",
+    "Guest TV console drawer",
+    "Guest TV console drawer pull",
+    "Guest north cupboard body",
+    "Guest north cupboard sliding door",
+    "Guest north cupboard sliding door",
+    "Kitchen rear counter",
+    "Kitchen rear worktop",
+    "Kitchen east base cupboards",
+    "Kitchen continuous east worktop",
+    "Kitchen base cupboard front",
+    "Kitchen base cupboard front",
+    "Kitchen base cupboard front",
+    "Kitchen base cupboard front",
+    "Kitchen base cupboard front",
+    "Kitchen base cupboard front",
+    "Kitchen west full-height cupboard 1",
+    "Kitchen west cupboard door",
+    "Kitchen west cupboard door",
+    "Kitchen west cupboard handle",
+    "Kitchen west full-height cupboard 2",
+    "Kitchen west cupboard door",
+    "Kitchen west cupboard door",
+    "Kitchen west cupboard handle",
+    "Kitchen west full-height cupboard 3",
+    "Kitchen west cupboard door",
+    "Kitchen west cupboard door",
+    "Kitchen west cupboard handle",
+    "Kitchen west full-height cupboard 4",
+    "Kitchen west cupboard door",
+    "Kitchen west cupboard door",
+    "Kitchen west cupboard handle",
+    "Kitchen stove glass hob",
+    "Kitchen stove burner",
+    "Kitchen stove burner centre",
+    "Kitchen stove burner",
+    "Kitchen stove burner centre",
+    "Kitchen stove burner",
+    "Kitchen stove burner centre",
+    "Kitchen stove burner",
+    "Kitchen stove burner centre",
+    "Kitchen stove control",
+    "Kitchen stove control",
+    "Kitchen stove control",
+    "Kitchen stove control",
+    "Kitchen chimney hood",
+    "Kitchen chimney flue",
+    "Kitchen sink \u00b7 stainless rim 800 x 480",
+    "Kitchen sink \u00b7 bowl 740 x 420 x 200",
+    "Kitchen sink \u00b7 low-profile tap body (fits below 1100 sill)",
+    "Kitchen sink \u00b7 tap spout",
+    "Kitchen upper wall cabinet (east wall) 350 deep",
+    "Kitchen upper wall cabinet (east wall) 350 deep",
+    "Kitchen high cabinet over south window 350 deep"
+  ],
+  "geometryChecks": "passed: outer-face alignment, exterior thickness, opening widths, square jamb, retained columns/3D stair meshes/unaffected furniture; TV/jamb fit, cupboard/wall fit, 9 inch door gaps, 50 mm flight gap and zero wall overlap"
 }
