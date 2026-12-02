@@ -28,9 +28,12 @@ td.n,th.n{text-align:right}.step b{display:block}.step{margin:0 0 9px}
 <span class="warn">Detailing proposal on an assumed existing structure. Not structurally certified: an engineer must verify and approve before work.</span></header>
 <main>
 <aside>
+<h3>Show only steel</h3>
+<div class="g"><i style="background:#d62828"></i><label><input type="checkbox" id="steelOnly"> <b>Show only steel</b> (hides all concrete, wall, DPC, etc.)</label></div>
 <h3>Show / hide</h3><div id="groups"></div>
 <h3>Concrete display</h3>
-<div class="g"><i style="background:#e6dfc8"></i><label><input type="checkbox" id="ghost" checked> See-through concrete</label></div>
+<div class="g"><i style="background:#e9e1c4"></i><label><input type="checkbox" id="ghost" checked> See-through chajja concrete</label></div>
+<div class="g"><i style="background:#9aa1ab"></i><label><input type="checkbox" id="ghostEx"> See-through existing concrete + wall (to see dowels inside)</label></div>
 <h3>Section cut</h3>
 <div class="g"><label><input type="checkbox" id="cutOn"> Cut across the chajja</label></div>
 <div class="cut"><input type="range" id="cutPos" min="100" max="7100" step="25" value="1500"><span id="cutVal">1500 mm</span></div>
@@ -77,15 +80,17 @@ D.objs.forEach(o=>{const info={n:o.n,d:o.d,g:o.g};
 // UI
 const gd=document.getElementById('groups');
 glist.forEach(g=>{const r=document.createElement('div');r.className='g';r.title=g.desc;r.innerHTML=`<i style="background:${g.color}"></i><label><input type="checkbox" data-g="${g.id}" ${g.on?'checked':''}> ${g.label}</label>`;gd.appendChild(r)});
-function sync(){document.querySelectorAll('[data-g]').forEach(c=>members[c.dataset.g].visible=c.checked);draw()}
+const STEEL=['m1','mc','d1','e1','bl','bs','bd','v1','labels'];
+function sync(){const so=steelOnly.checked;document.querySelectorAll('[data-g]').forEach(c=>{const id=c.dataset.g;members[id].visible=c.checked&&(!so||STEEL.includes(id));c.disabled=so&&!STEEL.includes(id)});draw()}
+steelOnly.onchange=sync;
 gd.addEventListener('change',sync);
 function setSet(f){document.querySelectorAll('[data-g]').forEach(c=>c.checked=f(c.dataset.g));sync()}
 const bars='m1 mc d1 e1 bl bs bd v1'.split(' ');
-qAll.onclick=()=>setSet(g=>g!=='form');qSteel.onclick=()=>setSet(g=>bars.includes(g)||g==='labels');qConc.onclick=()=>setSet(g=>['concrete','existing','wall','dpc','joint','wp','drip','labels'].includes(g));
+qAll.onclick=()=>{steelOnly.checked=false;setSet(g=>g!=='form')};qSteel.onclick=()=>{steelOnly.checked=true;sync()};qConc.onclick=()=>setSet(g=>['concrete','existing','wall','dpc','joint','wp','drip','labels'].includes(g));
 qAnch.onclick=()=>setSet(g=>['bd','v1','mc','holes','existing','dpc','bl','bs','labels'].includes(g));
 const ghost=document.getElementById('ghost');
-function applyGhost(){['concrete','existing','wall'].forEach(id=>{const m=gm[id],g=glist.find(x=>x.id===id);m.transparent=ghost.checked;m.opacity=ghost.checked?(g.op||.4):1;m.depthWrite=!ghost.checked;m.needsUpdate=true});draw()}
-ghost.onchange=applyGhost;applyGhost();
+function applyGhost(){[['concrete',ghost],['existing',ghostEx],['wall',ghostEx]].forEach(([id,cb])=>{const m=gm[id],g=glist.find(x=>x.id===id);m.transparent=cb.checked;m.opacity=cb.checked?(g.op||.4):1;m.depthWrite=!cb.checked;m.needsUpdate=true});draw()}
+ghost.onchange=ghostEx.onchange=applyGhost;applyGhost();
 const cutOn=document.getElementById('cutOn'),cutPos=document.getElementById('cutPos');
 function applyCut(){plane.constant=cutPos.value*S;cutVal.textContent=cutPos.value+' mm';Object.values(gm).forEach(m=>{m.clippingPlanes=cutOn.checked?[plane]:[];m.needsUpdate=true});draw()}
 cutOn.onchange=cutPos.oninput=applyCut;
@@ -96,7 +101,7 @@ function resize(){const w=V.clientWidth,h=V.clientHeight;renderer.setSize(w,h,fa
 addEventListener('resize',resize);
 const views={'3D':()=>{tgt.set(-.25,.1,-3.6);dist=7.5;yaw=2.3;pitch=.5},'Plan':()=>{tgt.set(-.2,.1,-3.6);dist=11;yaw=0;pitch=1.5},
  'Section':()=>{const c=+cutPos.value*S;cutOn.checked=true;applyCut();tgt.set(-.2,.1,-c);dist=2.1;yaw=Math.PI;pitch=.03},
- 'Elevation (from east)':()=>{cutOn.checked=false;applyCut();tgt.set(-.2,.1,-3.6);dist=11;yaw=Math.PI/2;pitch=.03},'Close-up of column anchors':()=>{cutOn.checked=false;applyCut();tgt.set(.1,.1,-3.8);dist=1.6;yaw=2.5;pitch=.45}};
+ 'Elevation (from east)':()=>{cutOn.checked=false;applyCut();tgt.set(-.2,.1,-3.6);dist=11;yaw=Math.PI/2;pitch=.03},'Close-up of column anchors':()=>{cutOn.checked=false;applyCut();ghostEx.checked=true;applyGhost();tgt.set(.1,.1,-3.8);dist=1.6;yaw=2.5;pitch=.45}};
 const bar_=document.getElementById('bar');{const b=document.createElement('button');b.textContent='Hide / show side panels';b.onclick=()=>{document.querySelector('main').classList.toggle('wide');resize()};bar_.appendChild(b)}Object.keys(views).forEach(k=>{const b=document.createElement('button');b.textContent=k;b.onclick=()=>{views[k]();draw()};bar_.appendChild(b)});
 // orbit
 let drag=null;const el=renderer.domElement;
@@ -109,7 +114,7 @@ el.addEventListener('contextmenu',e=>e.preventDefault());
 el.addEventListener('wheel',e=>{e.preventDefault();dist=Math.max(.3,Math.min(30,dist*(e.deltaY>0?1.1:.91)));draw()},{passive:false});
 const ray=new THREE.Raycaster(),inf=document.getElementById('info');
 function pick(e){const r=el.getBoundingClientRect();ray.setFromCamera(new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1),cam);
- const objs=[];Object.keys(members).forEach(k=>{if(members[k].visible&&!(ghost.checked&&['concrete','existing','wall'].includes(k)))members[k].traverse(o=>{if(o.isMesh)objs.push(o)})});
+ const objs=[];Object.keys(members).forEach(k=>{if(members[k].visible&&!(ghost.checked&&k==='concrete')&&!(ghostEx.checked&&(k==='existing'||k==='wall')))members[k].traverse(o=>{if(o.isMesh)objs.push(o)})});
  const h=ray.intersectObjects(objs,false).filter(x=>!cutOn.checked||plane.distanceToPoint(x.point)>=0)[0];
  if(h){const u=h.object.userData;inf.style.display='block';inf.innerHTML='<b>'+u.n+'</b><br>'+(u.d||'')}else inf.style.display='none'}
 // tabs
