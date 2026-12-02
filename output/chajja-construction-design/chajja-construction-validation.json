@@ -1,19 +1,20 @@
 {
  "barCount": 147,
  "scheduleRows": 10,
- "totalSteelKg": 89.0,
+ "totalSteelKg": 88.8,
  "clashes": [],
  "coverViolations": [],
  "holes": 45,
- "concreteNetM3": 0.545,
- "designMomentKNmPerM": 1.37,
- "providedCapacityKNmPerM": 5.0,
- "deflectionSpanDepthRule": "marginal fail at 75 mm (flagged)",
- "unchangedGeometry": {
+ "concreteNetM3": 0.603,
+ "designMomentKNmPerM": 1.57,
+ "providedCapacityKNmPerM": 8.64,
+ "deflectionSpanDepthRule": "OK (L/d 9.9 <= 14)",
+ "geometry": {
   "length": 7217.0,
   "projectionFromBlockFace": 651.6,
-  "thickness": 75.0,
-  "fall": "1:50",
+  "rootThickness": 100.0,
+  "tipThickness": 75.0,
+  "soffitFall": "1:50",
   "underside": "+3.9462 m"
  },
  "status": "PASS"

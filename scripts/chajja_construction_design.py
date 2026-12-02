@@ -18,7 +18,8 @@ W_P08 = 3817.0          # P08 centre
 TIP = -651.6            # free edge (600 mm from finish line + 51.6 mm finish zone)
 WALL = 203.2            # first-floor east masonry thickness (u 0..203.2)
 DPC = 76.2              # 3 in DPC on slab/beam top
-THK = 75.0
+THK = 75.0              # at the free edge (tip)
+THK_ROOT = 100.0        # at the wall face: owner-approved taper 2 Dec 2026 (soffit unchanged, top raised)
 FALL = 0.02             # 1:50 outward
 COL_U, COL_W = 230.0, 450.0
 JOINT = 12.0
@@ -26,8 +27,9 @@ FY, FCK = 500.0, 25.0   # Fe500D, M25
 COVER = 30.0
 
 
-def top(u): return DPC + THK + FALL * min(u, 0.0)           # slab top (flat inside the band)
-def soff(u): return top(u) - THK
+def thk(u): return THK_ROOT if u >= 0 else THK + (THK_ROOT - THK) * (u - TIP) / (-TIP)
+def soff(u): return DPC + FALL * min(u, 0.0)                 # soffit: on the DPC at the wall, 1:50 outward (unchanged)
+def top(u): return soff(u) + thk(u)                          # top: 100 at wall to 75 at tip
 
 
 # ---- reinforcement layout ---------------------------------------------------------------------------------------
@@ -46,7 +48,7 @@ m_pos = [75.0 + 150 * i for i in range(25) if 75.0 + 150 * i <= JA[1] - 75] + \
         [3975.0 + 150 * i for i in range(22)]
 M1_W = [w for w in m_pos if not in_col_zone(w)]
 MC_W = [w for w in m_pos if in_col_zone(w)]
-D1_U = [U_END, -475.0, -325.0, -175.0, -25.0]            # distribution rows (8 mm)
+D1_U = [TIP + 35.0, -475.0, -325.0, -175.0, -25.0]            # distribution rows (8 mm)
 E1_W = [JA[0] + 25, JA[1] - 25, JB[0] + 25, JB[1] - 25]  # end trimmers (8 mm)
 BS_W = [[300.0 + 150 * j for j in range(22)], [4200.0 + 150 * j for j in range(19)]]   # stirrups per bay
 V1_W = [[320.0 + 300 * k for k in range(11)], [4220.0 + 300 * k for k in range(10)]]  # vertical dowels per bay
@@ -64,17 +66,17 @@ def bar_len(pts):
 bars = []   # (mark, group, name, diameter, points[[u,v,w]...], description)
 
 for w in M1_W:
-    pts = [[U_END, top(U_END) - 34, w], [0, DPC + THK - 34, w], [45, KINK_V, w], [U_IN, KINK_V, w]]
+    pts = [[U_END, top(U_END) - 34, w], [0, top(0) - 34, w], [45, KINK_V, w], [U_IN, KINK_V, w]]
     bars.append(('M1', 'm1', 'M1 main top bar 8 mm @150', 8, pts, 'Fe500D 8 mm top main bar, 30 mm cover, runs 173 mm into the wall band; kinks up to mid-depth of the band between the 16 mm bottom and top band bars.'))
 for w in MC_W:
-    pts = [[U_END, top(U_END) - 34, w], [0, DPC + THK - 34, w], [45, KINK_V, w], [EMB, KINK_V, w]]
+    pts = [[U_END, top(U_END) - 34, w], [0, top(0) - 34, w], [45, KINK_V, w], [EMB, KINK_V, w]]
     bars.append(('MC', 'mc', 'MC column-anchored main bar 8 mm', 8, pts, 'Fe500D 8 mm, same as M1 but where the slab meets a column: 150 mm epoxy-anchored into the column face (hole 12 mm).'))
 for slab, (w0, w1) in (('A', JA), ('B', JB)):
     for u in D1_U:
         bars.append(('D1', 'd1', 'D1 distribution bar 8 mm @150', 8, [[u, top(u) - 42, w0 + 25], [u, top(u) - 42, w1 - 25]], 'Fe500D 8 mm, under main bars, slab %s; lap not needed (single length).' % slab))
 for w in E1_W:
     assert in_col_zone(w)   # every slab end / joint edge sits in front of a pillar
-    pts = [[U_END, top(U_END) - 34, w], [0, DPC + THK - 34, w], [45, KINK_V, w], [EMB, KINK_V, w]]
+    pts = [[U_END, top(U_END) - 34, w], [0, top(0) - 34, w], [45, KINK_V, w], [EMB, KINK_V, w]]
     bars.append(('E1', 'e1', 'E1 end/joint trimmer 8 mm', 8, pts, 'Fe500D 8 mm trimmer 25 mm from each slab end/movement joint; these ends sit in front of P04/P08/P10, so 150 mm epoxy-anchored into the pillar (hole 12 mm).'))
 for b, (w0, w1) in enumerate(BAYS):
     for (u, v) in BL_UV:
@@ -111,15 +113,15 @@ total_kg = round(sum(r['kg'] for r in rows), 1)
 
 # ---- design basis (computed) ---------------------------------------------------------------------------------------
 L_c = -TIP / 1000.0
-dead = THK / 1000 * 25 + 0.15
+dead = THK_ROOT / 1000 * 25 + 0.15   # conservative: root thickness over the whole projection
 live = 0.75
 wu = 1.5 * (dead + live)
 tipP = 0.5
 Mu = wu * L_c ** 2 / 2 + 1.5 * tipP * L_c
 Vu = wu * L_c + 1.5 * tipP
-d_eff = THK - COVER - 8 / 2   # main 8 mm top layer; 8 mm distribution beneath it
+d_eff = THK_ROOT - COVER - 8 / 2   # main 8 mm top layer; 8 mm distribution beneath it
 Ast_prov = math.pi / 4 * 64 * 1000 / 150
-Ast_min = 0.0012 * 1000 * THK
+Ast_min = 0.0012 * 1000 * THK_ROOT
 Mcap = 0.87 * FY * Ast_prov * d_eff * (1 - Ast_prov * FY / (1000 * d_eff * FCK)) / 1e6
 # required steel by solving the quadratic
 Ast_req = None
@@ -128,7 +130,7 @@ for A in range(10, 400):
 tau_v = Vu * 1000 / (1000 * d_eff)
 service = dead + live
 E = 5000 * math.sqrt(FCK)
-I = 1000 * THK ** 3 / 12
+I = 1000 * THK ** 3 / 12   # tip thickness: conservative
 delta = (service * 1e-3 * 1000) * (-TIP) ** 4 / (8 * E * I)      # per m width, uncracked, mm
 delta_long = delta * 3 * 3
 fs = 0.58 * FY * min(1.0, max(Ast_req, Ast_min) / Ast_prov)
@@ -147,14 +149,14 @@ cap_MC = math.pi * 8 * EMB * bond_ep / 1000
 LD = (8 * sigma_s) / (4 * tau_bd)
 basis = [
     ('Concrete / steel', 'M25 (design mix, 10 mm max aggregate); Fe500D TMT (IS 1786)', 'Moderate exposure (IS 456 Table 16/5): cover 30 mm, M25 minimum.'),
-    ('Geometry (unchanged R52)', 'Projection 651.6 mm from block face (600 from finish line), 75 mm uniform thickness, 1:50 fall', 'Thickness/length not changed by this design.'),
-    ('Loads (service)', 'Self weight %.2f + finish/waterproofing 0.15 + live 0.75 = %.2f kN/m2; tip line load 0.5 kN/m' % (THK / 1000 * 25, service), 'Inaccessible roof live load assumed (IS 875-2). No planters, no people.'),
+    ('Geometry', 'Projection 651.6 mm from block face (600 from finish line); 100 mm thick at the wall tapering to 75 mm at the tip; soffit 1:50 outward on the DPC (unchanged), top falls about 1:18', 'Root thickened 75 -> 100 mm with owner approval (2 Dec 2026); length, projection and underside level unchanged.'),
+    ('Loads (service)', 'Self weight %.2f + finish/waterproofing 0.15 + live 0.75 = %.2f kN/m2; tip line load 0.5 kN/m' % (THK_ROOT / 1000 * 25, service), 'Inaccessible roof live load assumed (IS 875-2). No planters, no people.'),
     ('Design moment at wall face', 'Mu = %.2f kNm/m; Vu = %.2f kN/m' % (Mu, Vu), '1.5 x (DL + LL) + 1.5 x tip load.'),
-    ('Effective depth', 'd = %.0f mm (75 - 30 cover - 4)' % d_eff, 'Main bar is the top layer; 8 mm distribution bars lie beneath it. Top cover 30 mm, bottom cover 29 mm to the distribution bars: 1 mm short of 30 because two 8 mm layers plus 2 x 30 cover need 76 mm. Engineer to accept, or thicken the root.'),
+    ('Effective depth', 'd = %.0f mm at the wall (100 - 30 cover - 4)' % d_eff, 'Main bar is the top layer; 8 mm distribution bars lie beneath it. Covers: 30 mm top and at least 30 mm to the soffit at every distribution row (first row 35 mm in from the tip).'),
     ('Main steel', 'Required about %d mm2/m (minimum 0.12%% = %.0f); provided 8 mm @150 = %.0f mm2/m' % (Ast_req, Ast_min, Ast_prov), 'Moment capacity %.1f kNm/m vs demand %.2f: OK (min-steel / robustness governs).' % (Mcap, Mu)),
     ('Shear', 'tau_v = %.2f MPa vs tau_c about 0.3-0.4 MPa for this steel ratio' % tau_v, 'OK for slab without shear steel.'),
     ('Deflection - direct', 'Uncracked %.2f mm; x9 for cracking + creep = %.2f mm (limit L/250 = %.1f mm)' % (delta, delta_long, -TIP / 250), 'OK.'),
-    ('Deflection - span/depth rule', 'Cantilever limit 7 x mf(about 2.0) = 14 vs actual L/d = %.1f' % (-TIP / d_eff), 'MARGINAL FAIL at 75 mm. Engineer to accept via direct calculation or approve thicker root (e.g. 100-125 mm tapering to 75 at the tip). Not changed here: dimensions are owner-approved.'),
+    ('Deflection - span/depth rule', 'Cantilever limit 7 x mf(about 2.0) = 14 vs actual L/d = %.1f' % (-TIP / d_eff), 'OK with the 100 mm root (it was 15.9 at 75 mm uniform).'),
     ('Development at wall', 'Needed %.0f mm at design stress (%.0f MPa), %.0f mm at full yield; provided 173 mm straight' % (ld_need, sigma_s, ld_full), 'Adequate for design stress; hold-down comes from the band + dowels, not wall weight above (sill zones only 0.9 m high).'),
     ('Uplift / overturning', 'Factored root tension %.1f kN/m -> %.1f kN per V1 dowel (10 mm @300); epoxy capacity about %.0f kN (150 mm, %.0f MPa bond)' % (T_uplift, T_per_V1, cap_V1, bond_ep), 'Bond value is generic; use the adhesive manufacturer data/approval for the actual product.'),
     ('Column-anchored bars', '%.1f kN per MC bar vs epoxy capacity about %.0f kN (150 mm embed)' % (T_per_MC, cap_MC), 'Scan reinforcement before drilling; pull-out test on site.'),
@@ -163,7 +165,7 @@ basis = [
 
 # material takeoff
 slab_len = (JA[1] - JA[0]) + (JB[1] - JB[0])
-vol_slab = -TIP * THK * slab_len / 1e9
+vol_slab = -TIP * (THK + THK_ROOT) / 2 * slab_len / 1e9
 vol_band = sum((b1 - b0) * 150 * WALL / 1e9 for b0, b1 in BAYS)
 holes = [(('MC', 8, EMB), len(MC_W)), (('E1', 8, EMB), len(E1_W)), (('BD', 10, EMB), 16), (('V1', 10, EMB), sum(len(x) for x in V1_W))]
 epoxy_cm3 = sum(n * math.pi / 4 * ((dia + 4) ** 2 - dia ** 2) * d / 1000 for (m, dia, d), n in holes)
@@ -173,7 +175,7 @@ takeoff = [
     ('Concrete M25 (net)', '%.2f m3 slab + %.2f m3 band = %.2f m3' % (vol_slab, vol_band, vol_slab + vol_band), 'Order about %.2f m3 with 10%% wastage; pour slab and band in one go.' % ((vol_slab + vol_band) * 1.1)),
     ('Reinforcement Fe500D', '%.1f kg net' % total_kg, 'Order about %.0f kg (5%% wastage). Only 8, 10 and 16 mm bars used.' % (total_kg * 1.05)),
     ('Post-installed anchors', '%d holes (14 mm x 150 deep: %d; 12 mm x 150 deep: %d)' % (n_holes, 16 + sum(len(x) for x in V1_W), len(MC_W) + len(E1_W)), 'Epoxy about %.0f cm3 net; buy 3 x 300 ml cartridges (waste/priming). Proof-test 3 anchors.' % epoxy_cm3),
-    ('Cover blocks 29 mm', '%d no. (two rows, about 600 c/c)' % (2 * len(CB_W)), 'Cement-sand 1:2 blocks, cast on site, cured.'),
+    ('Cover blocks / bar chairs', '%d no. (two rows, about 600 c/c): %.0f mm high at the outer row, %.0f mm at the inner row' % (2 * len(CB_W), top(-475) - 46 - soff(-475), top(-175) - 46 - soff(-175)), 'Height grows toward the wall because the slab thickens; they set M1 at 30 mm top cover. Cement-sand 1:2 blocks or steel bar chairs.'),
     ('Movement joint', '12 mm at P08 centreline, full depth of slab', 'Closed-cell filler board, then polysulphide/PU sealant 12 x 12 mm.'),
     ('Formwork', 'Soffit ply 12 mm on 50 x 100 runners, tip board, 12 props at about 1.2 m', 'Props to the east deck at +0.624 m; soffit sloped 1:50 outward.'),
 ]
@@ -185,16 +187,16 @@ steps = [
     ('3. Roughen', 'Roughen the concrete faces that touch new concrete (column faces at the band, top of beam under the band) to about 5 mm amplitude. Wet, no standing water.'),
     ('4. Formwork', 'Build soffit shuttering sloping 1:50 outward, tip board, 12 mm joint board at the P08 centreline. Prop from the east deck at about 1.2 m. Hang the 10 x 10 mm drip-groove beading 20 mm in from the tip.'),
     ('5. Band steel', 'Tie 4 BL bars lapped 400 mm with the column dowels BD, stirrups BS at 150 (offset from M1 bars), V1 dowels beside every second stirrup. Cover 30 mm to the stirrups.'),
-    ('6. Slab steel', 'Place D1 (8 mm) rows on 29 mm cover blocks, then M1 and MC (both 8 mm) on top at 150 c/c running into the band; E1 trimmers 25 mm from the ends and the joint. Tie every crossing. Check top cover 30 mm with a cover gauge.'),
+    ('6. Slab steel', 'Place D1 (8 mm) rows on cover blocks/chairs sized so M1 sits at 30 mm top cover (about 36 mm outer row, 47 mm inner row), then M1 and MC (both 8 mm) on top at 150 c/c running into the band; E1 trimmers 25 mm from the ends and the joint. Tie every crossing. Check top cover 30 mm with a cover gauge.'),
     ('7. Pre-pour check', 'Bar size, spacing, laps, kink at the wall face, cover, anchors cured, joint board, drip beading, levels. Photograph and sign off before pouring.'),
-    ('8. Concrete', 'M25, 10 mm aggregate, slump 100 +/- 20 mm. Pour band and slab together without a cold joint. Compact with a 25 mm needle vibrator, not touching the steel. Finish the top to 1:50 fall with a steel trowel; round the tip arris 5 mm. Make 3 cubes.'),
+    ('8. Concrete', 'M25, 10 mm aggregate, slump 100 +/- 20 mm. Pour band and slab together without a cold joint. Compact with a 25 mm needle vibrator, not touching the steel. Finish the top to the drawn fall (100 at the wall to 75 at the tip, about 1:18); keep the soffit at 1:50 fall with a steel trowel; round the tip arris 5 mm. Make 3 cubes.'),
     ('9. Curing', 'Cover with wet jute and keep wet for 14 days. No loading. Props stay at least 14 days and until cubes reach 70% strength; remove props from the tip end back to the wall.'),
-    ('10. Waterproofing and finish', 'After 28 days: 50 x 50 mm cove at the wall, polymer-modified waterproof coat turned up 75 mm on the band face, flashing chase 25 x 25 mm cut in the wall at about 150 mm above the chajja top with PU sealant, joint sealant at P08, 150 mm wide galvanised mesh strip over the band/brick junction before plastering, exterior paint.'),
+    ('10. Waterproofing and finish', 'After 28 days: 50 x 50 mm cove at the wall, polymer-modified waterproof coat turned up 50 mm on the band face and onto the wall, flashing chase 25 x 25 mm cut in the wall at about 150 mm above the chajja top with PU sealant, joint sealant at P08, 150 mm wide galvanised mesh strip over the band/brick junction before plastering, exterior paint.'),
 ]
 
 missed = [
     ('Engineer sign-off', 'Everything here is a detailing proposal on an assumed existing structure (edge beam 230 x 450 mm, slab 150 mm). A structural engineer must check the existing beam/columns for the new load and approve the epoxy anchors before work starts.'),
-    ('Thickness', 'At the approved 75 mm the span/depth rule is marginal (direct deflection is tiny). A 100-125 mm root tapering to 75 mm at the tip is the usual fix and would need your approval.'),
+    ('Thickness', 'Root thickened to 100 mm (owner approved 2 Dec 2026), tapering to 75 mm at the tip; soffit and underside level unchanged, so the top now falls about 1:18. The main villa model follows.'),
     ('Chajja ends', 'The R52 length stops at the centreline of P04 and P10, i.e. in the middle of those columns. Consider ending at the column faces or wrapping the end; it is shown as modelled.'),
     ('Movement joint', 'A 12 mm joint at P08 is added so each slab is only about 3.4-3.8 m long. This is new; remove it only on engineer advice.'),
     ('Existing plates', 'The main villa model still shows the earlier indicative anchor plates. This design uses epoxy rebar dowels instead; the main model should be updated if you accept it.'),
@@ -207,7 +209,7 @@ missed = [
 
 # ---- groups and 3D objects ---------------------------------------------------------------------------------------------
 groups = [
-    dict(id='concrete', label='Chajja concrete (new)', color='#e9e1c4', on=True, op=.45, desc='New M25 slab (75 mm) and wall band (203 x 150 mm). Switch off to see only the steel.'),
+    dict(id='concrete', label='Chajja concrete (new)', color='#e9e1c4', on=True, op=.45, desc='New M25 slab (100 mm at wall to 75 mm at tip) and wall band (203 x 150 mm). Switch off to see only the steel.'),
     dict(id='m1', label='M1 main top bars 8 mm @150', color='#d62828', on=True, desc='%d bars.' % len(M1_W)),
     dict(id='mc', label='MC column-anchored bars 8 mm', color='#ff8c00', on=True, desc='Into P04/P08/P10 faces.'),
     dict(id='d1', label='D1 distribution 8 mm @150', color='#1d6fd8', on=True, desc='5 rows per slab.'),
@@ -217,7 +219,7 @@ groups = [
     dict(id='bd', label='BD column dowels 10 mm', color='#00a8e8', on=True, desc='16 epoxy dowels into columns.'),
     dict(id='v1', label='V1 beam dowels 10 mm @300', color='#4f9d2d', on=True, desc='Straight dowels into the edge beam through the DPC.'),
     dict(id='holes', label='Drilled holes + epoxy', color='#ff3d9a', on=True, op=.55, desc='14/12 mm holes, 150 mm deep.'),
-    dict(id='cover', label='Cover blocks 29 mm', color='#8d99ae', on=True, desc='Under the distribution bars.'),
+    dict(id='cover', label='Cover blocks / chairs', color='#8d99ae', on=True, desc='Under the distribution bars.'),
     dict(id='existing', label='Existing columns, beam, slab', color='#9aa1ab', on=True, op=.35, desc='Assumed sizes; verify. Solid by default; use See-through to see dowels inside.'),
     dict(id='wall', label='Masonry wall above band', color='#b9674a', on=True, op=.35, desc='First-floor east wall.'),
     dict(id='dpc', label='DPC 76.2 mm', color='#4a4e57', on=True, desc='Existing 3 in DPC.'),
@@ -244,9 +246,9 @@ def cyl(g, n, d, a, b, r):
 
 slab_poly = [[TIP, soff(TIP)], [0, soff(0)], [0, top(0)], [TIP, top(TIP)]]
 for nm, (w0, w1) in (('slab A', JA), ('slab B', JB)):
-    prism('concrete', 'Chajja ' + nm + ' (M25, 75 mm)', '75 mm thick, 1:50 outward fall, w %.0f-%.0f mm from P04 centre.' % (w0, w1), slab_poly, w0, w1)
+    prism('concrete', 'Chajja ' + nm + ' (M25, 100 -> 75 mm)', '100 mm at the wall, 75 mm at the tip; soffit 1:50 outward, w %.0f-%.0f mm from P04 centre.' % (w0, w1), slab_poly, w0, w1)
 for i, (w0, w1) in enumerate(BAYS):
-    box('concrete', 'Wall band %d (M25)' % (i + 1), '203.2 x 150 mm RCC band replacing the first masonry course, on the DPC, between column faces. Top 75 mm above chajja top.', 0, WALL, DPC, DPC + 150, w0, w1)
+    box('concrete', 'Wall band %d (M25)' % (i + 1), '203.2 x 150 mm RCC band replacing the first masonry course, on the DPC, between column faces. Top 50 mm above the chajja top at the wall.', 0, WALL, DPC, DPC + 150, w0, w1)
 
 for (mark, g, name, dia, pts, desc) in bars:
     objs.append(dict(t='bar', g=g, n=name, d=desc, pts=pts, r=dia / 2.0))
@@ -272,13 +274,13 @@ for i, (w0, w1) in enumerate(BAYS):
     box('wall', 'Masonry above band %d' % (i + 1), 'First-floor east wall, 203.2 mm.', 0, WALL, DPC + 150, 900, w0, w1)
     box('wp', 'Flashing chase 25 x 25 (bay %d)' % (i + 1), 'Cut in the wall about 150 mm above the chajja top; polymer termination + PU sealant.', -2, 25, 301, 326, w0, w1)
     box('wp', 'Cove 50 x 50 (bay %d)' % (i + 1), '', -50, 0, top(0), top(0) + 50, w0, w1)
-box('joint', 'Movement joint 12 mm', 'Full-depth filler board + 12 x 12 sealant, at the P08 centreline.', TIP, 0, soff(0), top(TIP) + 4, W_P08 - JOINT / 2, W_P08 + JOINT / 2)
+box('joint', 'Movement joint 12 mm', 'Full-depth filler board + 12 x 12 sealant, at the P08 centreline.', TIP, 0, soff(TIP), top(0) + 4, W_P08 - JOINT / 2, W_P08 + JOINT / 2)
 box('drip', 'Drip groove 10 x 10', 'Formed with beading 20 mm in from the free edge on the soffit.', TIP + 15, TIP + 25, soff(TIP) - 1, soff(TIP) + 10, 0, LEN)
-prism('wp', 'Waterproof coat 3 mm', 'Polymer-modified cementitious coat + 2 coats acrylic, turned up 75 mm on the band.', [[TIP, top(TIP)], [0, top(0)], [0, top(0) + 3], [TIP, top(TIP) + 3]], 0, LEN)
+prism('wp', 'Waterproof coat 3 mm', 'Polymer-modified cementitious coat + 2 coats acrylic, turned up 50 mm on the band.', [[TIP, top(TIP)], [0, top(0)], [0, top(0) + 3], [TIP, top(TIP) + 3]], 0, LEN)
 box('wp', 'Coat upturn', '', -3, 0, top(0), DPC + 150, 0, LEN)
 for u in (-475.0, -175.0):
     for w in CB_W:
-        box('cover', 'Cover block 29 mm', 'Cement-sand 1:2, 29 mm high (bottom cover to D1).', u - 15, u + 15, soff(u), soff(u) + 29, w - 15, w + 15)
+        box('cover', 'Cover block %.0f mm' % (top(u) - 46 - soff(u)), 'Cement-sand 1:2 block (or bar chair) under D1; sets M1 at 30 mm top cover.', u - 15, u + 15, soff(u), top(u) - 46, w - 15, w + 15)
 # formwork
 prism('form', 'Soffit plywood 12 mm', 'Sloped 1:50, supported on runners.', [[TIP, soff(TIP) - 12], [0, soff(0) - 12], [0, soff(0)], [TIP, soff(TIP)]], 0, LEN)
 prism('form', 'Tip board 18 mm', 'Defines the free edge, top at slab top level.', [[TIP - 18, soff(TIP) - 12], [TIP, soff(TIP) - 12], [TIP, top(TIP)], [TIP - 18, top(TIP)]], 0, LEN)
@@ -288,7 +290,7 @@ for u in (-100.0, -550.0):
     for w in [300.0 + 1200 * k for k in range(6)]:
         cyl('form', 'Adjustable steel prop', 'At about 1.2 m c/c, bearing on the east deck at +0.624 m; strip after 14 days.', [u, DECK, w], [u, soff(u) - 112, w], 24)
 # labels
-labels = [('651.6 projection (600 from finish line)', [TIP / 2, top(TIP / 2) + 120, 40]), ('75 mm thick, fall 1:50', [-200, soff(-200) - 100, 40]),
+labels = [('651.6 projection (600 from finish line)', [TIP / 2, top(TIP / 2) + 120, 40]), ('100 at wall -> 75 at tip', [-200, soff(-200) - 100, 40]),
           ('Band 203.2 x 150', [WALL + 90, DPC + 75, BAYS[0][0] + 380]), ('M1 8 mm @150 top', [-330, top(-330) + 70, 1500]),
           ('D1 8 mm @150 under M1', [-400, soff(-400) - 95, 2300]), ('DPC 76.2', [COL_U + 120, DPC / 2, BAYS[0][0] + 140]),
           ('Movement joint 12 mm', [TIP / 2, top(0) + 150, W_P08]), ('P04', [COL_U + 140, 500, 0]), ('P08', [COL_U + 140, 500, W_P08]), ('P10', [COL_U + 140, 500, LEN])]
@@ -326,14 +328,14 @@ for (mark, g, name, dia, pts, desc) in bars:
     for p in pts:
         u, v, w = p
         if mark in ('M1', 'MC', 'E1', 'D1'):
-            if u < 0 and not (v - dia / 2 >= soff(u) + 25 - 1e-6 and v + dia / 2 <= top(u) - COVER + 1e-6): cover_viol.append((mark, [round(x, 1) for x in p]))
+            if u < 0 and not (v - dia / 2 >= soff(u) + COVER - 1e-6 and v + dia / 2 <= top(u) - COVER + 1e-6): cover_viol.append((mark, [round(x, 1) for x in p]))
         if mark in ('BL', 'BS'):
             if not (v - dia / 2 >= DPC + COVER - 1e-6 and v + dia / 2 <= DPC + 150 - COVER + 1e-6 and u - dia / 2 >= COVER - 1e-6 and u + dia / 2 <= WALL - COVER + 1e-6): cover_viol.append((mark, [round(x, 1) for x in p]))
 
 validation = dict(
     barCount=len(bars), scheduleRows=len(rows), totalSteelKg=total_kg, clashes=clashes, coverViolations=cover_viol,
     holes=n_holes, concreteNetM3=round(vol_slab + vol_band, 3), designMomentKNmPerM=round(Mu, 2), providedCapacityKNmPerM=round(Mcap, 2),
-    deflectionSpanDepthRule='marginal fail at 75 mm (flagged)', unchangedGeometry=dict(length=LEN, projectionFromBlockFace=-TIP, thickness=THK, fall='1:50', underside='+3.9462 m'),
+    deflectionSpanDepthRule='OK (L/d %.1f <= 14)' % (-TIP / d_eff), geometry=dict(length=LEN, projectionFromBlockFace=-TIP, rootThickness=THK_ROOT, tipThickness=THK, soffitFall='1:50', underside='+3.9462 m'),
     status='PASS' if not clashes and not cover_viol else 'FAIL')
 assert not clashes, clashes[:5]
 assert not cover_viol, cover_viol[:5]
@@ -368,7 +370,7 @@ def svg_section():
     # dimensions
     o.append(ln((TIP, 230), (0, 230), '#111')); o.append(tx(sx(TIP / 2), sy(250), '651.6 projection (600 from finish line)', 'middle'))
     o.append(ln((0, 400 - 0), (0, 0), '#999', 1, '3 3'))
-    o.append(tx(sx(TIP) + 2, sy(-60), 'Tip: 75 thick, fall 1:50 (13 mm over projection)', 'start'))
+    o.append(tx(sx(TIP) + 2, sy(-60), 'Thickness 100 at wall -> 75 at tip; soffit 1:50, top about 1:18', 'start'))
     o.append(tx(sx(COL_U) + 14, sy(-30), 'Existing edge beam 230 (assumed), top +3.870 m', 'start'))
     o.append(tx(sx(COL_U) + 14, sy(DPC / 2) + 4, 'DPC 76.2 (existing)'))
     o.append(tx(sx(WALL) + 12, sy(DPC + 75) + 4, 'Band 203.2 x 150 (M25), replaces first brick course'))
@@ -378,7 +380,7 @@ def svg_section():
                ((46, 122.2), (330, 150), 'BL: 4 x 16 mm band bars'), ((-25, 128), (-100, 380), 'M1 kinks up to mid-band between the 16 mm bars')]
     for a, b, t in leaders:
         o.append(ln(a, (b[0], b[1]), '#555', 1)); o.append(tx(sx(b[0]), sy(b[1]) - 3, t, 'start'))
-    o.append(tx(sx(TIP) + 6, sy(top(TIP) + 60), 'Cove 50x50 at wall; waterproof coat turned up 75; drip groove 10x10 at tip (20 in)', 'start', '#2b6e99', 11))
+    o.append(tx(sx(TIP) + 6, sy(top(TIP) + 60), 'Cove 50x50 at wall; waterproof coat turned up 50; drip groove 10x10 at tip (20 in)', 'start', '#2b6e99', 11))
     o.append(tx(20, 30, 'SECTION A-A  through a wall bay (east to the left)   dimensions in mm', 'start', '#111', 14))
     o.append(tx(20, 680, 'Cover: top 30, bottom 29 (see design basis), band 30. Slab and band cast together. Epoxy-anchor all dowels (fix before steel). Engineer to verify.', 'start', '#444', 11))
     o.append('</svg>')

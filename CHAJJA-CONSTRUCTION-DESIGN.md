@@ -25,3 +25,7 @@ No Vastu change: the chajja location, direction and size are unchanged.
 Correction made while preparing them: the four E1 end/joint trimmers all sit in front of P04/P08/P10, so they now stop 150 mm into the pillar and are epoxy-anchored in 12 mm holes like MC (45 holes in total, previously 41).
 
 PDF: `output/chajja-construction-design/Chajja-Reinforcement-Drawings.pdf`, six vector A3 landscape pages, also written by `python3 -m scripts.chajja_print_sheets`.
+
+## Thickness correction (2 Dec 2026)
+
+Owner approved the recommended taper: 100 mm at the wall, 75 mm at the tip, soffit unchanged (top falls about 1:18). Span/depth check now passes (L/d 9.9), bottom cover is 30 mm at every distribution row (first row moved to 35 mm from the tip), steel unchanged, concrete about 0.60 m3. Main villa model updated to match.

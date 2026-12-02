@@ -11,7 +11,7 @@ assert math.isclose(v[0][1],3.870+.0762) # slab top + 3 in DPC
 assert math.isclose(v[0][2]-pz,3.805) and math.isclose(v[1][2]-pz,11.022)
 assert math.isclose(v[1][2]-v[0][2],7.217)
 assert math.isclose((px-.0532)-v[2][0],.600)
-assert all(math.isclose(v[i+4][1]-v[i][1],.075) for i in range(4))
+assert all(math.isclose(v[i+4][1]-v[i][1],.075) for i in (2,3)) and all(math.isclose(v[i+4][1]-v[i][1],r['rootThickness']) and .099<r['rootThickness']<=.100 for i in (0,1))
 assert math.isclose(v[0][1]-v[3][1],.012)
 assert m['rooms']==before['rooms'] and m['levels']==before['levels']
-print('PASS R52: one 7217 mm ground-east shade on slab top +3.870 m + 76.2 mm DPC, anchored at P04/P08/P10; 600 mm projection / 75 mm thick / 1:50 fall; three old shades removed, all remaining geometry preserved.')
+print('PASS R52: one 7217 mm ground-east shade on slab top +3.870 m + 76.2 mm DPC, anchored at P04/P08/P10; 600 mm projection / 100->75 mm taper / 1:50 soffit; three old shades removed, all remaining geometry preserved.')

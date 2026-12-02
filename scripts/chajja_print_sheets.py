@@ -88,7 +88,7 @@ def conc_section(sh, X, Y, s, with_column=False, col_top=800, beam=True):
         sh.line(X(0), Y(0), X(COL_U), Y(0), .5)
         sh.line(X(0), Y(DPC), X(COL_U), Y(DPC), .2, '#666', '1 .8')      # DPC level only (reference)
         sh.text(X(COL_U) + 2, Y(DPC / 2) + 1, 'DPC level (ref.)', 2.1, c='#666')
-    sh.text(X(TIP), Y(top(TIP)) - 2, 'CHAJJA SLAB 75 THK, FALL 1:50', 2.6, bold=True)
+    sh.text(X(TIP), Y(top(0)) - 4, 'CHAJJA SLAB 100 AT WALL -> 75 AT TIP', 2.6, bold=True)
 
 
 def draw_rows_dots(sh, X, Y, s):
@@ -149,7 +149,7 @@ sh1.leader(X2(1100), Y2(100), X2(1250), Y2(260), 'WALL BAND (M25) 203.2 x 150', 
 sh1.leader(X2(75), Y2(88), X2(300), Y2(300), 'MC 8 mm: 150 mm epoxy into P04', c=COL['MC'])
 sh1.leader(X2(450), Y2(60), X2(560), Y2(330), 'BD 10 mm dowels: 150 in pillar + 400 lap', c=COL['BD'])
 legend(sh1, 320, 112, list(COL))
-sh1.text(320, 160, 'D1 rows at u = -626.6 / -475 / -325 / -175 / -25', 2.2)
+sh1.text(320, 160, 'D1 rows at u = -616.6 / -475 / -325 / -175 / -25', 2.2)
 sh1.text(320, 164, '(measured from the wall block face)', 2.2)
 
 # ---------------------------------------------------------------- SHEET 2: sections A-A and B-B (1:5)
@@ -173,9 +173,9 @@ for (u, v) in D.BL_UV: sh2.circ(Xa(u), Ya(v), 8 * s, COL['BL'])
 draw_rows_dots(sh2, Xa, Ya, s)
 sh2.text(18, 30, 'SECTION A-A (at w = 1500, mid bay; viewed north)', 3.2, bold=True)
 sh2.dimh(Xa(TIP), Xa(0), Ya(top(0)) - 38, '651.6 from block face'); sh2.dimh(Xa(0), Xa(WALL), Ya(DPC + 150) - 38, '203.2')
-sh2.dimv(Ya(soff(0)), Ya(top(0)), Xa(0) - 6, '75'); sh2.dimv(Ya(DPC), Ya(DPC + 150), Xa(WALL) + 12, '150')
+sh2.dimv(Ya(soff(0)), Ya(top(0)), Xa(0) - 6, '100'); sh2.dimv(Ya(soff(TIP)), Ya(top(TIP)), Xa(TIP) - 4, '75'); sh2.dimv(Ya(DPC), Ya(DPC + 150), Xa(WALL) + 12, '150')
 sh2.leader(Xa(-560), Ya(top(-560) - 34), Xa(-440), Ya(top(-560)) - 22, 'M1  8 mm @150, cover 30 top', c=COL['M1'])
-sh2.leader(Xa(-475), Ya(top(-475) - 42), Xa(-470), Ya(soff(-475)) + 18, 'D1  8 mm @150 (5 rows), cover 29 below', c=COL['D1'])
+sh2.leader(Xa(-475), Ya(top(-475) - 42), Xa(-470), Ya(soff(-475)) + 18, 'D1  8 mm @150 (5 rows), cover 30 below', c=COL['D1'])
 sh2.leader(Xa(60), Ya(150), Xa(240), Ya(DPC + 150) - 24, 'M1 kinks up to mid band (v = 150)', c=COL['M1'])
 sh2.leader(Xa(157.2), Ya(180.2), Xa(WALL + 30), Ya(DPC + 150) - 8, 'BL  4 x 16 mm', c=COL['BL'])
 sh2.leader(Xa(169.2), Ya(120), Xa(WALL + 30), Ya(120) + 6, 'BS  8 mm stirrup @150', c=COL['BS'])
@@ -346,7 +346,7 @@ pts = m1[4]
 ox, oy = 20, 54
 sh6.poly([(ox + (p[0] - TIP) * s, oy - (p[1] - 100) * s * 2) for p in pts], 'none', COL['M1'], 1.0, close=False)
 sh6.text(ox, oy - 12, 'M1 / E1 / MC   8 mm Fe500D   (M1 810; E1 and MC 787)', 2.6, bold=True)
-sh6.text(ox, oy + 8, 'tip 25 in; slopes 1:50 to the wall face, kinks up 33 mm over 45 mm to v = 150, runs 128 more into the band (E1 and MC: 105 more, into the pillar).', 2.3)
+sh6.text(ox, oy + 8, 'tip 25 in; follows the top surface (about 1:18) to the wall face, kinks up 8 mm over 45 mm to v = 150, runs 128 more into the band (E1 and MC: 105 more, into the pillar).', 2.3)
 sh6.text(ox, oy + 12, '(vertical scale x2 for the kink)', 2.1, c='#666')
 # stirrup
 sh6.text(230, 42, 'BS stirrup 8 mm  (cut 594)', 2.6, bold=True)
@@ -374,13 +374,13 @@ sh6.text(36, y + .6, 'TOTAL', 2.5, bold=True); sh6.text(184, y + .6, '%s kg' % D
 # notes
 notes = ['GENERAL NOTES',
          '1. Concrete M25, 10 mm max aggregate, slump 100 +/- 20. Steel Fe500D TMT (IS 1786). Only 8, 10 and 16 mm bars.',
-         '2. Cover: top 30, soffit 29 to the D1 bars, band 30 to stirrups. Use 29 mm cement-sand cover blocks about 600 c/c.',
+         '2. Cover: top 30 (governs), soffit 30 min to D1, band 30. Blocks/chairs under D1: about 36 mm outer row, 47 mm inner row.',
          '3. Slab and wall band cast together in one pour. Movement joint 12 mm at P08 centre line: filler board + sealant.',
          '4. All dowels (MC, E1, BD, V1) epoxy-anchored 150 mm into existing concrete after scanning for existing bars; pull-test 3.',
          '5. Lap of BL 16 with BD 10 = 400 (40 x 10). Stirrups 135 deg hooks. Tie every crossing.',
          '6. Props for at least 14 days and until cube strength is 70 %. Wet-cure 14 days.',
          '7. Existing beam 230 x 450, slab 150 and pillars 230 x 450 are ASSUMED: confirm from structural drawings.',
-         '8. Chajja geometry unchanged: 7217 long, 651.6 from block face, 75 thick, fall 1:50, underside +3.9462 m.']
+         '8. Chajja: 7217 long, 651.6 from block face, 100 thick at wall -> 75 at tip, soffit 1:50 (underside +3.9462 m at wall).']
 for i, t in enumerate(notes): sh6.text(18, 218 + i * 5.2, t, 2.6, bold=(i == 0))
 
 sheets = [sh1, sh2, sh3, sh4, sh5, sh6]
