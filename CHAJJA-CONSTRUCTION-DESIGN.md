@@ -13,3 +13,7 @@ Viewer: only the new chajja concrete hides with its own toggle (existing columns
 Open points, all shown in the viewer: structural engineer sign-off and scanning before drilling; the 75 mm thickness is marginal on the span/depth rule (direct deflection is small), a 100-125 mm tapered root would need owner approval; the chajja ends at the centre of P04 and P10; the main villa model still shows the older indicative anchor plates; wind uplift not calculated; existing beam/column sizes are assumed.
 
 No Vastu change: the chajja location, direction and size are unchanged.
+
+## Printable 2D sheets (steel, pillars and slab only)
+
+`output/chajja-construction-design/Chajja-Print-Sheets.html`: six A3 landscape sheets (generate with `python3 -m scripts.chajja_print_sheets`): 1 plan 1:20 + enlarged plan at P04 1:10; 2 sections A-A (wall bay) and B-B (pillar zone) 1:5; 3 longitudinal section C-C, both bays, 1:12; 4 east elevation 1:20 + end view from north 1:10; 5 anchorage detail at P08 and movement-joint plan 1:8; 6 bar shapes, bar bending schedule and notes. Print landscape A3, no margins, 100 %.
