@@ -10,7 +10,7 @@ with contextlib.redirect_stdout(io.StringIO()):
 
 OUT = D.OUT
 COL = dict(M1='#c00000', MC='#e07000', D1='#0050c8', E1='#6a1b9a', BL='#0a7d6c', BS='#9a7400', BD='#0088cc', V1='#3a7d1e')
-NAMES = dict(M1='M1  8 mm top main @150', MC='MC  8 mm column-anchored main', D1='D1  8 mm distribution @150', E1='E1  8 mm end/joint trimmer',
+NAMES = dict(M1='M1  8 mm top main @150', MC='MC  8 mm column-anchored main', D1='D1  8 mm distribution @150', E1='E1  8 mm end/joint trimmer (150 into pillar)',
              BL='BL  16 mm band bar (4 per bay)', BS='BS  8 mm stirrup @150', BD='BD  10 mm column dowel (epoxy)', V1='V1  10 mm beam dowel @300 (epoxy)')
 bars = D.bars
 BAYS, COLS, LEN, JA, JB = D.BAYS, D.COLS, D.LEN, D.JA, D.JB
@@ -103,7 +103,7 @@ X = lambda w: 25 + (w + 225) * s
 Y = lambda u: 42 + (u - TIP) * s
 for c, n in zip(COLS, CNAME):
     sh1.poly([(X(c - COL_W / 2), Y(0)), (X(c + COL_W / 2), Y(0)), (X(c + COL_W / 2), Y(COL_U)), (X(c - COL_W / 2), Y(COL_U))], 'url(#h)', '#000', .35)
-    sh1.text(X(c), Y(COL_U) + 4, n + (' (centre line)' if n != 'P08' else ''), 2.6, 'middle', bold=True)
+    sh1.text(X(c), Y(COL_U) + 4.5, n + (' (centre line)' if n != 'P08' else ''), 2.6, 'middle', bold=True)
 sh1.poly([(X(-225), Y(0)), (X(LEN + 225), Y(0)), (X(LEN + 225), Y(COL_U)), (X(-225), Y(COL_U))], 'none', '#000', .25, dash='1.2 .8')
 for (w0, w1) in (JA, JB):
     sh1.poly([(X(w0), Y(TIP)), (X(w1), Y(TIP)), (X(w1), Y(0)), (X(w0), Y(0))], '#f6f6f6', '#000', .45)
@@ -122,11 +122,7 @@ sh1.text(X(D.W_P08), Y(TIP) - 1.5, '12 mm MOVEMENT JOINT', 2.4, 'middle', '#a33'
 sh1.dimv(Y(TIP), Y(0), X(-225) - 3, '651.6')
 sh1.leader(X(1425), Y(-300), X(1700), Y(-420) + 0, 'M1 8 mm @150 (top main)', c=COL['M1'])
 sh1.leader(X(2050), Y(-475), X(2300), Y(-560), 'D1 8 mm @150 (5 rows, under M1)', c=COL['D1'])
-sh1.leader(X(2500), Y(46), X(2750), Y(120), 'BL 16 mm x 4 per bay (band)', c=COL['BL'])
-sh1.leader(X(1500), Y(100), X(1780), Y(210), 'V1 10 mm dowels @300 (dots)', c=COL['V1'], anchor='start')
-sh1.leader(X(D.BS_W[0][8]), Y(34), X(D.BS_W[0][8] + 500), Y(240), 'BS 8 mm stirrups @150', c=COL['BS'])
 sh1.leader(X(75), Y(-200), X(430), Y(-300), 'MC 8 mm (into pillar)', c=COL['MC'])
-sh1.leader(X(2800) , Y(60), X(3300), Y(260), 'BD 10 mm col. dowels', c=COL['BD'])
 # enlarged plan at P04 end, 1:5
 s = .1
 X2 = lambda w: 28 + (w + 260) * s
@@ -237,7 +233,7 @@ def long_strip(sh, ox, oy, w0, w1, bay, title):
 Xw, Yv = long_strip(sh3, 20, 105, -225, 4042, 0, 'BAY 1 - P04 TO P08')
 Xw2, Yv2 = long_strip(sh3, 20, 215, 3592, 7442, 1, 'BAY 2 - P08 TO P10')
 sh3.text(20, 238, 'BS 8 mm stirrups @150 (vertical ticks).  V1 10 mm dowels @300 (long ticks into the beam).  M1 bars seen end-on as dots at v = 150.', 2.4)
-sh3.text(20, 243, 'Dowels BD: 150 mm epoxy-anchored into the pillar face, 400 mm lap with BL.  Beam shown as outline below slab level (existing, assumed).', 2.4)
+sh3.text(20, 243, 'BD and the pillar-face bars MC/E1: 150 mm epoxy-anchored into the pillar face, 400 mm lap with BL.  Beam shown as outline below slab level (existing, assumed).', 2.4)
 legend(sh3, 300, 224, ['BL', 'BD', 'BS', 'V1', 'M1'])
 
 # ---------------------------------------------------------------- SHEET 4: elevation + end view
@@ -276,7 +272,7 @@ for (mark, g, name, dia, pts, desc) in bars:
     if mark in ('E1',) and abs(pts[0][2] - (LEN - 25)) < 1: sh4.poly([(Xn(p[0]), Yn(p[1])) for p in pts], 'none', COL['E1'], bw(8, s), close=False)
     if mark == 'MC' and abs(pts[0][2] - 7125) < 1: sh4.poly([(Xn(p[0]), Yn(p[1])) for p in pts], 'none', COL['MC'], bw(8, s), close=False, dash='1.4 .8')
 for u in D.D1_U: sh4.circ(Xn(u), Yn(top(u) - 42), bw(8, s) / 2, COL['D1'])
-sh4.leader(Xn(-300), Yn(top(-300) - 34), Xn(-560), Yn(top(-560)) - 22, 'E1 8 mm end trimmer (25 from end)', c=COL['E1'])
+sh4.leader(Xn(-300), Yn(top(-300) - 34), Xn(-560), Yn(top(-560)) - 22, 'E1 8 mm end trimmer, 150 epoxy into P10', c=COL['E1'])
 sh4.leader(Xn(100), Yn(150), Xn(260), Yn(330), 'MC 8 mm, 150 into pillar (dashed: behind)', c=COL['MC'])
 sh4.leader(Xn(-475), Yn(top(-475) - 42), Xn(-470), Yn(soff(-475)) + 16, 'D1 8 mm rows seen end-on', c=COL['D1'])
 sh4.dimh(Xn(TIP), Xn(0), Yn(top(0)) - 34, '651.6')
@@ -349,8 +345,8 @@ m1 = next(b for b in bars if b[0] == 'M1')
 pts = m1[4]
 ox, oy = 20, 54
 sh6.poly([(ox + (p[0] - TIP) * s, oy - (p[1] - 100) * s * 2) for p in pts], 'none', COL['M1'], 1.0, close=False)
-sh6.text(ox, oy - 12, 'M1 / E1 / MC   8 mm Fe500D   (M1 810, E1 810, MC 787)', 2.6, bold=True)
-sh6.text(ox, oy + 8, 'tip 25 in; slopes 1:50 to the wall face, kinks up 33 mm over 45 mm to v = 150, runs 128 more into the band (MC: 105 more into pillar).', 2.3)
+sh6.text(ox, oy - 12, 'M1 / E1 / MC   8 mm Fe500D   (M1 810; E1 and MC 787)', 2.6, bold=True)
+sh6.text(ox, oy + 8, 'tip 25 in; slopes 1:50 to the wall face, kinks up 33 mm over 45 mm to v = 150, runs 128 more into the band (E1 and MC: 105 more, into the pillar).', 2.3)
 sh6.text(ox, oy + 12, '(vertical scale x2 for the kink)', 2.1, c='#666')
 # stirrup
 sh6.text(230, 42, 'BS stirrup 8 mm  (cut 594)', 2.6, bold=True)
@@ -380,7 +376,7 @@ notes = ['GENERAL NOTES',
          '1. Concrete M25, 10 mm max aggregate, slump 100 +/- 20. Steel Fe500D TMT (IS 1786). Only 8, 10 and 16 mm bars.',
          '2. Cover: top 30, soffit 29 to the D1 bars, band 30 to stirrups. Use 29 mm cement-sand cover blocks about 600 c/c.',
          '3. Slab and wall band cast together in one pour. Movement joint 12 mm at P08 centre line: filler board + sealant.',
-         '4. All dowels (MC, BD, V1) epoxy-anchored 150 mm into existing concrete after scanning for existing bars; pull-test 3.',
+         '4. All dowels (MC, E1, BD, V1) epoxy-anchored 150 mm into existing concrete after scanning for existing bars; pull-test 3.',
          '5. Lap of BL 16 with BD 10 = 400 (40 x 10). Stirrups 135 deg hooks. Tie every crossing.',
          '6. Props for at least 14 days and until cube strength is 70 %. Wet-cure 14 days.',
          '7. Existing beam 230 x 450, slab 150 and pillars 230 x 450 are ASSUMED: confirm from structural drawings.',
@@ -397,3 +393,18 @@ for sh in sheets: html.append('<div class="sheet">%s</div>' % sh.svg())
 html.append('</body></html>')
 (OUT / 'Chajja-Print-Sheets.html').write_text(''.join(html))
 print('sheets', len(sheets))
+
+# ---- per-sheet images for the engineer (SVG + PNG via rsvg-convert when available) ----
+import re, shutil, subprocess
+IMG = OUT / 'images'
+IMG.mkdir(exist_ok=True)
+SLUGS = ['plan', 'sections-A-A-and-B-B', 'long-section-C-C', 'east-elevation-and-end-view', 'anchorage-and-joint-details', 'bar-shapes-and-schedule']
+made = []
+for sh, slug in zip(sheets, SLUGS):
+    svg_path = IMG / ('chajja-sheet-%d-%s.svg' % (sh.no, slug))
+    svg_path.write_text(sh.svg())
+    if shutil.which('rsvg-convert'):
+        png = svg_path.with_suffix('.png')
+        subprocess.run(['rsvg-convert', '--dpi-x', '200', '--dpi-y', '200', '-b', 'white', '-o', str(png), str(svg_path)], check=True)
+        made.append(png.name)
+print('images', len(made))

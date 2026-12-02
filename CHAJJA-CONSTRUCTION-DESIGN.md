@@ -17,3 +17,9 @@ No Vastu change: the chajja location, direction and size are unchanged.
 ## Printable 2D sheets (steel, pillars and slab only)
 
 `output/chajja-construction-design/Chajja-Print-Sheets.html`: six A3 landscape sheets (generate with `python3 -m scripts.chajja_print_sheets`): 1 plan 1:20 + enlarged plan at P04 1:10; 2 sections A-A (wall bay) and B-B (pillar zone) 1:5; 3 longitudinal section C-C, both bays, 1:12; 4 east elevation 1:20 + end view from north 1:10; 5 anchorage detail at P08 and movement-joint plan 1:8; 6 bar shapes, bar bending schedule and notes. Print landscape A3, no margins, 100 %.
+
+## Images for the engineer
+
+`output/chajja-construction-design/images/`: each of the six sheets as PNG (A3 at 200 dpi, 3308 x 2339 px) and SVG (vector), written by the same `python3 -m scripts.chajja_print_sheets` run (PNG needs `rsvg-convert`).
+
+Correction made while preparing them: the four E1 end/joint trimmers all sit in front of P04/P08/P10, so they now stop 150 mm into the pillar and are epoxy-anchored in 12 mm holes like MC (45 holes in total, previously 41).

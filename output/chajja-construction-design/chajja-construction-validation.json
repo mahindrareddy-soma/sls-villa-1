@@ -1,10 +1,10 @@
 {
  "barCount": 147,
  "scheduleRows": 10,
- "totalSteelKg": 89.1,
+ "totalSteelKg": 89.0,
  "clashes": [],
  "coverViolations": [],
- "holes": 41,
+ "holes": 45,
  "concreteNetM3": 0.545,
  "designMomentKNmPerM": 1.37,
  "providedCapacityKNmPerM": 5.0,

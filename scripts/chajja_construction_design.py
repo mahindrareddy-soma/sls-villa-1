@@ -73,8 +73,9 @@ for slab, (w0, w1) in (('A', JA), ('B', JB)):
     for u in D1_U:
         bars.append(('D1', 'd1', 'D1 distribution bar 8 mm @150', 8, [[u, top(u) - 42, w0 + 25], [u, top(u) - 42, w1 - 25]], 'Fe500D 8 mm, under main bars, slab %s; lap not needed (single length).' % slab))
 for w in E1_W:
-    pts = [[U_END, top(U_END) - 34, w], [0, DPC + THK - 34, w], [45, KINK_V, w], [U_IN, KINK_V, w]]
-    bars.append(('E1', 'e1', 'E1 end/joint trimmer 8 mm', 8, pts, 'Fe500D 8 mm trimmer 25 mm from each slab end/movement joint.'))
+    assert in_col_zone(w)   # every slab end / joint edge sits in front of a pillar
+    pts = [[U_END, top(U_END) - 34, w], [0, DPC + THK - 34, w], [45, KINK_V, w], [EMB, KINK_V, w]]
+    bars.append(('E1', 'e1', 'E1 end/joint trimmer 8 mm', 8, pts, 'Fe500D 8 mm trimmer 25 mm from each slab end/movement joint; these ends sit in front of P04/P08/P10, so 150 mm epoxy-anchored into the pillar (hole 12 mm).'))
 for b, (w0, w1) in enumerate(BAYS):
     for (u, v) in BL_UV:
         bars.append(('BL', 'bl', 'BL band longitudinal 16 mm', 16, [[u, v, w0 + 25], [u, v, w1 - 25]], 'Fe500D 16 mm, 4 per bay, lapped 400 mm with the 10 mm column dowels BD (lap of the smaller bar).'))
@@ -164,14 +165,14 @@ basis = [
 slab_len = (JA[1] - JA[0]) + (JB[1] - JB[0])
 vol_slab = -TIP * THK * slab_len / 1e9
 vol_band = sum((b1 - b0) * 150 * WALL / 1e9 for b0, b1 in BAYS)
-holes = [(('MC', 8, EMB), len(MC_W)), (('BD', 10, EMB), 16), (('V1', 10, EMB), sum(len(x) for x in V1_W))]
+holes = [(('MC', 8, EMB), len(MC_W)), (('E1', 8, EMB), len(E1_W)), (('BD', 10, EMB), 16), (('V1', 10, EMB), sum(len(x) for x in V1_W))]
 epoxy_cm3 = sum(n * math.pi / 4 * ((dia + 4) ** 2 - dia ** 2) * d / 1000 for (m, dia, d), n in holes)
 n_holes = sum(n for _, n in holes)
 CB_W = [300.0 + 600 * k for k in range(7) if 300.0 + 600 * k < JA[1] - 100] + [JB[0] + 300 + 600 * k for k in range(6) if JB[0] + 300 + 600 * k < JB[1] - 100]
 takeoff = [
     ('Concrete M25 (net)', '%.2f m3 slab + %.2f m3 band = %.2f m3' % (vol_slab, vol_band, vol_slab + vol_band), 'Order about %.2f m3 with 10%% wastage; pour slab and band in one go.' % ((vol_slab + vol_band) * 1.1)),
     ('Reinforcement Fe500D', '%.1f kg net' % total_kg, 'Order about %.0f kg (5%% wastage). Only 8, 10 and 16 mm bars used.' % (total_kg * 1.05)),
-    ('Post-installed anchors', '%d holes (14 mm x 150 deep: %d; 12 mm x 150 deep: %d)' % (n_holes, 16 + sum(len(x) for x in V1_W), len(MC_W)), 'Epoxy about %.0f cm3 net; buy 3 x 300 ml cartridges (waste/priming). Proof-test 3 anchors.' % epoxy_cm3),
+    ('Post-installed anchors', '%d holes (14 mm x 150 deep: %d; 12 mm x 150 deep: %d)' % (n_holes, 16 + sum(len(x) for x in V1_W), len(MC_W) + len(E1_W)), 'Epoxy about %.0f cm3 net; buy 3 x 300 ml cartridges (waste/priming). Proof-test 3 anchors.' % epoxy_cm3),
     ('Cover blocks 29 mm', '%d no. (two rows, about 600 c/c)' % (2 * len(CB_W)), 'Cement-sand 1:2 blocks, cast on site, cured.'),
     ('Movement joint', '12 mm at P08 centreline, full depth of slab', 'Closed-cell filler board, then polysulphide/PU sealant 12 x 12 mm.'),
     ('Formwork', 'Soffit ply 12 mm on 50 x 100 runners, tip board, 12 props at about 1.2 m', 'Props to the east deck at +0.624 m; soffit sloped 1:50 outward.'),
@@ -180,7 +181,7 @@ takeoff = [
 steps = [
     ('0. Before anything', 'Get the structural drawings of the first-floor edge beam and P04/P08/P10. Scan the concrete (cover meter / ferroscan) where holes are marked. Confirm slab top level +3.870 m, DPC thickness 76.2 mm and column faces. Do not cut any existing bar - move a hole by up to 25 mm instead.'),
     ('1. Set out', 'Mark the band (203.2 mm wide, 150 mm high) on the DPC between the columns, hole positions on the beam top and column faces, the P08 joint line and the free edge (651.6 mm from block face). Check against the drawing.'),
-    ('2. Drill and fix dowels', 'Drill the holes with a rotary-hammer: 14 mm for 10 mm bars (BD), 12 mm for the 8 mm MC bars, 150 mm deep (V1 is 10 mm: 14 mm hole). Clean: blow, brush, blow (twice). Inject epoxy from the bottom, twist the bar in, leave to cure per product data. Seal around V1 dowels where they pass through the DPC.'),
+    ('2. Drill and fix dowels', 'Drill the holes with a rotary-hammer: 14 mm for 10 mm bars (BD), 12 mm for the 8 mm MC and E1 bars, 150 mm deep (V1 is 10 mm: 14 mm hole). Clean: blow, brush, blow (twice). Inject epoxy from the bottom, twist the bar in, leave to cure per product data. Seal around V1 dowels where they pass through the DPC.'),
     ('3. Roughen', 'Roughen the concrete faces that touch new concrete (column faces at the band, top of beam under the band) to about 5 mm amplitude. Wet, no standing water.'),
     ('4. Formwork', 'Build soffit shuttering sloping 1:50 outward, tip board, 12 mm joint board at the P08 centreline. Prop from the east deck at about 1.2 m. Hang the 10 x 10 mm drip-groove beading 20 mm in from the tip.'),
     ('5. Band steel', 'Tie 4 BL bars lapped 400 mm with the column dowels BD, stirrups BS at 150 (offset from M1 bars), V1 dowels beside every second stirrup. Cover 30 mm to the stirrups.'),
@@ -210,7 +211,7 @@ groups = [
     dict(id='m1', label='M1 main top bars 8 mm @150', color='#d62828', on=True, desc='%d bars.' % len(M1_W)),
     dict(id='mc', label='MC column-anchored bars 8 mm', color='#ff8c00', on=True, desc='Into P04/P08/P10 faces.'),
     dict(id='d1', label='D1 distribution 8 mm @150', color='#1d6fd8', on=True, desc='5 rows per slab.'),
-    dict(id='e1', label='E1 end/joint trimmers 8 mm', color='#7b2cbf', on=True, desc='4 bars.'),
+    dict(id='e1', label='E1 end/joint trimmers 8 mm', color='#7b2cbf', on=True, desc='4 bars, epoxy-anchored into the pillars.'),
     dict(id='bl', label='BL band bars 16 mm (4 per bay)', color='#168f7c', on=True, desc='Longitudinal band steel.'),
     dict(id='bs', label='BS stirrups 8 mm @150', color='#e3b505', on=True, desc='Closed stirrups 143 x 90.'),
     dict(id='bd', label='BD column dowels 10 mm', color='#00a8e8', on=True, desc='16 epoxy dowels into columns.'),
@@ -251,7 +252,7 @@ for (mark, g, name, dia, pts, desc) in bars:
     objs.append(dict(t='bar', g=g, n=name, d=desc, pts=pts, r=dia / 2.0))
 # holes
 for (mark, g, name, dia, pts, desc) in bars:
-    if mark == 'MC':
+    if mark in ('MC', 'E1'):
         w = pts[0][2]; v = pts[3][1]
         cyl('holes', 'Drilled hole 12 mm x 150 (column)', 'Rotary-hammer, clean blow-brush-blow, epoxy injected.', [0, v, w], [EMB, v, w], 6)
     if mark == 'BD':
