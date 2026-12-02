@@ -2,35 +2,30 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>R52 Chajja Construction Design</title>
 <style>
-:root{--bg:#f3f1ea;--pane:#fbfaf6;--ink:#222;--mut:#666;--line:#d8d4c8;--acc:#b3541e}
-@media (prefers-color-scheme:dark){:root{--bg:#1d1e20;--pane:#26272a;--ink:#e8e6df;--mut:#9a9890;--line:#3a3b3f;--acc:#f0985e}}
-*{box-sizing:border-box}body{margin:0;font:13px/1.45 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);display:flex;flex-direction:column;height:100vh}
-header{display:flex;gap:12px;align-items:center;padding:8px 14px;background:var(--pane);border-bottom:1px solid var(--line);flex-wrap:wrap}
-header h1{font-size:15px;margin:0}header .warn{color:var(--acc);font-size:12px}
-main{flex:1;display:grid;grid-template-columns:250px 1fr 400px;grid-template-rows:minmax(0,1fr);min-height:0}main.wide{grid-template-columns:0 1fr 0}main.wide aside,main.wide section.right{padding:0;overflow:hidden;border:0}
-aside,section.right{background:var(--pane);overflow:auto;padding:10px}aside{border-right:1px solid var(--line)}section.right{border-left:1px solid var(--line)}
-#view{position:relative;min-width:0;min-height:0;overflow:hidden}canvas{position:absolute;inset:0;width:100%;height:100%}
-.bar{position:absolute;top:8px;left:8px;display:flex;gap:6px;flex-wrap:wrap}
-button,select{font:inherit;padding:4px 9px;border:1px solid var(--line);background:var(--pane);color:var(--ink);border-radius:5px;cursor:pointer}
-button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
-.g{display:flex;align-items:center;gap:7px;padding:3px 0}.g i{width:14px;height:14px;border-radius:3px;border:1px solid #0003;flex:none}.g label{cursor:pointer;flex:1}
-h3{margin:12px 0 5px;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}
-.tabs{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:8px}
-table{border-collapse:collapse;width:100%;font-size:12px}th,td{border:1px solid var(--line);padding:3px 5px;text-align:left;vertical-align:top}th{background:#0001}
-td.n,th.n{text-align:right}.step b{display:block}.step{margin:0 0 9px}
-.tab{display:none}.tab.on{display:block}svg{max-width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:4px}
-#info{position:absolute;left:8px;bottom:8px;max-width:420px;background:var(--pane);border:1px solid var(--line);padding:6px 9px;border-radius:6px;font-size:12px;display:none}
-.cut{display:flex;align-items:center;gap:8px;margin-top:6px}.cut input[type=range]{flex:1}
-@media (max-width:1000px){main{grid-template-columns:1fr;grid-auto-rows:auto}#view{height:60vh}}
-@media print{aside,#view,header .warn{display:none}main{display:block}section.right{border:0}.tab{display:block!important}}
+:root{color-scheme:light;--bg:#eeeee8;--pane:#fffefa;--ink:#243c38;--mut:#737e76;--line:#dfe3d9;--acc:#356d5c;--gold:#a77236;--shadow:0 12px 36px #263c3010}
+*{box-sizing:border-box}body{margin:0;font:13px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);height:100dvh;display:flex;flex-direction:column}button,a,input{touch-action:manipulation}button,a{ -webkit-tap-highlight-color:transparent}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #a77236;outline-offset:3px}
+header{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:21px 28px 18px;background:var(--pane);border-bottom:1px solid var(--line)}.eyebrow{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}header h1{font:normal 30px/1.15 Georgia,serif;letter-spacing:-.025em;margin:5px 0 6px}.subtitle{margin:0;color:var(--mut);font-size:12px}.header-actions{display:flex;align-items:center;gap:12px}.badge{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:7px 10px;background:#edf2e9;border:1px solid #dce5d6;border-radius:6px;white-space:nowrap}.sheet-link{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-size:12px;color:var(--ink);padding:9px 13px;border:1px solid var(--line);border-radius:7px;background:#fff}.sheet-link:hover{border-color:var(--acc)}
+.notice{display:flex;gap:12px;align-items:baseline;background:#f7f0e3;color:#77552f;padding:9px 28px;font-size:11px;border-bottom:1px solid #e8deca}.notice b{white-space:nowrap;font-size:10px;letter-spacing:.08em;text-transform:uppercase}
+main{flex:1;min-height:0;display:grid;grid-template-columns:244px minmax(0,1fr) minmax(360px,29vw);gap:14px;padding:16px}aside,section.right{background:var(--pane);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);overflow:auto;scrollbar-width:thin;scrollbar-color:#c8d1c5 transparent}aside{padding:19px 16px}section.right{padding:18px;min-width:0}.panel-title{font:normal 21px/1.2 Georgia,serif;margin:0 0 4px}.panel-subtitle{color:var(--mut);font-size:11px;margin:0 0 18px}h3{margin:22px 0 9px;font-size:10px;text-transform:uppercase;letter-spacing:.13em;color:var(--mut)}aside h3:first-of-type{margin-top:17px}
+#view{position:relative;min-width:0;min-height:0;overflow:hidden;border:1px solid #d8dfd3;border-radius:12px;background:#e8ede5;box-shadow:var(--shadow)}canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}.view-heading{position:absolute;top:21px;left:21px;pointer-events:none}.view-heading .eyebrow{color:#658072}.view-heading h2{font:normal 24px Georgia,serif;margin:3px 0}.view-meta{position:absolute;left:18px;right:18px;bottom:46px;display:flex;gap:6px;flex-wrap:wrap;pointer-events:none}.view-meta span{border:1px solid #fff9;border-radius:6px;background:#fff9;padding:5px 9px;font-size:10px;color:#52695e;backdrop-filter:blur(10px)}.view-meta strong{color:#2e5143;font-size:12px;margin-right:4px}.view-help{position:absolute;bottom:16px;left:20px;right:20px;font-size:10px;color:#65786b;pointer-events:none}.view-help span{float:right}.bar{position:absolute;top:91px;left:16px;right:16px;display:flex;gap:5px;flex-wrap:wrap}
+button{font:inherit;font-size:11px;padding:7px 10px;border:1px solid var(--line);background:var(--pane);color:var(--ink);border-radius:6px;cursor:pointer;transition:background .15s,border-color .15s}button:hover{background:#edf2e9;border-color:#a8b9a9}button.on,button[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}.bar button{background:#fffdf5e8;box-shadow:0 2px 4px #20372806}.bar button.on{background:var(--acc)}.bar button:first-child{font-size:0;width:32px;padding:7px}.bar button:first-child:before{content:'↔';font-size:16px;line-height:1}.g{display:flex;align-items:center;gap:8px;padding:5px 0;font-size:11px;border-bottom:1px solid #e7ebe34d}.g i{width:8px;height:8px;border-radius:50%;flex:none}.g label{display:flex;align-items:center;gap:7px;cursor:pointer;flex:1}.g input{flex:none;margin:0;accent-color:var(--acc);width:13px;height:13px}.g:has(input:disabled){opacity:.42}.g:has(#steelOnly){padding:11px;background:#eff3e9;border:1px solid #dfe6d9;border-radius:7px}.g:has(#steelOnly) label{display:block}.tabs{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:14px}#tabs{padding-bottom:13px;border-bottom:1px solid var(--line)}#tabs button{border:0;background:transparent;padding:7px 9px;color:var(--mut)}#tabs button.on{background:#e9f0e6;color:var(--acc);font-weight:600}.tab{display:none}.tab.on{display:block}.tab h3:first-child{margin-top:4px}.table-scroll{overflow:auto;border:1px solid var(--line);border-radius:7px;margin:8px 0 16px}table{border-collapse:collapse;width:100%;font-size:11px;line-height:1.55}th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}th{background:#edf1e8;color:#50634f;font-size:10px;font-weight:600;position:sticky;top:0}tr:last-child td{border-bottom:0}tr:nth-child(odd) td{background:#f8f9f4}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.step{padding:13px 0;border-bottom:1px solid var(--line);font-size:12px;color:#637168}.step b{display:block;margin-bottom:5px;color:var(--ink);font-size:12px}svg{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:7px}.drawing{margin:0 0 20px}.drawing figcaption{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:9px}.drawing h3{margin:0!important;line-height:1.7}.drawing button{white-space:nowrap;padding:4px 7px;font-size:10px}.drawing-note{font-size:10px;color:var(--mut);margin:8px 0 0}
+#info{position:absolute;left:16px;right:16px;bottom:88px;max-width:440px;background:#fffef5f5;border:1px solid #c6d3bf;padding:13px 16px;border-radius:8px;font-size:12px;box-shadow:var(--shadow);display:none}#info b{color:var(--acc)}.cut{display:flex;align-items:center;gap:8px;margin-top:8px}.cut input[type=range]{flex:1;min-width:0;accent-color:var(--acc)}#cutVal{font-size:10px;font-variant-numeric:tabular-nums;min-width:48px}.layer-help{font-size:10px;color:var(--mut);margin-top:18px}
+main.wide{grid-template-columns:minmax(0,1fr)}main.wide aside,main.wide section.right{display:none}dialog{border:1px solid var(--line);border-radius:14px;padding:20px;background:var(--pane);width:min(1200px,94vw);max-height:92dvh;color:var(--ink);box-shadow:0 24px 80px #14251d40}dialog::backdrop{background:#1c302bc9;backdrop-filter:blur(5px)}.dialog-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;gap:16px}.dialog-head h2{font:normal 22px Georgia,serif;margin:0}#drawingContent{overflow:auto}#drawingContent svg{min-width:700px}.dialog-note{font-size:11px;color:var(--mut);margin:10px 0 0}
+@media(min-width:1600px){main{grid-template-columns:260px minmax(0,1fr) minmax(420px,30vw)}}
+@media(max-width:1150px){main{grid-template-columns:215px minmax(0,1fr);grid-template-rows:minmax(460px,65vh) auto;overflow:auto}section.right{grid-column:1/-1;overflow:visible}.tab.on{max-width:100%}#tab-sect.on{display:grid;grid-template-columns:1fr 1fr;gap:20px}.drawing{min-width:0}body{height:100dvh}main.wide{grid-template-rows:minmax(0,1fr)}}
+@media(max-width:650px){header{padding:18px;gap:12px;align-items:flex-start;flex-wrap:wrap}header h1{font-size:28px}.header-actions{gap:8px}.sheet-link{padding:6px 10px}.badge{padding:6px 8px}.notice{padding:10px 18px;display:block;font-size:10px}.notice b{display:block;margin-bottom:3px}main{display:flex;flex-direction:column;gap:12px;padding:10px;overflow:auto}#view{order:0;flex:none;height:60dvh;min-height:420px}aside{order:1;flex:none;padding:16px}section.right{order:2;flex:none;padding:16px}#groups{display:grid;grid-template-columns:1fr 1fr;column-gap:14px}.g{font-size:11px}.view-heading{left:16px;top:18px}.view-heading h2{font-size:22px}.bar{top:84px;left:12px;right:12px}.bar button{font-size:10px;padding:7px 8px}.view-help span{display:none}.view-meta{bottom:48px;left:12px;right:12px;gap:4px}.view-meta span{font-size:9px;padding:4px 6px}.view-meta strong{font-size:10px}#tab-sect.on{display:block}.panel-subtitle{margin-bottom:12px}main.wide #view{height:calc(100dvh - 220px);min-height:400px}}
+@media print{body{display:block;height:auto;background:white;color:#111}header{padding:0 0 12px}.header-actions,.notice,aside,#view,#tabs,.drawing button,dialog{display:none!important}main{display:block;padding:0}section.right{border:0;box-shadow:none;padding:0;overflow:visible}.tab{display:block!important;break-inside:auto}.tab h3{margin-top:20px}.table-scroll{overflow:visible}table{font-size:10px}th{position:static}svg{max-height:80vh}.drawing{break-inside:avoid}}
 </style></head><body>
-<header><h1>R52 east chajja - construction design (P04 / P08 / P10)</h1>
-<span class="warn">Detailing proposal on an assumed existing structure. Not structurally certified: an engineer must verify and approve before work.</span></header>
+<header>
+<div><div class="eyebrow">Villa · Architectural details / R52</div><h1>The east chajja</h1><p class="subtitle">Construction study &nbsp; / &nbsp; P04 — P08 — P10</p></div>
+<div class="header-actions"><span class="badge">Detailing proposal</span><a class="sheet-link" href="Chajja-Print-Sheets.html" target="_blank" rel="noopener">Print sheets <span aria-hidden="true">↗</span></a></div>
+</header>
+<div class="notice"><b>Engineer review required</b><span>Detailing proposal on an assumed existing structure. Not structurally certified: an engineer must verify and approve before work.</span></div>
 <main>
-<aside>
-<h3>Show only steel</h3>
-<div class="g"><i style="background:#d62828"></i><label><input type="checkbox" id="steelOnly"> <b>Show only steel</b> (hides all concrete, wall, DPC, etc.)</label></div>
-<h3>Show / hide</h3><div id="groups"></div>
+<aside aria-label="Model controls"><h2 class="panel-title">Model layers</h2><p class="panel-subtitle">Explore the assembly, one layer at a time.</p>
+<h3>Display mode</h3>
+<div class="g"><i style="background:#d62828"></i><label><input type="checkbox" id="steelOnly"> <b>Isolate reinforcement</b></label></div>
+<h3>Assembly layers</h3><div id="groups"></div>
 <h3>Concrete display</h3>
 <div class="g"><i style="background:#e9e1c4"></i><label><input type="checkbox" id="ghost" checked> See-through chajja concrete</label></div>
 <div class="g"><i style="background:#9aa1ab"></i><label><input type="checkbox" id="ghostEx"> See-through existing concrete + wall (to see dowels inside)</label></div>
@@ -39,17 +34,17 @@ td.n,th.n{text-align:right}.step b{display:block}.step{margin:0 0 9px}
 <div class="cut"><input type="range" id="cutPos" min="100" max="7100" step="25" value="1500"><span id="cutVal">1500 mm</span></div>
 <h3>Quick sets</h3>
 <div class="tabs"><button id="qAll">All</button><button id="qSteel">Steel only</button><button id="qConc">Concrete only</button><button id="qAnch">Anchorage</button></div>
-</aside>
-<div id="view"><div class="bar" id="bar"></div><div id="info"></div></div>
-<section class="right">
+<p class="layer-help">Select a component in the model to see its mark and detailing notes. Layer colours match the drawings.</p></aside>
+<div id="view" aria-label="Interactive chajja model"><div class="view-heading"><div class="eyebrow">Assembly explorer</div><h2 id="viewTitle">Perspective view</h2></div><div class="bar" id="bar" role="toolbar" aria-label="Camera views"></div><div id="info" role="status"></div><div class="view-meta"><span><strong>7.217 m</strong> length</span><span><strong>600 mm</strong> projection¹</span><span><strong>75 mm</strong> slab</span><span><strong>1:50</strong> fall</span></div><div class="view-help">Drag to orbit · Shift + drag to pan · Scroll to zoom<span>¹ From finish line</span></div></div>
+<section class="right" aria-label="Drawings and construction notes"><h2 class="panel-title">Detail library</h2><p class="panel-subtitle">Drawings, quantities &amp; construction notes.</p>
 <div class="tabs" id="tabs"></div>
-<div id="tab-sect" class="tab on"><h3>Typical cross-section (through a wall bay), mm</h3>__SVG_SECTION__
-<h3>Plan of reinforcement</h3>__SVG_PLAN__</div>
+<div id="tab-sect" class="tab on"><figure class="drawing"><figcaption><h3>01 / Typical cross-section</h3><button data-expand="section">Expand ↗</button></figcaption><div id="drawing-section">__SVG_SECTION__</div><p class="drawing-note">Through a wall bay · dimensions in mm</p></figure><figure class="drawing"><figcaption><h3>02 / Reinforcement plan</h3><button data-expand="plan">Expand ↗</button></figcaption><div id="drawing-plan">__SVG_PLAN__</div><p class="drawing-note">P04 to P10 · north to the right, east up</p></figure></div>
 <div id="tab-bbs" class="tab"><h3>Bar bending schedule</h3>__BBS__<h3>Materials</h3>__TAKEOFF__</div>
 <div id="tab-basis" class="tab"><h3>Design basis and checks</h3>__BASIS__</div>
 <div id="tab-steps" class="tab"><h3>Sequence of work for the mason</h3>__STEPS__</div>
 <div id="tab-missed" class="tab"><h3>Things to confirm / easy to miss</h3>__MISSED__</div>
 </section></main>
+<dialog id="drawingDialog" aria-labelledby="drawingTitle"><div class="dialog-head"><h2 id="drawingTitle">Drawing</h2><button id="closeDrawing" aria-label="Close drawing">Close ×</button></div><div id="drawingContent"></div><p class="dialog-note">Dimensions in mm. Scroll horizontally on smaller screens. Press Esc to close.</p></dialog>
 <script>/*THREE*/</script>
 <script>
 const D=/*DATA*/;
@@ -57,7 +52,7 @@ const S=0.001, V=document.getElementById('view');
 let tgt=new THREE.Vector3(-.25,.1,-3.6),dist=7,yaw=2.3,pitch=.5;
 
 const renderer=new THREE.WebGLRenderer({antialias:true});renderer.localClippingEnabled=true;V.prepend(renderer.domElement);
-const scene=new THREE.Scene();scene.background=new THREE.Color(getComputedStyle(document.body).backgroundColor);
+const scene=new THREE.Scene();scene.background=new THREE.Color(0xe8ede5);renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));renderer.domElement.setAttribute("aria-label","3D chajja assembly. Use the camera view buttons or drag to orbit.");
 const cam=new THREE.PerspectiveCamera(30,1,0.01,100);
 scene.add(new THREE.HemisphereLight(0xffffff,0x777788,.95));const dl=new THREE.DirectionalLight(0xffffff,.8);dl.position.set(-3,5,-2);scene.add(dl);
 const plane=new THREE.Plane(new THREE.Vector3(0,0,1),1.5);
@@ -86,8 +81,8 @@ steelOnly.onchange=sync;
 gd.addEventListener('change',sync);
 function setSet(f){document.querySelectorAll('[data-g]').forEach(c=>c.checked=f(c.dataset.g));sync()}
 const bars='m1 mc d1 e1 bl bs bd v1'.split(' ');
-qAll.onclick=()=>{steelOnly.checked=false;setSet(g=>g!=='form')};qSteel.onclick=()=>{steelOnly.checked=true;sync()};qConc.onclick=()=>setSet(g=>['concrete','existing','wall','dpc','joint','wp','drip','labels'].includes(g));
-qAnch.onclick=()=>setSet(g=>['bd','v1','mc','holes','existing','dpc','bl','bs','labels'].includes(g));
+qAll.onclick=()=>{steelOnly.checked=false;setSet(g=>g!=='form')};qSteel.onclick=()=>{steelOnly.checked=true;setSet(g=>STEEL.includes(g))};qConc.onclick=()=>{steelOnly.checked=false;setSet(g=>['concrete','existing','wall','dpc','joint','wp','drip','labels'].includes(g))};
+qAnch.onclick=()=>{steelOnly.checked=false;setSet(g=>['bd','v1','mc','holes','existing','dpc','bl','bs','labels'].includes(g))};
 const ghost=document.getElementById('ghost');
 function applyGhost(){[['concrete',ghost],['existing',ghostEx],['wall',ghostEx]].forEach(([id,cb])=>{const m=gm[id],g=glist.find(x=>x.id===id);m.transparent=cb.checked;m.opacity=cb.checked?(g.op||.4):1;m.depthWrite=!cb.checked;m.needsUpdate=true});draw()}
 ghost.onchange=ghostEx.onchange=applyGhost;applyGhost();
@@ -102,7 +97,7 @@ addEventListener('resize',resize);
 const views={'3D':()=>{tgt.set(-.25,.1,-3.6);dist=7.5;yaw=2.3;pitch=.5},'Plan':()=>{tgt.set(-.2,.1,-3.6);dist=11;yaw=0;pitch=1.5},
  'Section':()=>{const c=+cutPos.value*S;cutOn.checked=true;applyCut();tgt.set(-.2,.1,-c);dist=2.1;yaw=Math.PI;pitch=.03},
  'Elevation (from east)':()=>{cutOn.checked=false;applyCut();tgt.set(-.2,.1,-3.6);dist=11;yaw=Math.PI/2;pitch=.03},'Close-up of column anchors':()=>{cutOn.checked=false;applyCut();ghostEx.checked=true;applyGhost();tgt.set(.1,.1,-3.8);dist=1.6;yaw=2.5;pitch=.45}};
-const bar_=document.getElementById('bar');{const b=document.createElement('button');b.textContent='Hide / show side panels';b.onclick=()=>{document.querySelector('main').classList.toggle('wide');resize()};bar_.appendChild(b)}Object.keys(views).forEach(k=>{const b=document.createElement('button');b.textContent=k;b.onclick=()=>{views[k]();draw()};bar_.appendChild(b)});
+const bar_=document.getElementById('bar');{const b=document.createElement('button');b.textContent='Hide / show side panels';b.title=b.textContent;b.setAttribute('aria-label',b.textContent);b.setAttribute('aria-pressed','false');b.onclick=()=>{const wide=document.querySelector('main').classList.toggle('wide');b.setAttribute('aria-pressed',String(wide));resize()};bar_.appendChild(b)}Object.keys(views).forEach(k=>{const b=document.createElement('button');b.textContent=({'Elevation (from east)':'East elevation','Close-up of column anchors':'Anchors'})[k]||k;b.setAttribute('aria-pressed',String(k==='3D'));if(k==='3D')b.className='on';b.onclick=()=>{views[k]();bar_.querySelectorAll('button:not(:first-child)').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',String(x===b))});document.getElementById('viewTitle').textContent=({'3D':'Perspective view','Plan':'Reinforcement plan','Section':'Section cut','Elevation (from east)':'East elevation','Close-up of column anchors':'Column anchorage'})[k];draw()};bar_.appendChild(b)});
 // orbit
 let drag=null;const el=renderer.domElement;
 el.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,pan:e.shiftKey||e.button===2,moved:0};el.setPointerCapture(e.pointerId)});
@@ -118,7 +113,12 @@ function pick(e){const r=el.getBoundingClientRect();ray.setFromCamera(new THREE.
  const h=ray.intersectObjects(objs,false).filter(x=>!cutOn.checked||plane.distanceToPoint(x.point)>=0)[0];
  if(h){const u=h.object.userData;inf.style.display='block';inf.innerHTML='<b>'+u.n+'</b><br>'+(u.d||'')}else inf.style.display='none'}
 // tabs
-const T=[['sect','Section + plan'],['bbs','Bar schedule'],['basis','Design basis'],['steps','Sequence'],['missed','Confirm / missed']];
-const tb=document.getElementById('tabs');T.forEach(([k,l],i)=>{const b=document.createElement('button');b.textContent=l;if(!i)b.className='on';b.onclick=()=>{tb.querySelectorAll('button').forEach(x=>x.className='');b.className='on';document.querySelectorAll('.tab').forEach(t=>t.classList.remove('on'));document.getElementById('tab-'+k).classList.add('on')};tb.appendChild(b)});
+const T=[['sect','Drawings'],['bbs','Quantities'],['basis','Design basis'],['steps','Sequence'],['missed','Review notes']];
+const tb=document.getElementById('tabs');T.forEach(([k,l],i)=>{const b=document.createElement('button');b.textContent=l;b.setAttribute('aria-pressed',String(!i));if(!i)b.className='on';b.onclick=()=>{tb.querySelectorAll('button').forEach(x=>{x.className='';x.setAttribute('aria-pressed','false')});b.className='on';b.setAttribute('aria-pressed','true');document.querySelectorAll('.tab').forEach(t=>t.classList.remove('on'));document.getElementById('tab-'+k).classList.add('on')};tb.appendChild(b)});
+document.querySelectorAll('table').forEach(t=>{const wrap=document.createElement('div');wrap.className='table-scroll';wrap.tabIndex=0;wrap.setAttribute('role','region');wrap.setAttribute('aria-label','Scrollable detail table');t.before(wrap);wrap.appendChild(t)});
+const drawingDialog=document.getElementById('drawingDialog');
+document.querySelectorAll('[data-expand]').forEach(b=>b.onclick=()=>{const id=b.dataset.expand;document.getElementById('drawingTitle').textContent=id==='section'?'Typical cross-section':'Reinforcement plan';document.getElementById('drawingContent').replaceChildren(document.querySelector('#drawing-'+id+' svg').cloneNode(true));drawingDialog.showModal()});
+document.getElementById('closeDrawing').onclick=()=>drawingDialog.close();
+new ResizeObserver(resize).observe(V);
 sync();resize();
 </script></body></html>

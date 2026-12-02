@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R52 Chajja Construction Design</title>
+<style>
+:root{--bg:#f3f1ea;--pane:#fbfaf6;--ink:#222;--mut:#666;--line:#d8d4c8;--acc:#b3541e}
+@media (prefers-color-scheme:dark){:root{--bg:#1d1e20;--pane:#26272a;--ink:#e8e6df;--mut:#9a9890;--line:#3a3b3f;--acc:#f0985e}}
+*{box-sizing:border-box}body{margin:0;font:13px/1.45 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);display:flex;flex-direction:column;height:100vh}
+header{display:flex;gap:12px;align-items:center;padding:8px 14px;background:var(--pane);border-bottom:1px solid var(--line);flex-wrap:wrap}
+header h1{font-size:15px;margin:0}header .warn{color:var(--acc);font-size:12px}
+main{flex:1;display:grid;grid-template-columns:250px 1fr 400px;grid-template-rows:minmax(0,1fr);min-height:0}main.wide{grid-template-columns:0 1fr 0}main.wide aside,main.wide section.right{padding:0;overflow:hidden;border:0}
+aside,section.right{background:var(--pane);overflow:auto;padding:10px}aside{border-right:1px solid var(--line)}section.right{border-left:1px solid var(--line)}
+#view{position:relative;min-width:0;min-height:0;overflow:hidden}canvas{position:absolute;inset:0;width:100%;height:100%}
+.bar{position:absolute;top:8px;left:8px;display:flex;gap:6px;flex-wrap:wrap}
+button,select{font:inherit;padding:4px 9px;border:1px solid var(--line);background:var(--pane);color:var(--ink);border-radius:5px;cursor:pointer}
+button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.g{display:flex;align-items:center;gap:7px;padding:3px 0}.g i{width:14px;height:14px;border-radius:3px;border:1px solid #0003;flex:none}.g label{cursor:pointer;flex:1}
+h3{margin:12px 0 5px;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}
+.tabs{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:8px}
+table{border-collapse:collapse;width:100%;font-size:12px}th,td{border:1px solid var(--line);padding:3px 5px;text-align:left;vertical-align:top}th{background:#0001}
+td.n,th.n{text-align:right}.step b{display:block}.step{margin:0 0 9px}
+.tab{display:none}.tab.on{display:block}svg{max-width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:4px}
+#info{position:absolute;left:8px;bottom:8px;max-width:420px;background:var(--pane);border:1px solid var(--line);padding:6px 9px;border-radius:6px;font-size:12px;display:none}
+.cut{display:flex;align-items:center;gap:8px;margin-top:6px}.cut input[type=range]{flex:1}
+@media (max-width:1000px){main{grid-template-columns:1fr;grid-auto-rows:auto}#view{height:60vh}}
+@media print{aside,#view,header .warn{display:none}main{display:block}section.right{border:0}.tab{display:block!important}}
+</style></head><body>
+<header><h1>R52 east chajja - construction design (P04 / P08 / P10)</h1>
+<span class="warn">Detailing proposal on an assumed existing structure. Not structurally certified: an engineer must verify and approve before work.</span></header>
+<main>
+<aside>
+<h3>Show only steel</h3>
+<div class="g"><i style="background:#d62828"></i><label><input type="checkbox" id="steelOnly"> <b>Show only steel</b> (hides all concrete, wall, DPC, etc.)</label></div>
+<h3>Show / hide</h3><div id="groups"></div>
+<h3>Concrete display</h3>
+<div class="g"><i style="background:#e9e1c4"></i><label><input type="checkbox" id="ghost" checked> See-through chajja concrete</label></div>
+<div class="g"><i style="background:#9aa1ab"></i><label><input type="checkbox" id="ghostEx"> See-through existing concrete + wall (to see dowels inside)</label></div>
+<h3>Section cut</h3>
+<div class="g"><label><input type="checkbox" id="cutOn"> Cut across the chajja</label></div>
+<div class="cut"><input type="range" id="cutPos" min="100" max="7100" step="25" value="1500"><span id="cutVal">1500 mm</span></div>
+<h3>Quick sets</h3>
+<div class="tabs"><button id="qAll">All</button><button id="qSteel">Steel only</button><button id="qConc">Concrete only</button><button id="qAnch">Anchorage</button></div>
+</aside>
+<div id="view"><div class="bar" id="bar"></div><div id="info"></div></div>
+<section class="right">
+<div class="tabs" id="tabs"></div>
+<div id="tab-sect" class="tab on"><h3>Typical cross-section (through a wall bay), mm</h3>__SVG_SECTION__
+<h3>Plan of reinforcement</h3>__SVG_PLAN__</div>
+<div id="tab-bbs" class="tab"><h3>Bar bending schedule</h3>__BBS__<h3>Materials</h3>__TAKEOFF__</div>
+<div id="tab-basis" class="tab"><h3>Design basis and checks</h3>__BASIS__</div>
+<div id="tab-steps" class="tab"><h3>Sequence of work for the mason</h3>__STEPS__</div>
+<div id="tab-missed" class="tab"><h3>Things to confirm / easy to miss</h3>__MISSED__</div>
+</section></main>
+<script>/*THREE*/</script>
+<script>
+const D=/*DATA*/;
+const S=0.001, V=document.getElementById('view');
+let tgt=new THREE.Vector3(-.25,.1,-3.6),dist=7,yaw=2.3,pitch=.5;
+
+const renderer=new THREE.WebGLRenderer({antialias:true});renderer.localClippingEnabled=true;V.prepend(renderer.domElement);
+const scene=new THREE.Scene();scene.background=new THREE.Color(getComputedStyle(document.body).backgroundColor);
+const cam=new THREE.PerspectiveCamera(30,1,0.01,100);
+scene.add(new THREE.HemisphereLight(0xffffff,0x777788,.95));const dl=new THREE.DirectionalLight(0xffffff,.8);dl.position.set(-3,5,-2);scene.add(dl);
+const plane=new THREE.Plane(new THREE.Vector3(0,0,1),1.5);
+const gm={},members={},glist=D.groups;
+function mat(g){const c=new THREE.Color(g.color);const t=g.op!=null&&g.op<1;
+ const m=new THREE.MeshStandardMaterial({color:c,roughness:.55,metalness:g.id.length<=3&&g.id!=='dpc'?.3:0,transparent:t,opacity:t?g.op:1,side:THREE.DoubleSide,depthWrite:!t});
+ m.userData.base=g.op;return m}
+glist.forEach(g=>{gm[g.id]=mat(g);members[g.id]=new THREE.Group();scene.add(members[g.id])});
+const P=(u,v,w)=>new THREE.Vector3(u*S,v*S,-w*S);
+function bar(g,a,b,r,o){const A=P(...a),B=P(...b),d=B.clone().sub(A),L=d.length();if(L<1e-9)return;
+ const m=new THREE.Mesh(new THREE.CylinderGeometry(r*S,r*S,L,10),gm[g]);m.position.copy(A).add(B).multiplyScalar(.5);m.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d.normalize());m.userData=o;members[g].add(m)}
+function sprite(txt,p,o){const c=document.createElement('canvas');c.width=512;c.height=96;const x=c.getContext('2d');x.font='bold 40px sans-serif';x.fillStyle='rgba(255,255,255,.88)';x.fillRect(0,0,512,96);x.fillStyle='#111';x.textBaseline='middle';x.fillText(txt,10,50,492);
+ const s=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(c),depthTest:false,transparent:true}));s.position.copy(P(...p));s.scale.set(.5,.094,1);s.userData=o;members.labels.add(s)}
+D.objs.forEach(o=>{const info={n:o.n,d:o.d,g:o.g};
+ if(o.t==='box'){const m=new THREE.Mesh(new THREE.BoxGeometry(o.s[0]*S,o.s[1]*S,o.s[2]*S),gm[o.g]);m.position.copy(P(...o.c));m.userData=info;members[o.g].add(m)}
+ else if(o.t==='prism'){const sh=new THREE.Shape(o.poly.map(p=>new THREE.Vector2(p[0]*S,p[1]*S)));const gg=new THREE.ExtrudeGeometry(sh,{depth:(o.w[1]-o.w[0])*S,bevelEnabled:false});const m=new THREE.Mesh(gg,gm[o.g]);m.position.z=-o.w[1]*S;m.userData=info;members[o.g].add(m)}
+ else if(o.t==='bar'){for(let i=0;i<o.pts.length-1;i++)bar(o.g,o.pts[i],o.pts[i+1],o.r,info);
+  for(let i=1;i<o.pts.length-1;i++){const s=new THREE.Mesh(new THREE.SphereGeometry(o.r*S,8,6),gm[o.g]);s.position.copy(P(...o.pts[i]));s.userData=info;members[o.g].add(s)}}
+ else if(o.t==='label')sprite(o.n,o.p,info)});
+// UI
+const gd=document.getElementById('groups');
+glist.forEach(g=>{const r=document.createElement('div');r.className='g';r.title=g.desc;r.innerHTML=`<i style="background:${g.color}"></i><label><input type="checkbox" data-g="${g.id}" ${g.on?'checked':''}> ${g.label}</label>`;gd.appendChild(r)});
+const STEEL=['m1','mc','d1','e1','bl','bs','bd','v1','labels'];
+function sync(){const so=steelOnly.checked;document.querySelectorAll('[data-g]').forEach(c=>{const id=c.dataset.g;members[id].visible=c.checked&&(!so||STEEL.includes(id));c.disabled=so&&!STEEL.includes(id)});draw()}
+steelOnly.onchange=sync;
+gd.addEventListener('change',sync);
+function setSet(f){document.querySelectorAll('[data-g]').forEach(c=>c.checked=f(c.dataset.g));sync()}
+const bars='m1 mc d1 e1 bl bs bd v1'.split(' ');
+qAll.onclick=()=>{steelOnly.checked=false;setSet(g=>g!=='form')};qSteel.onclick=()=>{steelOnly.checked=true;sync()};qConc.onclick=()=>setSet(g=>['concrete','existing','wall','dpc','joint','wp','drip','labels'].includes(g));
+qAnch.onclick=()=>setSet(g=>['bd','v1','mc','holes','existing','dpc','bl','bs','labels'].includes(g));
+const ghost=document.getElementById('ghost');
+function applyGhost(){[['concrete',ghost],['existing',ghostEx],['wall',ghostEx]].forEach(([id,cb])=>{const m=gm[id],g=glist.find(x=>x.id===id);m.transparent=cb.checked;m.opacity=cb.checked?(g.op||.4):1;m.depthWrite=!cb.checked;m.needsUpdate=true});draw()}
+ghost.onchange=ghostEx.onchange=applyGhost;applyGhost();
+const cutOn=document.getElementById('cutOn'),cutPos=document.getElementById('cutPos');
+function applyCut(){plane.constant=cutPos.value*S;cutVal.textContent=cutPos.value+' mm';Object.values(gm).forEach(m=>{m.clippingPlanes=cutOn.checked?[plane]:[];m.needsUpdate=true});draw()}
+cutOn.onchange=cutPos.oninput=applyCut;
+// camera
+function place(){cam.up.set(0,1,0);const dd=dist*Math.max(1,1.4/cam.aspect);cam.position.set(tgt.x+dd*Math.cos(pitch)*Math.sin(yaw),tgt.y+dd*Math.sin(pitch),tgt.z+dd*Math.cos(pitch)*Math.cos(yaw));cam.lookAt(tgt)}
+function draw(){place();members.labels.children.forEach(s=>{const k=dist*.022;s.scale.set(k*5.33,k,1)});renderer.render(scene,cam)}
+function resize(){const w=V.clientWidth,h=V.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();draw()}
+addEventListener('resize',resize);
+const views={'3D':()=>{tgt.set(-.25,.1,-3.6);dist=7.5;yaw=2.3;pitch=.5},'Plan':()=>{tgt.set(-.2,.1,-3.6);dist=11;yaw=0;pitch=1.5},
+ 'Section':()=>{const c=+cutPos.value*S;cutOn.checked=true;applyCut();tgt.set(-.2,.1,-c);dist=2.1;yaw=Math.PI;pitch=.03},
+ 'Elevation (from east)':()=>{cutOn.checked=false;applyCut();tgt.set(-.2,.1,-3.6);dist=11;yaw=Math.PI/2;pitch=.03},'Close-up of column anchors':()=>{cutOn.checked=false;applyCut();ghostEx.checked=true;applyGhost();tgt.set(.1,.1,-3.8);dist=1.6;yaw=2.5;pitch=.45}};
+const bar_=document.getElementById('bar');{const b=document.createElement('button');b.textContent='Hide / show side panels';b.onclick=()=>{document.querySelector('main').classList.toggle('wide');resize()};bar_.appendChild(b)}Object.keys(views).forEach(k=>{const b=document.createElement('button');b.textContent=k;b.onclick=()=>{views[k]();draw()};bar_.appendChild(b)});
+// orbit
+let drag=null;const el=renderer.domElement;
+el.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,pan:e.shiftKey||e.button===2,moved:0};el.setPointerCapture(e.pointerId)});
+el.addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag.x=e.clientX;drag.y=e.clientY;drag.moved+=Math.abs(dx)+Math.abs(dy);
+ if(drag.pan){const k=dist*.0014;const r=new THREE.Vector3().setFromMatrixColumn(cam.matrix,0),u=new THREE.Vector3().setFromMatrixColumn(cam.matrix,1);tgt.addScaledVector(r,-dx*k).addScaledVector(u,dy*k)}
+ else{yaw-=dx*.006;pitch=Math.max(-1.5,Math.min(1.55,pitch+dy*.006))}draw()});
+el.addEventListener('pointerup',e=>{const m=drag&&drag.moved;drag=null;if(m<4)pick(e)});
+el.addEventListener('contextmenu',e=>e.preventDefault());
+el.addEventListener('wheel',e=>{e.preventDefault();dist=Math.max(.3,Math.min(30,dist*(e.deltaY>0?1.1:.91)));draw()},{passive:false});
+const ray=new THREE.Raycaster(),inf=document.getElementById('info');
+function pick(e){const r=el.getBoundingClientRect();ray.setFromCamera(new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1),cam);
+ const objs=[];Object.keys(members).forEach(k=>{if(members[k].visible&&!(ghost.checked&&k==='concrete')&&!(ghostEx.checked&&(k==='existing'||k==='wall')))members[k].traverse(o=>{if(o.isMesh)objs.push(o)})});
+ const h=ray.intersectObjects(objs,false).filter(x=>!cutOn.checked||plane.distanceToPoint(x.point)>=0)[0];
+ if(h){const u=h.object.userData;inf.style.display='block';inf.innerHTML='<b>'+u.n+'</b><br>'+(u.d||'')}else inf.style.display='none'}
+// tabs
+const T=[['sect','Section + plan'],['bbs','Bar schedule'],['basis','Design basis'],['steps','Sequence'],['missed','Confirm / missed']];
+const tb=document.getElementById('tabs');T.forEach(([k,l],i)=>{const b=document.createElement('button');b.textContent=l;if(!i)b.className='on';b.onclick=()=>{tb.querySelectorAll('button').forEach(x=>x.className='');b.className='on';document.querySelectorAll('.tab').forEach(t=>t.classList.remove('on'));document.getElementById('tab-'+k).classList.add('on')};tb.appendChild(b)});
+sync();resize();
+</script></body></html>
