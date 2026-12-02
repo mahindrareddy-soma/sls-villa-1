@@ -1,0 +1,20 @@
+{
+ "barCount": 147,
+ "scheduleRows": 10,
+ "totalSteelKg": 53.8,
+ "clashes": [],
+ "coverViolations": [],
+ "holes": 41,
+ "concreteNetM3": 0.545,
+ "designMomentKNmPerM": 1.37,
+ "providedCapacityKNmPerM": 5.0,
+ "deflectionSpanDepthRule": "marginal fail at 75 mm (flagged)",
+ "unchangedGeometry": {
+  "length": 7217.0,
+  "projectionFromBlockFace": 651.6,
+  "thickness": 75.0,
+  "fall": "1:50",
+  "underside": "+3.9462 m"
+ },
+ "status": "PASS"
+}
