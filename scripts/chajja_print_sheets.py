@@ -408,3 +408,9 @@ for sh, slug in zip(sheets, SLUGS):
         subprocess.run(['rsvg-convert', '--dpi-x', '200', '--dpi-y', '200', '-b', 'white', '-o', str(png), str(svg_path)], check=True)
         made.append(png.name)
 print('images', len(made))
+
+# ---- combined vector PDF (one A3 landscape page per sheet) ----
+if shutil.which('rsvg-convert'):
+    svgs = [str(IMG / ('chajja-sheet-%d-%s.svg' % (sh.no, slug))) for sh, slug in zip(sheets, SLUGS)]
+    subprocess.run(['rsvg-convert', '-f', 'pdf', '-b', 'white', '-o', str(OUT / 'Chajja-Reinforcement-Drawings.pdf')] + svgs, check=True)
+    print('pdf', OUT / 'Chajja-Reinforcement-Drawings.pdf')

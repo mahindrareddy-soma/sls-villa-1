@@ -23,3 +23,5 @@ No Vastu change: the chajja location, direction and size are unchanged.
 `output/chajja-construction-design/images/`: each of the six sheets as PNG (A3 at 200 dpi, 3308 x 2339 px) and SVG (vector), written by the same `python3 -m scripts.chajja_print_sheets` run (PNG needs `rsvg-convert`).
 
 Correction made while preparing them: the four E1 end/joint trimmers all sit in front of P04/P08/P10, so they now stop 150 mm into the pillar and are epoxy-anchored in 12 mm holes like MC (45 holes in total, previously 41).
+
+PDF: `output/chajja-construction-design/Chajja-Reinforcement-Drawings.pdf`, six vector A3 landscape pages, also written by `python3 -m scripts.chajja_print_sheets`.
