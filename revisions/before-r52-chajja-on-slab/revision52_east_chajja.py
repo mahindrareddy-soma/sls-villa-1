@@ -1,0 +1,16 @@
+"""R52: ground east continuous P04-P10 shade at existing pooja vent shade height."""
+old_names52=['R46 East chajja 02','R46 East chajja 03','R49 Dining full-bay chajja']
+vent_shade52=next(o for o in objects if o['name']=='R46 East chajja 03')
+under52=vent_shade52['vertices'][0][1]
+objects[:]=[o for o in objects if o['name'] not in old_names52]
+pillar52={p[0]:p[1:] for p in pillar_layout}
+start52,end52=pillar52['P04'][1],pillar52['P10'][1]
+wall_x52=-.0532;root_x52=wall_x52+.030;edge_x52=wall_x52-.600
+base52=[[PX+root_x52,under52,PZ+start52],[PX+root_x52,under52,PZ+end52],[PX+edge_x52,under52-.012,PZ+end52],[PX+edge_x52,under52-.012,PZ+start52]]
+vs52=base52+[[x,y+.075,z] for x,y,z in base52]
+objects.append(dict(name='R52 Ground east continuous P04-P10 chajja',vertices=vs52,faces=[[0,3,2,1],[4,5,6,7],[0,1,5,4],[1,2,6,5],[2,3,7,6],[3,0,4,7]],mat='white',floor=0,kind='chajja'))
+metadata['chajjaRevision52']={'status':'implemented','floor':0,'side':'east','pillars':['P04','P10'],'spanBasis':'pillar centrelines in north-south direction','localZInterval':[start52,end52],'length':end52-start52,'projectionBeyondWall':.600,'wallLocalX':wall_x52,'rootEmbed':.030,'thickness':.075,'outwardFall':.012,'slope':'1:50','undersideAtWall':under52,'topAtWall':under52+.075,'heightBasis':'same as previous pooja vent chajja; 100 mm above vent head-frame top','removedSeparateShades':old_names52,'kitchenShadeRetained':True,'eastExceptionApproved':True,'vastuReview':'Continuous shading remains within the previously approved east/northeast shading treatment; no new traditional Vastu exception identified. Traditional guidance is not scientifically established effects or certification.','limits':'Long shade and its joints/supports, anchorage, waterproofing and drip require structural/detail design; named pillars describe span, not verified anchorage points.'}
+metadata['diningChajjaRevision47']['status']='superseded by R49, then continuous R52 P04-P10 shade'
+metadata['liftRevision49']['glazing']['shade']='continuous R52 P04-P10 at former pooja vent shade height; glazing retained'
+metadata['revision']='52-ground-east-continuous-chajja'
+metadata['notes'].insert(0,'Revision 52: ground east Drawing-window chajja removed; separate dining and pooja-vent shades merged into one 7.217 m continuous P04-P10 centreline-span chajja. Underside +3.5225 m, matching former pooja vent shade, 600 mm projection beyond wall, 75 mm thickness and outward 1:50 fall. Kitchen shade and all other geometry retained. Prior east/northeast shading Vastu approval retained; no new exception. Long-span support, anchorage, joints, waterproofing/drip need engineering.')

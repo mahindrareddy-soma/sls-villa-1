@@ -1,0 +1,27 @@
+{
+ "revision": "R52 chajja moved onto ground-floor roof slab",
+ "slabTop": 3.87,
+ "dpc_mm": 76.2,
+ "undersideAtWall": 3.9462,
+ "topAtWall": 4.0212,
+ "previousUndersideAtWall": 3.5225,
+ "riseVsPrevious_mm": 423.7,
+ "anchoredAt": [
+  "P04",
+  "P08",
+  "P10"
+ ],
+ "projection_mm": 600,
+ "thickness_mm": 75,
+ "length_mm": 7217,
+ "unchangedDimensions": true,
+ "overlappingExistingObjects": {
+  "Left side wall": "structure",
+  "P04 \u2022 traced pillar location": "pillar",
+  "P08 \u2022 traced pillar location": "pillar",
+  "Front glazed facade": "structure",
+  "R48 Textured white east face \u2022 Left side wall": "exterior-finish",
+  "R49 Former east lift white exterior finish": "exterior-finish"
+ },
+ "note": "Overlaps are the intended 30 mm root embed (about 21.6 mm into first-floor east masonry 'Left side wall' and finish skins), the P10 end meeting the north-east corner wall, and anchor studs inside P04/P08 (and P10) concrete. No window, glazing opening or slab overlap. Anchor sizes indicative, not designed. DPC not modelled."
+}

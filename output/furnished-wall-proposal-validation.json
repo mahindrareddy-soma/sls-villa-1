@@ -2950,7 +2950,7 @@
         ]
       },
       {
-        "index": 5243,
+        "index": 5252,
         "name": "P11 \u2022 traced pillar location",
         "floor": 0,
         "beforeMM": [
@@ -2963,7 +2963,7 @@
         ]
       },
       {
-        "index": 5244,
+        "index": 5253,
         "name": "P12 \u2022 traced pillar location",
         "floor": 0,
         "beforeMM": [
@@ -2976,7 +2976,7 @@
         ]
       },
       {
-        "index": 5245,
+        "index": 5254,
         "name": "P11 \u2022 traced pillar location",
         "floor": 1,
         "beforeMM": [
@@ -2989,7 +2989,7 @@
         ]
       },
       {
-        "index": 5246,
+        "index": 5255,
         "name": "P12 \u2022 traced pillar location",
         "floor": 1,
         "beforeMM": [
@@ -3002,7 +3002,7 @@
         ]
       },
       {
-        "index": 5247,
+        "index": 5256,
         "name": "P11 \u2022 traced pillar location",
         "floor": 2,
         "beforeMM": [
@@ -3015,7 +3015,7 @@
         ]
       },
       {
-        "index": 5248,
+        "index": 5257,
         "name": "P12 \u2022 traced pillar location",
         "floor": 2,
         "beforeMM": [
@@ -3211,7 +3211,7 @@
         "method": "Wall already continues behind old column; new exposed strip filled by existing masonry."
       }
     ],
-    "exactUnchangedObjectCount": 7275,
+    "exactUnchangedObjectCount": 7284,
     "changedColumnCount": 10,
     "changedDimensions": 10,
     "geometryChecks": "Passed: threshold applied per dimension, all column centers/heights retained, exact non-target objects retained; only matching masonry end planes adjusted."
